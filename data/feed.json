@@ -1,11 +1,335 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T02:54:14.868Z",
+    "lastUpdated": "2026-12-22T13:09:28.066Z",
     "aiSummarized": true,
     "pipelineVersion": "2.0.0",
     "sourcesCount": 23
   },
   "items": [
+    {
+      "id": "qbitai-cn-7f4587aef4",
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "originalTitle": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "summary": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人 – 量子位 首页\n靠一颗足够泛化的通用模型大脑，加上一副轻巧灵活的身体——\n如今的小机器人就能把酒店、康养、文旅这些难搞的 生活服务场景 统统梭哈！！！\n一套自研夹爪、可选配的三指灵巧手，再加上底部轮式底盘，就能实",
+      "articleZh": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人 – 量子位 首页\n靠一颗足够泛化的通用模型大脑，加上一副轻巧灵活的身体——\n如今的小机器人就能把酒店、康养、文旅这些难搞的 生活服务场景 统统梭哈！！！\n一套自研夹爪、可选配的三指灵巧手，再加上底部轮式底盘，就能实现灵活移动与双臂协同操作，干活一点不含糊：\n人家还能听懂指令、认出物品、自主规划任务并灵活调整动作，餐桌整理、家居物品取放这些都能安排上～\n甚至面对不同任务和环境变化，其还能自主调整操作策略，把一套通用模型的泛化能力真正落到实际操作中。\n就在刚刚，一直以具身模型知名的自变量机器人，终于给出了最新的硬件产品答卷—— 椰仔 （XCOCOBOT）。\n而这，也是自变量首款原生搭载世界统一模型 WALL-B 的服务机器人。\n甚至这模型呢，人家老早就已经在 家庭机器人量子2号 和 物流分拣双臂机器人 身上跑通了。\n如今，自变量团队又开始基于WALL-B模型强大的跨本体泛化能力，进一步反向设计机器人的身体——\n让模型承担通用智能与任务泛化，本体则围绕具体服务需求，做更轻量、更灵活的硬件设计。\n从通用模型到场景化本体，一套以模型为核心、软硬件协同进化的具身技术哲学正在头部玩家身上速形成。\n其实搁今天咱们再聊起机器人硬件，估计大家脑子里浮现的画面跟我是一样的——\n想走得像人？双足安排上！想抓东西更灵巧？五指灵巧手安排上！关节自由度不够？继续加！\n这似乎已经成了行业的惯性思路： 想让机器人能力更强，就得不断给身体疯狂「加配置」。\n但问题是，硬件配置越复杂，背后的控制难度、制造成本和维护压力也会随之增加。\n尤其到了酒店、餐厅、康养机构这些复杂的真实服务场景，小机器人遇到问题就更具体了：\n每天既要送物、取放、整理餐桌，还得在狭窄空间里灵活穿梭干活儿，稍有不慎就容易出岔子，sad！\n△AI生成 也就是围绕更复杂的服务行业，如今有行业玩家开始重新审视服务机器人的硬件设计逻辑——\n当通用模型能力不断提升，机器人本体是否也有机会摆脱复杂硬件堆叠，转向更贴合场景需求的设计？\n而自变量的椰仔，恰好提供了一个新样本： 通用模型能力越强，机器人硬件设计越有机会回归场景本身。\n先说说外观，毕竟机器人天天要在人身边转悠，长得太有压迫感可不行～\n所以椰仔特意做了柔和的 曲面造型 ，搭配布艺质感和兜帽式脑袋，尽量弱化机器人的冰冷感。\n而且它还有一块表情屏，开心、思考、犯困都能表达出来，配合语音和动作反馈，感觉确实亲和力蛮强？？？\n当然了，光外观好看也白扯，咱得真正能上岗干活儿才行。\n室内服务有个很现实的问题，空间有限，家具布局复杂，机器人既要能灵活穿行，又得有足够的操作范围。\n而椰仔采用 轮式双臂构型 ，四舵轮四驱支持全向移动、原地转向和侧向平移，甚至能通过60厘米宽的窄门。\n再配合 升降结构、腰部关节 与 双臂协同 ，覆盖地面拾",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
+      "publishedAt": "2026-12-22T11:40:54.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "theverge-ai-ea13722bb6",
+      "title": "Meta Muses can now talk to each other",
+      "originalTitle": "Meta Muses can now talk to each other",
+      "summary": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close A",
+      "articleZh": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nMuse Network is a social system for Meta’s AI agents.\nMuse Network is a social system for Meta’s AI agents.\nJess Weatherbed Close Jess Weatherbed News Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nJess Weatherbed Close Jess Weatherbed Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nMeta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "publishedAt": "2026-12-22T10:41:22.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "ifanr-cn-7e426e065f",
+      "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+      "originalTitle": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+      "summary": "一觉醒来，OpenAI 和 Anthropic 又在同一天发布了新模型。OpenAI 拿出了全新的 GPT-Ada，Anthropic 则一口气更新了 Claude Opus 5.6 和 Sonnet 5.6。 可惜，OpenAI 的 GPT-Ada 目前还处于邀请制预览阶段，普",
+      "articleZh": "一觉醒来，OpenAI 和 Anthropic 又在同一天发布了新模型。OpenAI 拿出了全新的 GPT-Ada，Anthropic 则一口气更新了 Claude Opus 5.6 和 Sonnet 5.6。 可惜，OpenAI 的 GPT-Ada 目前还处于邀请制预览阶段，普通用户暂时用不上。可惜，OpenAI 的 GPT-Ada 目前还处于邀请制预览阶段，普通用户暂时用不上。至于 Claude，我们每次等来新模型，还得操心自己的账号能不能活到下一次更新。 更让人反感甚至引发众怒的是，从 Opus 5.6 开始，A\\ 连我们用 AI 研究 AI 这件事都要管了，大语言模型的预训练研究也被列入了限制范围。花钱订了个 AI，还得看 A\\ 脸色才能用。 巧的是今天也有国模出手了， Kimi 也带来了我们期待已久的 Kimi K3.2 Flash， 这是 Kimi 史上的第一款 Flash 模型。 国产大模型厂商里，Kimi 可能是对模型参数量最执着的那一个。从 K2 开始来到万亿参数，到 K3 直接把总参数推到 2.8 万亿，超大杯几乎就是我们对 Kimi 的第一印象。 Kimi 在发布博客里提到，从 K3 发布起，就有用户催他们做一个更快、更便宜、能天天用的模型。 这一次，K3.2 Flash 保留了 100 万 Token 的上下文，原生支持图片和视频输入。把重点放在了日常使用体验上，在提升响应速度、降低使用成本的同时，也针对华为昇腾 950DT、平头哥真武 M890 等国产芯片做了推理优化。 图｜**K3.2 Flash 拿下大模型竞技场 Agent Arena Index 中开放权重模型第一，比排名第二的 Kimi K3.1 Pro 高出 88 分，自己把自己给「斩杀」了** 我们也找来了一些有意思也有挑战性的提示词，陆陆续续用它做了十几个测试案例。 我们也发现，今天 OpenAI 和 Anthropic 都在重点展示的 3D 创作、代码视频生成和交互设计，恰好也是这款国产 Flash 模型最让我们惊喜的地方。 Pro做过的题，Flash 也能交卷了 两个月前，Kimi 发布 K3.1 Pro 时，花了不少篇幅介绍新模型在 3D 创作和前端设计上的进步。 当时，一个 3 万亿级参数的大模型，已经可以自己调用 Blender、Unity 等专业工具，完成从建模到交互设计的一系列工作。 所以拿到 Flash 之后，我们决定先把旗舰模型擅长的几道题，交给它做一遍。这次的案例测试都在 Kimi Code 内完成，通过配置 Kimi API Key，我们可以像使用 Codex 这些 Agent 一样，让它操作电脑、调用各类工具和 Skill。 目前，K3.2 Flash 也陆续登陆 Kimi 网页版、手机 App、Kimi Work 和 Kimi Code。更新",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-22T10:01:37.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "qbitai-cn-73f982d56e",
+      "title": "腾势Z9S预售，迪迪虾也要上车了",
+      "originalTitle": "腾势Z9S预售，迪迪虾也要上车了",
+      "summary": "腾势Z9S预售，迪迪虾也要上车了 – 量子位 首页\n30多万元的纯电轿车，续航已经开始奔着1100km去了——\n腾势Z9S正式开启预售，共推出三款车型，分别为闪充尊荣型、闪充旗舰型和易三方闪充性能型，预售价31.98万—38.98万元。\n作为腾势9系的新成员，Z9S延续了腾势Z的",
+      "articleZh": "腾势Z9S预售，迪迪虾也要上车了 – 量子位 首页\n30多万元的纯电轿车，续航已经开始奔着1100km去了——\n腾势Z9S正式开启预售，共推出三款车型，分别为闪充尊荣型、闪充旗舰型和易三方闪充性能型，预售价31.98万—38.98万元。\n作为腾势9系的新成员，Z9S延续了腾势Z的高性能技术路线，同时把产品重点放在了豪华舒适、长续航和智能化体验上。\n这次比较有看点的，是第二代刀片电池和闪充技术。官方公布的纯电续航达到1100km，5分钟充好、9分钟充饱，零下30℃环境下也只需额外增加3分钟充电时间。\n性能方面，Z9S搭载易三方技术平台，最大马力达到1210PS，零百加速2.68秒。智能化方面，则首次搭载超级智能体「迪迪虾」与Diva智能伙伴，并全系标配天神之眼5.0辅助驾驶系统。\n预售期间，订车用户可获得18个月免费闪充权益、价值5000元的内外饰选装基金，以及专属磁吸生态礼包。\n设计上，腾势Z9S采用全新的「优雅之势」设计语言。\n车头采用官方称为「流星定格」的设计，车身侧面通过流畅的腰线营造修长感，车尾则配备与前灯呼应的流星尾迹灯组。外观提供晨曦紫、午夜蓝、峡湾绿、星曜黑、柔沙灰、松石青、霜玉银七种配色。\n车内的豪华配置也比较丰富：前排双零重力座椅、后排豪华座椅、Nappa真皮、高定麂皮顶棚，以及后排宽大扶手等均有配备。\n空间方面，前备厢容积120L，后备厢容积470L，并支持后排座椅一键放倒。对于一台定位豪华的中大型轿车来说，装载能力也考虑得比较充分。\n新车搭载第二代刀片电池及闪充技术，官方公布的纯电续航达到1100km，并将其称为全球第一。\n充电速度同样给出了比较激进的数据：5分钟充好、9分钟充饱；在零下30℃环境下，充电时间仅额外增加3分钟。\n配合比亚迪正在推进的「闪充中国」布局，截至目前，全国已建成超过7000座闪充站。官方规划中，一二线城市覆盖范围将达到3公里，三四线城市5公里，五六线城市6公里，城区90%的区域有望在5公里内找到闪充站。\n高速场景下，闪充站未来将覆盖接近三分之一的高速服务区，平均间隔100多公里。\n当然，1100km续航和9分钟充饱最终能否在各种实际用车环境中兑现，还要看量产车型的具体测试表现。\n新车最大马力达到1210PS，官方公布零百加速时间为2.68秒，并将这两项数据定位为50万元以内豪华轿车全球第一。\n易三方还带来了分体式后轮转向，最大转向角度达到10°，最小转弯半径仅4.75米。此外，圆规掉头、易三方泊车等功能也没有缺席。\n比较有意思的是，新车还加入了「新手漂移模式」，试图把过去门槛较高的漂移动作变成普通用户也能体验的功能。\n底盘方面，Z9S配备云辇-A智能空气车身控制系统，并搭载路面预瞄2.0，兼顾操控和舒适性。\n安全方面，官方公布的干湿路面防甩尾双移线测试成绩分别为141km/h和131km/h，均宣称达到全球第一。",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518830.html",
+      "publishedAt": "2026-12-22T09:50:34.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "ifanr-cn-3e208c197a",
+      "title": "Claude安卓端更新被曝采集大量隐私，开发者建议卸载",
+      "originalTitle": "使用 Claude 的最好方法就是卸载 Claude",
+      "summary": "Anthropic近期推送的Claude安卓版更新被爆料加入大量强力风控采集，涉及GPU指纹、输入法及局域网设备等数十项权限，引发隐私争议。",
+      "articleZh": "近日，多位开发者对 Anthropic 旗下 Claude 安卓端最新发布的 v1.261210.19（1019）与 v1.261211.19（1119）版本进行了逆向拆包，发现其内置了极重的自研风控采集系统。\n\n根据拆包报告，1019 版本新增了 53 项 API 采集器，其中包括通过 OpenGL ES 2.0 离屏渲染建立手机「GPU 指纹」，用于检测模拟器或云手机。而在随后迅速推出的 1119 版本中，采集的系统权限更是激增至 72 个，不仅会查询 WAPI 协议以识别国行手机、调用 MediaDRM API 检查数字版权管理等级，甚至还会扫描谷歌输入法（Gboard）中的中文（zh_CN）字段、统计局域网设备数量、检测网络代理及读取剪贴板元数据等。\n\n这些超常规的权限获取引发了广泛的隐私与安全担忧。虽然上述严格的风控主要集中在安卓端，iOS 和 macOS 暂未受到波及，但业内安全专家和部分开发者仍建议付费用户出于隐私保护考虑，暂时卸载手机端的 Claude 客户端，转而使用网页版或其他更安全的途径。",
+      "keyPoints": [
+        "Claude安卓端近期两次更新被曝加入多达72项系统API采集权限。",
+        "新增采集包括GPU指纹、WAPI协议、Gboard中文输入法字段及局域网设备等敏感信息。",
+        "此举旨在加强风控和防范逆向，但其采集深度已引发用户对隐私泄露的强烈担忧。",
+        "安全专家建议安卓用户暂时卸载移动端App，改用网页端以规避隐私风险。"
+      ],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.ifanr.com/1703684?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-22T08:45:49.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得警惕",
+      "sentimentLevel": "warning",
+      "heatScore": 82,
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "隐私安全",
+        "大模型"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "producthunt-ai-799d7395d3",
+      "title": "Claude 3D Builds",
+      "originalTitle": "Claude 3D Builds",
+      "summary": "<p> Describe an object and get a 3D model you can print </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthu",
+      "articleZh": "<p> Describe an object and get a 3D model you can print </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1376100?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/claude",
+      "publishedAt": "2026-12-22T06:55:12.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
+    },
+    {
+      "id": "qbitai-cn-d79d153617",
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "originalTitle": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "summary": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材” – 量子位 首页\n不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据\n无需佩戴数据手套或手部传感器，8台同步相机以400Hz捕捉人手与物体的高速交互，构建并标注千万帧高精度交互数据。\n东阳光北京未来实验室",
+      "articleZh": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材” – 量子位 首页\n不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据\n无需佩戴数据手套或手部传感器，8台同步相机以400Hz捕捉人手与物体的高速交互，构建并标注千万帧高精度交互数据。\n东阳光北京未来实验室，正积极探索面向新一代机器人灵巧操作的数据采集范式。\n从Skydive展现的零样本机器人控制能力，到GPT-Ada实现的跨任务泛化与自主纠错，OpenAI短短一周内的两项技术进展，正逐步打破机器人通用性与操作性能难以兼顾的长期局面。随着模型泛化能力的持续突破，从机器人通用控制迈向像人一样的高精度灵巧操作，将成为具身智能下一阶段的核心命题。\n而如何突破现有人类示范数据在空间精度与时间分辨率上的局限，实现灵巧操作数据高质量、标准化的规模化供给，或将成为灵巧操作迎来“GPT时刻”的关键一步。\n面向这一技术拐点，东阳光北京未来实验室构建了一套 400Hz多相机人手与物体交互采集系统 ，并发布 高频交互数据集DexHOI 与 多视角三维重建算法SilHand (ICLR 2027)。\n该系统集400Hz高速同步采集、无穿戴传感器采集、毫米级三维手部重建三大核心能力于一体，旨在为下一代机器人灵巧操作提供 高精度、高时间分辨率 的数据基础设施。\n拿起一支笔、旋转一个螺母、在指尖拨动小球，这些看似简单的动作，背后却涉及复杂的手指协同、接触切换与物体动力学。\n东阳光北京未来实验室主任、东阳光光谷东智控股首席研发官赵秭杭博士认为：要让机器人学会这些精细操作，现有示范数据仍面临两大核心瓶颈。\n以第一视角视觉重建为例，现有部分手部重建方法的平均顶点误差仍处于厘米级。然而，对于灵巧操作而言，一厘米的偏差，就可能彻底改变手与物体之间的接触关系。\n当人类用食指和中指夹住一支笔时，厘米级的重建误差，可能导致笔穿透手掌，甚至让原本正确的手指夹持关系被错误还原。\n一个人类可以轻松完成的动作，在重建数据中却可能变成一段违背物理规律的运动轨迹。\n失之毫厘，谬以千里。当示范数据连哪根手指在接触物体都无法准确描述时，机器人又如何学会精细操控？\n以转笔为例，笔在指间高速流转，手指运动与接触关系瞬息万变。\n30Hz数据的相邻帧间隔约为33毫秒，而400Hz采集可将这一间隔缩短至 2.5毫秒 。\n低频数据或许能够记录动作的结果，却可能遗漏决定结果的关键过程——细微的手指运动、瞬时的接触切换以及快速变化的物体运动状态。\n而这些信息，恰恰是机器人理解物体动力学、学习高速灵巧操作策略的关键。\n如果说数据规模决定了机器人能见识多少种操作，那么数据的空间精度与时间分辨率，则关乎机器人能否真正掌握这些操作。\n为了获取自然、精细的人手与物体交互数据，东阳光北京未来实验室自主研发了 高精度裸手数据采集平台Xapture Studio 01 (XS0",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518786.html",
+      "publishedAt": "2026-12-22T06:31:15.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "yt-ff3f729039",
+      "title": "I Asked Claude Opus 5.6 to Impress Me...",
+      "originalTitle": "I Asked Claude Opus 5.6 to Impress Me...",
+      "summary": "Claude Opus and Sonnet 5.6 are here. Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futur",
+      "articleZh": "Claude Opus and Sonnet 5.6 are here. Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/ 👍 Facebook: https://www.facebook.com/mattrwolfe Resources From Today's Video: Claude 5.6 Announcement: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Full Livestream: https://www.youtube.com/watch?v=e_MSUMAZ3B0 Sonnet Slide Edits: https://x.com/claudeai/status/2135145212263690320 Claude Pricing: https://claude.com/pricing Claude 3D Builds: https://claude.com/resources/articles/claude-3d-builds Holiday Usage Boost: https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion FrontierCode 2.0: https://cognition.com/blog/frontier-code-2.0 BenchCAD Demo: https://benchcad.com/blog/benchcad-2 Artificial Analysis: https://artificialanalysis.ai/leaderboards/models BuseyBench Comparison: https://www.buseybench.com/compare?runs=run-claude-opus-5-6-openrouter-1797888258701-bh2zd%2Crun-claude-sonnet-5-6-openrouter-1",
+      "keyPoints": [],
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i3.ytimg.com/vi/JZEhiOPv0Fs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+      "publishedAt": "2026-12-22T06:20:38.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "qbitai-cn-74df241bfe",
+      "title": "5系报价跌破23万？！宝马降价降出热搜了",
+      "originalTitle": "5系报价跌破23万？！宝马降价降出热搜了",
+      "summary": "5系报价跌破23万？！宝马降价降出热搜了 – 量子位 首页\n这两天，一张在网上流传的促销海报，把 2026款525Li 的国补后裸车价压到了 22.98万 元，530Li也不过 24.98万元 。\n要知道两年前，第八代宝马5系登陆中国市场时，525Li的官方指导价还是 43.99",
+      "articleZh": "5系报价跌破23万？！宝马降价降出热搜了 – 量子位 首页\n这两天，一张在网上流传的促销海报，把 2026款525Li 的国补后裸车价压到了 22.98万 元，530Li也不过 24.98万元 。\n要知道两年前，第八代宝马5系登陆中国市场时，525Li的官方指导价还是 43.99万元 。而放在2017年，22.98万元按指导价，只够买一台 1.5T三缸的宝马1系三厢版 。\n很快，有关 “宝马5系裸车价跌破23万”“宝马5系降价促销” 的词条登上热搜，不少人感到震惊，更有老车主直呼“背刺”。\n官方建议零售价并未调整，网传价格是 叠加了指定金融分期、国家以旧换新补贴 等多项条件后的结果，具体以经销商说明为准。\n换句话说，海报上的22.98万元，并非所有消费者都能拿到。海报底部也注明了置换金额与门店权益限制。\n同时也有多家媒体向宝马4S店核实，海报中涉及的525Li豪华套装，本身已处于停产清库阶段，能不能买到全看门店库存；目前在售的2026款5系也临近产品更新周期，属于最后一批清库车。\n综合各地经销商的反馈，现款5系全款落地普遍在 27万至29万元 左右。\n即便抛开那张网传海报，5系如今的终端成交价，与36.8万元的官方指导价之间，依然横着 十万元左右 的落差。\n回顾2024年1月， 第八代宝马5系 上市时，国产长轴距版定价还在 43.99万～52.59万元 ，年底改款时仍守住了这一区间。\n到了今年2月，2026款5系上市，起售价直接下调至36.8万元，比上一年款便宜了7.19万元，同时在入门版上补齐了 自动泊车辅助系统Pro、座椅通风、四区空调 等配置。\n然而官降并没能替经销商卸下包袱。今年8月，北京就有门店报出了28万元左右的525Li分期裸车价，直到年底，这轮低价再次把5系推上了热搜。\n两年半前，国内车市价格战打得正酣，宝马一度主动收缩销量目标。\n面对外界关于“退出价格战”的传闻，宝马中国当时表态称，将 重点关注业务质量，支持经销商稳健经营 。既想护住价格体系，也想让经销商把生意做长久。\n只是市场没给太多喘息的机会。2026年开年，宝马率先下调了旗下31款车型的官方指导价，部分车型降幅超过30万元。\n彼时5系、3系、X3等走量主力尚未被纳入其中，但仅仅一个月后，5系还是迎来了年度改款的大幅官降。\n纵向看，乘联会零售数据显示，今年前11个月，宝马5系在国内累计卖出约8万辆，同比下滑约23%。\n单月来看，今年5系仅有1月销量破万，其余月份大多在六七千辆上下徘徊。\n对于预算四五十万元的中国消费者来说， 奔驰E级、宝马5系、奥迪A6L 一度是绕不开的三个名字，德系豪华品牌在中大型轿车市场长期握有绝对的话语权。\n横向再看中大型轿车市场的竞争格局。今年11月的国内中大型轿车市场表现如图：\n5系的官方指导价虽仍停在30万元以上，终端报价却早已滑入国产新能源轿车厮杀最激烈的",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518770.html",
+      "publishedAt": "2026-12-22T06:18:37.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "hn-af7638f9f3",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "originalTitle": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "summary": "【原文内容】\nNot cool Claude, I'm just trying to audit the security of my own website @ian ✦ 7h edited 0 1 React 0 reactions Insightful Taught you",
+      "articleZh": "【原文内容】\nNot cool Claude, I'm just trying to audit the security of my own website @ian ✦ 7h edited 0 1 React 0 reactions Insightful Taught you something or changed your mind 0 Well-sourced Backed by good evidence 0 Useful Something you can act on 0 Overhyped More noise than substance 0 Unsettling Will keep you up at night 0 Debatable A fair case can be made on both sides 0 Funny Made you laugh 0\n\n【Hacker News 工程师高赞评论】\n- How are you running these? Pointing it at the source code or just a link to the site? I’ve been using opus for security audits at work and I haven’t had a single refusal. I use it through GitHub copilot though so maybe that has different restrictions?\n- This is something I didn’t think about. If it’s gets really cheap and easy to exploit such issues using LLMs but defending costs exorbitant amounts. Here having the best model even slightly better would be a huge advantage.\n- Claude won&#x27;t finish my geonology project (my family) for biological reasons. They bought the election now they are going to capture every bit of value of left in the US economy with their paid pawns\n- The fact you you spent over 700 bucks it should make you dinner let alone do a basic xss aud",
+      "keyPoints": [],
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://news.ycombinator.com/item?id=51002442",
+      "publishedAt": "2026-12-22T06:05:14Z",
+      "importance": 10,
+      "isHighlight": true,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Hacker News"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
+    },
+    {
+      "id": "ifanr-cn-3b165ce5b0",
+      "title": "对话本末科技创始人张笛：具身智能时代的硬件重构",
+      "originalTitle": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+      "summary": "本末科技创始人张笛探讨了具身智能大模型兴起背景下，机器人硬件（如电机、减速器）如何向模型能力靠拢并实现深度的软硬件融合。",
+      "articleZh": "在具身智能快速发展的当下，“给智能以身体”不仅改变了AI算法的演进方向，也对底层的机械工业硬件提出了全新要求。作为主营直驱技术和轮足机器人的本末科技创始人兼 CEO，张笛在近期访谈中分享了机器人行业正在经历的深刻变革。\n\n张笛指出，过去机器人关节普遍采用“高速电机+减速器”的组合来减轻重量并增大扭矩，这与传统汽车使用变速箱的逻辑类似。然而，随着大模型对机器人操作精细度和环境反馈（如力矩透明度）的要求越来越高，传统的机械齿轮结构开始受到审视。AI大模型的发展速度日新月异，促使硬件设计必须主动向模型的能力边界靠拢，实现从底层动力到上层控制的无缝协同。\n\n这种软硬件的交融正在重塑整个机器人产业链。从直驱动力模组在智能健身器材和洗地机上的创新应用，到人形机器人对手部抓取和力觉反馈的极致追求，硬件工程师与AI研究人员正联手推动具身智能迈向更加精准、高效的下一阶段。",
+      "keyPoints": [
+        "具身智能的爆发正在倒逼底层机器人硬件（如电机、齿轮、减速器）进行全方位重构。",
+        "“力矩透明度”成为衡量机械传动系统是否能与AI大模型完美协同的关键指标。",
+        "大模型驱动机器人的感知与执行能力升级，硬件设计开始高度向AI模型的需求靠拢。"
+      ],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-22T05:08:47.000Z",
+      "importance": 7,
+      "isHighlight": false,
+      "sentiment": "好评偏多",
+      "sentimentLevel": "positive",
+      "heatScore": 82,
+      "tags": [
+        "具身智能",
+        "机器人",
+        "硬件创新",
+        "大模型"
+      ],
+      "feedback": null
+    },
     {
       "id": "gh-1bc09ef41c",
       "title": "OpenClaw 跨平台开源 AI 助手与消息网关",
@@ -1384,6 +1708,42 @@
         "科技伦理"
       ],
       "feedback": null
+    },
+    {
+      "id": "producthunt-ai-69d276b38b",
+      "title": "GPT-Ada",
+      "originalTitle": "GPT-Ada",
+      "summary": "<p> OpenAI's new frontier model for chips, code and robots </p> <p> <a href=\"https://www.producthunt.com/products/gpt-ada?utm_campaign=produ",
+      "articleZh": "<p> OpenAI's new frontier model for chips, code and robots </p> <p> <a href=\"https://www.producthunt.com/products/gpt-ada?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374917?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/gpt-ada",
+      "publishedAt": "2026-12-21T14:55:25.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
     },
     {
       "id": "tool-claude-56-20261221",
@@ -3072,6 +3432,42 @@
         "3D复原"
       ],
       "feedback": null
+    },
+    {
+      "id": "producthunt-ai-a75baf53ca",
+      "title": "MotionUIKit",
+      "originalTitle": "MotionUIKit",
+      "summary": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=produc",
+      "articleZh": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367133?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/motionuikit",
+      "publishedAt": "2026-12-17T10:20:25.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
     },
     {
       "id": "tool-deepseek-v41-flash-20261217",
