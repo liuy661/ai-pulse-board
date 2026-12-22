@@ -1,0 +1,65 @@
+name: Auto Update AI Pulse Feed & Deploy Pages
+
+on:
+  schedule:
+    # 每 6 小时自动抓取并 AI 总结一次最新全球 AI 资讯与 YouTube 博主更新
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "ai-pulse-deploy"
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch latest AI news, community feedback & YouTube videos
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          AI_MODEL: ${{ secrets.AI_MODEL }}
+        run: node scripts/update-feed.mjs
+
+      - name: Commit updated feed.json if changed
+        run: |
+          git config user.name "AI Pulse Bot"
+          git config user.email "actions@github.com"
+          git add data/feed.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-update AI Pulse feed ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          else
+            echo "No new items to commit."
+          fi
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static PWA artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
