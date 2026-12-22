@@ -1,38 +1,87 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-22T09:30:00+08:00",
+  "version": 2,
+  "updatedAt": "2026-12-22T10:25:00+08:00",
   "retentionDays": 30,
   "rssFeeds": [
     {
+      "id": "qbitai-cn",
+      "name": "量子位",
+      "url": "https://www.qbitai.com/feed",
+      "category": "industry",
+      "region": "cn",
+      "aiOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "jiqizhixin-cn",
+      "name": "机器之心",
+      "url": "https://www.jiqizhixin.com/rss",
+      "category": "industry",
+      "region": "cn",
+      "aiOnly": false,
+      "enabled": true
+    },
+    {
+      "id": "36kr-cn",
+      "name": "36氪 AI",
+      "url": "https://36kr.com/feed",
+      "category": "industry",
+      "region": "cn",
+      "aiOnly": true,
+      "enabled": true
+    },
+    {
+      "id": "ifanr-cn",
+      "name": "爱范儿 AI",
+      "url": "https://www.ifanr.com/feed",
+      "category": "industry",
+      "region": "cn",
+      "aiOnly": true,
+      "enabled": true
+    },
+    {
+      "id": "sspai-cn",
+      "name": "少数派 AI工具",
+      "url": "https://sspai.com/feed",
+      "category": "new-tool",
+      "region": "cn",
+      "aiOnly": true,
+      "enabled": true
+    },
+    {
       "id": "openai-blog",
-      "name": "OpenAI News",
+      "name": "OpenAI 官方",
       "url": "https://openai.com/news/rss.xml",
       "category": "new-model",
       "region": "global",
+      "aiOnly": false,
       "enabled": true
     },
     {
       "id": "google-ai-blog",
-      "name": "Google AI Blog",
+      "name": "Google AI 官方",
       "url": "https://blog.google/technology/ai/rss/",
       "category": "new-model",
       "region": "global",
+      "aiOnly": false,
       "enabled": true
     },
     {
       "id": "huggingface-blog",
-      "name": "Hugging Face Blog",
+      "name": "Hugging Face",
       "url": "https://huggingface.co/blog/feed.xml",
       "category": "new-model",
       "region": "global",
+      "aiOnly": false,
       "enabled": true
     },
     {
       "id": "simon-willison",
-      "name": "Simon Willison's Weblog",
+      "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "category": "new-tool",
       "region": "global",
+      "aiOnly": false,
       "enabled": true
     },
     {
@@ -41,6 +90,7 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "category": "industry",
       "region": "global",
+      "aiOnly": false,
       "enabled": true
     },
     {
@@ -49,6 +99,7 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "category": "industry",
       "region": "global",
+      "aiOnly": false,
       "enabled": true
     },
     {
@@ -57,24 +108,25 @@
       "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
       "category": "new-tool",
       "region": "global",
+      "aiOnly": false,
       "enabled": true
     }
   ],
   "communitySources": {
     "hackerNews": {
       "enabled": true,
-      "queries": ["AI model release", "LLM tool review", "Claude", "OpenAI", "DeepSeek", "AI agent"],
-      "minPoints": 80
+      "queries": ["AI model", "LLM", "Claude", "OpenAI", "DeepSeek", "AI agent"],
+      "minPoints": 100
     },
     "reddit": {
       "enabled": true,
       "subreddits": ["LocalLLaMA", "artificial", "ClaudeAI", "OpenAI"],
-      "minScore": 120
+      "minScore": 150
     },
     "githubTrending": {
       "enabled": true,
       "topics": ["ai-agent", "llm", "mcp"],
-      "minStars": 200
+      "minStars": 300
     }
   },
   "youtubeChannels": [

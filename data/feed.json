@@ -1,1574 +1,381 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T02:34:59.646Z",
+    "lastUpdated": "2026-12-22T10:30:00+08:00",
     "aiSummarized": true,
-    "pipelineVersion": "1.0.0",
-    "sourcesCount": 18
+    "pipelineVersion": "2.0.0",
+    "sourcesCount": 23
   },
   "items": [
     {
-      "id": "gh-1bc09ef41c",
-      "title": "OpenClaw：跨平台全能AI自动化工具",
-      "originalTitle": "openclaw/openclaw (⭐ 396,579)",
-      "summary": "GitHub热门开源项目OpenClaw，支持任意操作系统与平台，号称真正能干实事的AI助手。",
-      "category": "new-tool",
-      "sourceName": "GitHub Trending",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://github.com/openclaw/openclaw",
-      "publishedAt": "2026-12-22T01:55:19Z",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 95,
-      "tags": [
-        "GitHub热榜",
-        "AI Agent",
-        "自动化工具",
-        "跨平台"
+      "id": "cn-deepseek-ascend-rsi-20261222",
+      "title": "DeepSeek 披露“英伟达+华为昇腾”联合训练突破：用 AI 自递归给国产芯片写算子",
+      "originalTitle": "DeepSeek V4.1 联合国产算力集群训练与自递归算子优化",
+      "summary": "深度求索首次明确披露新模型采用英伟达 GPU 与华为昇腾 950DT 算力集群联合训练，并通过自递归评测集大幅拉升国产芯片效率。",
+      "articleZh": "2026年12月，中国大模型领域最受瞩目的产业突破来自深度求索（DeepSeek）。在推出 V4.1-Flash-1214 的同时，DeepSeek 首次明确披露，其前沿模型已经不再完全依赖单一海外算力，而是通过英伟达 GPU 与华为昇腾 950DT 算力集群完成了大规模联合训练。\n\n为了解决国产芯片底层算子生态相对薄弱的行业痛点，DeepSeek 团队专门构建了名为 Internal-Ascend-Kernel-Bench 的内部基准评测集，走通了“自递归训练（RSI）”路线——直接让大模型自己去编写、调试并优化面向昇腾芯片的高性能底层算子，从而反哺自身在国产算力集群上的训练与推理吞吐。\n\n业内普遍认为，这标志着“国芯+国模”已经跨过早期的“能跑起来（推理适配）”阶段，正式进入联合预训练的深度共生期。配合通义千问、智谱 GLM 在国产算力集群上的同步盲测落地，中国 AI 产业正在加速构建不依赖单一 CUDA 生态的独立技术栈。",
+      "keyPoints": [
+        "DeepSeek 首次实现英伟达 GPU 与华为昇腾 950DT 算力集群联合训练前沿模型",
+        "构建 Internal-Ascend-Kernel-Bench，用“AI 给芯片写算子”的自递归方式突破生态短板",
+        "国产算力从单纯推理适配升级为参与前沿大模型预训练，形成非 CUDA 路线合力"
       ],
-      "feedback": {
-        "useCases": [
-          "跨平台系统自动化任务",
-          "日常办公流程全托管"
-        ],
-        "pros": [
-          "支持全平台生态",
-          "实用性强功能全面"
-        ],
-        "cons": [
-          "配置相对复杂",
-          "存在一定安全风险"
-        ]
-      }
-    },
-    {
-      "id": "gh-1798a34a58",
-      "title": "Agency-Agents：一站式全功能AI代理团队开源项目",
-      "originalTitle": "msitarzewski/agency-agents (⭐ 177,201)",
-      "summary": "提供涵盖前端、社区运营等多个专业角色的AI虚拟专家团队，具备独立人格与标准化交付流程。",
-      "category": "new-tool",
-      "sourceName": "GitHub Trending",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "publishedAt": "2026-12-22T01:49:00Z",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 95,
-      "tags": [
-        "AI代理",
-        "开源项目",
-        "团队协作",
-        "自动化"
-      ],
-      "feedback": {
-        "useCases": [
-          "快速搭建多角色虚拟开发团队",
-          "自动化处理社区运营与前端开发",
-          "复杂AI工作流的分工协作"
-        ],
-        "pros": [
-          "角色分工明确且自带专业性格",
-          "开箱即用的规范化交付流程"
-        ],
-        "cons": [
-          "多代理协同需要磨合期",
-          "配置和上手门槛相对较高"
-        ]
-      }
-    },
-    {
-      "id": "gh-fbb2b1d81c",
-      "title": "n8n：集成原生AI能力的开源工作流自动化平台",
-      "originalTitle": "n8n-io/n8n (⭐ 214,893)",
-      "summary": "知名字面代码工作流平台n8n整合原生AI功能，支持可视化构建与自定义代码，拥有400+集成。",
-      "category": "new-tool",
-      "sourceName": "GitHub Trending",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://github.com/n8n-io/n8n",
-      "publishedAt": "2026-12-22T01:30:35Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 95,
-      "tags": [
-        "工作流自动化",
-        "n8n",
-        "开源平台",
-        "AI集成"
-      ],
-      "feedback": {
-        "useCases": [
-          "企业级业务流程自动化",
-          "AI驱动的数据管道搭建"
-        ],
-        "pros": [
-          "集成生态极其丰富",
-          "支持私有化部署"
-        ],
-        "cons": [
-          "高级功能学习曲线陡峭"
-        ]
-      }
-    },
-    {
-      "id": "gh-c6cf066bb8",
-      "title": "UI-UX-Pro-Max-Skill：多平台专业UI设计智能体",
-      "originalTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 166,494)",
-      "summary": "为跨平台专业UI/UX设计提供设计智能与决策支持的AI技能工具。",
-      "category": "new-tool",
-      "sourceName": "GitHub Trending",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "publishedAt": "2026-12-22T01:05:36Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 95,
-      "tags": [
-        "UI设计",
-        "UX",
-        "设计智能",
-        "多平台"
-      ],
-      "feedback": {
-        "useCases": [
-          "多平台应用界面设计规划",
-          "辅助产品经理和开发者进行UI决策"
-        ],
-        "pros": [
-          "提供专业级的设计智能支持",
-          "覆盖多平台适配场景"
-        ],
-        "cons": [
-          "无法完全替代人类设计师的审美",
-          "具体落地效果依赖使用上下文"
-        ]
-      }
-    },
-    {
-      "id": "simon-willison-c051e19295",
-      "title": "Claude 5.6 Opus 登顶 Artificial Analysis 智能指数",
-      "originalTitle": "Quoting Artificial Analysis",
-      "summary": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 以更低成本登顶智能指数榜首。",
-      "category": "new-tool",
-      "sourceName": "Simon Willison's Weblog",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "publishedAt": "2026-12-21T23:59:32.000Z",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "国内产业追踪 / 量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/",
+      "publishedAt": "2026-12-22T09:10:00+08:00",
       "importance": 10,
       "isHighlight": true,
       "sentiment": "强烈推荐",
       "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Anthropic",
-        "Claude 5.6",
-        "大模型测评",
-        "AI性价比"
-      ],
-      "feedback": {
-        "useCases": [
-          "复杂逻辑推理与长文本分析",
-          "高性价比企业AI任务处理"
-        ],
-        "pros": [
-          "智能评分达到新高度",
-          "单任务成本大幅下降"
-        ],
-        "cons": [
-          "高强度使用可能触及额度限制",
-          "高峰期响应速度有待观察"
-        ]
-      }
+      "heatScore": 97,
+      "tags": ["DeepSeek", "华为昇腾", "国产算力", "国内大事件"],
+      "feedback": null
     },
     {
-      "id": "simon-willison-8afd950883",
-      "title": "Anthropic 发布 Claude 5.6 孙子与大锤版本并翻倍额度",
-      "originalTitle": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "Anthropic 推出重大升级的 Claude Sonnet 5.6 与 Opus 5.6，并为订阅者提供假日期间双倍限额与重置。",
-      "category": "new-tool",
-      "sourceName": "Simon Willison's Weblog",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "id": "cn-doubao-monetization-geo-20261221",
+      "title": "字节豆包“分级付费”跑通商业闭环，年底国内企业疯狂押注 GEO（AI搜索优化）",
+      "originalTitle": "字节豆包分级订阅常态化与国内 AI 流量入口之争",
+      "summary": "字节豆包稳居国内 C 端 AI 应用头把交椅，多档付费订阅进入成熟期；同时 AI 替代传统搜索成为流量新入口，GEO 成为企业年底营销显学。",
+      "articleZh": "在2026年收官阶段，中国 C 端 AI 应用的商业化格局逐渐明朗。字节跳动旗下“豆包”凭借流畅的多模态交互闭环，月活规模稳固在数亿级别，继续领跑国内消费级市场。\n\n面对海量免费用户带来的高昂 Token 推理成本，字节跳动推行的“标准版 / 加强版 / 专业版”多档分级付费体系在12月进入成熟常态化阶段。付费权益不再只是简单增加对话次数，而是深度绑定了高质量 PPT 自动生成、复杂表格数据分析与长文档深度整理等刚需办公场景，为国内 C 端 AI 应用探索出了清晰的变现样板。\n\n与此同时，随着越来越多消费者习惯直接向豆包、DeepSeek、通义千问和 Kimi 提问而不是打开传统搜索引擎，12月国内营销界围绕 GEO（生成式引擎优化）的讨论彻底爆发。如何让自家品牌和产品数据更容易被主流大模型检索并优先推荐，正成为企业年底数字资产重构的新焦点。",
+      "keyPoints": [
+        "豆包稳居国内 C 端头部，多档分级付费靠 PPT/数据分析等生产力场景跑通商业闭环",
+        "大模型正在取代传统搜索成为新流量入口，GEO（生成式引擎优化）迎来元年爆发",
+        "国内大模型竞争从单纯卷参数转向“算力成本控制 + 付费转化 + 生态入口争夺”"
+      ],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "36氪 AI / 行业观察",
+      "sourceType": "news",
+      "url": "https://36kr.com/",
+      "publishedAt": "2026-12-21T16:40:00+08:00",
       "importance": 9,
       "isHighlight": true,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Claude Sonnet",
-        "Claude Opus",
-        "Anthropic",
-        "模型升级"
-      ],
-      "feedback": {
-        "useCases": [
-          "日常编程与文本创作",
-          "假日期间的高频AI辅助工作"
-        ],
-        "pros": [
-          "能力显著增强且价格保持不变",
-          "提供双倍使用额度福利"
-        ],
-        "cons": [
-          "节日期间服务器压力可能增大",
-          "部分地区网络限制依然存在"
-        ]
-      }
-    },
-    {
-      "id": "gh-dc17f0f4fb",
-      "title": "AutoGPT：为你提供多领域AI专家团队",
-      "originalTitle": "Significant-Gravitas/AutoGPT (⭐ 188,667)",
-      "summary": "老牌开源AI Agent项目AutoGPT，为用户提供研究、内容创作、销售和运营等全方位的AI专家支持。",
-      "category": "new-tool",
-      "sourceName": "GitHub Trending",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "publishedAt": "2026-12-21T23:26:31Z",
-      "importance": 8,
-      "isHighlight": false,
       "sentiment": "好评偏多",
       "sentimentLevel": "positive",
-      "heatScore": 95,
-      "tags": [
-        "AutoGPT",
-        "AI Agent",
-        "自动化运营",
-        "开源工具"
-      ],
-      "feedback": {
-        "useCases": [
-          "市场调研与竞品分析",
-          "自动化内容生产与分发"
-        ],
-        "pros": [
-          "多Agent协作功能强大",
-          "支持托管与自托管双模式"
-        ],
-        "cons": [
-          "API代币消耗速度快",
-          "复杂任务容易跑偏"
-        ]
-      }
+      "heatScore": 91,
+      "tags": ["字节豆包", "商业化", "GEO", "国内大事件"],
+      "feedback": null
     },
     {
-      "id": "theverge-ai-73718ec6f8",
-      "title": "英伟达安全丑闻引发美国会收紧芯片出口管制",
-      "originalTitle": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "在英伟达发生重大安全丑闻后，美国国会迅速通过三项芯片出口管制法案并送交总统签署。",
+      "id": "cn-zhipu-kimi-minimax-race-20261220",
+      "title": "国产大模型年终竞速：智谱 GLM 量价齐升，Kimi K3 与 MiniMax M4 死磕万亿级强化学习",
+      "originalTitle": "智谱、月之暗面与 MiniMax 2026 年底技术与商业进展盘点",
+      "summary": "国内头部大模型创业公司呈现分化与成熟：智谱 API 收入与调用量双涨，月之暗面 Kimi K3（2.8T 开源）与 MiniMax M4（3T 强化学习）持续刷新技术上限。",
+      "articleZh": "2026年12月，中国第一梯队大模型独角兽的技术路线与商业化分工愈发清晰，不再一味打低价消耗战，而是向“高能力定价”和“超大规模强化学习”纵深推进。\n\n智谱 AI 在 12 月持续推进 GLM-5.3-Flash 等新版本在国产算力集群上的大规模盲测与政企落地。公开行业观察显示，智谱下半年 API 平均单价与 Token 总调用量罕见实现了“量价齐升”，说明企业客户愿意为更稳定的复杂推理与工具调用能力付费，行业正走出早期的恶性价格战。\n\n在前沿技术探索侧，月之暗面凭借 2.8 万亿参数的开源旗舰 Kimi K3 在全球开源榜和盲测竞技场中保持了极高声誉；而 MiniMax 则因在 3T 级别超大参数模型 M4 上跑通大规模强化学习（RL）而引发技术圈高度关注，国产模型在超大规模架构与推理训练上的国际话语权显著增强。",
+      "keyPoints": [
+        "智谱 AI 推进 GLM-5.3-Flash 国产算力落地，API 均价与调用量实现“量价齐升”",
+        "月之暗面 2.8T 开源模型 Kimi K3 在全球社区保持高口碑，MiniMax M4 跑通 3T 级 RL",
+        "国产大模型逐步摆脱低价内卷，转向能力溢价与核心架构突破"
+      ],
       "category": "industry",
-      "sourceName": "The Verge AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "publishedAt": "2026-12-21T23:05:26.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得警惕",
-      "sentimentLevel": "warning",
-      "heatScore": 76,
-      "tags": [
-        "英伟达",
-        "芯片出口",
-        "美国国会",
-        "监管合规"
-      ],
-      "feedback": {
-        "useCases": [
-          "科技企业海外合规审查",
-          "半导体出口政策风险评估"
-        ],
-        "pros": [
-          "跨党派达成高度一致打击安全漏洞"
-        ],
-        "cons": [
-          "可能对全球芯片供应链带来更大不确定性"
-        ]
-      }
-    },
-    {
-      "id": "ph-revolte-20-software-factory-20261222",
-      "title": "Product Hunt 爆火新工具：Revolte 2.0 打造“全天候 AI 软件工厂”",
-      "originalTitle": "Revolte 2.0 — The Always-On AI Software Factory",
-      "summary": "Revolte 2.0 在 Product Hunt 冲上热榜，它不再是单点对话式写代码，而是模拟一整支 24 小时运转的虚拟研发团队，自动完成开发、修 Bug 与部署，人类只需像技术总监一样做最终审批。",
-      "category": "new-tool",
-      "sourceName": "Product Hunt",
-      "sourceType": "community",
-      "url": "https://www.producthunt.com/",
-      "publishedAt": "2026-12-22T06:30:00+08:00",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 87,
-      "tags": [
-        "Product Hunt",
-        "AI研发工厂",
-        "自动化开发"
-      ],
-      "feedback": {
-        "useCases": [
-          "独立开发者/小团队维护多个 SaaS 项目：晚上提需求单，早上起床直接 Review PR 并一键上线",
-          "把重复的客户定制需求、表单/看板改造外包给平台自动跑通"
-        ],
-        "pros": [
-          "工作流闭环完整，从 Issue 到测试再到部署一气呵成，大幅减少人类来回复制粘贴",
-          "审批视图清晰，适合习惯管项目而非逐行写代码的产品经理和创始人"
-        ],
-        "cons": [
-          "复杂核心业务逻辑一旦跑偏，回溯 Agent 改动的排查成本不低；订阅费对个人玩家偏贵"
-        ]
-      }
-    },
-    {
-      "id": "techcrunch-ai-70e02b673f",
-      "title": "微软CEO纳德拉抨击AI实验室制造网络安全危机",
-      "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "萨提亚·纳德拉发文批评各大AI实验室一手制造了网络安全危机，却又从中获利。",
-      "category": "industry",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "publishedAt": "2026-12-21T21:55:48.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得警惕",
-      "sentimentLevel": "warning",
-      "heatScore": 76,
-      "tags": [
-        "微软",
-        "纳德拉",
-        "网络安全",
-        "行业批判"
-      ],
-      "feedback": {
-        "useCases": [
-          "企业安全战略制定",
-          "审视AI商业化背后的安全代价"
-        ],
-        "pros": [
-          "直面行业痛点，揭露商业利益与安全的冲突"
-        ],
-        "cons": [
-          "作为科技巨头CEO表态，难免带有竞争博弈色彩"
-        ]
-      }
-    },
-    {
-      "id": "techcrunch-ai-3dba398731",
-      "title": "OpenAI为网络安全专业人士放宽模型限制",
-      "originalTitle": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "面对企业客户的抱怨，OpenAI推出全新网络安全模型，旨在帮助防御者更快修复系统漏洞。",
-      "category": "new-model",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "publishedAt": "2026-12-21T21:35:40.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "OpenAI",
-        "网络安全",
-        "漏洞修复",
-        "企业服务"
-      ],
-      "feedback": {
-        "useCases": [
-          "企业系统安全漏洞防御",
-          "白帽黑客与安全团队日常运维"
-        ],
-        "pros": [
-          "有效响应了企业级客户对防御工具的需求"
-        ],
-        "cons": [
-          "放宽限制可能带来被恶意利用的双刃剑风险"
-        ]
-      }
-    },
-    {
-      "id": "yt-290b4a4820",
-      "title": "抢先体验Claude Opus 5.6：令人困惑的表现",
-      "originalTitle": "I Got Early Access to Opus 5.6… and I’m Confused",
-      "summary": "博主获得了Claude Opus 5.6的早期访问权限，但其实际表现却带来了诸多意料之外的困惑。",
-      "category": "youtube",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i3.ytimg.com/vi/vGr-k5-8p_I/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/vGr-k5-8p_I",
-      "publishedAt": "2026-12-21T20:59:48.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "褒贬不一",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "Claude",
-        "模型测评",
-        "AI体验",
-        "Opus 5.6"
-      ],
-      "feedback": {
-        "useCases": [
-          "尝鲜新模型",
-          "复杂任务测试"
-        ],
-        "pros": [
-          "早期版本获取渠道抢先",
-          "真实反馈不加掩饰"
-        ],
-        "cons": [
-          "表现难以捉摸，让人感到困惑"
-        ]
-      }
-    },
-    {
-      "id": "yt-65c911ce52",
-      "title": "Matt Wolfe带你实时探索最新AI工具与实验",
-      "originalTitle": "Let's See What AI Can Do Today",
-      "summary": "无剧本、充满未知的AI实时探索直播，测试新工具、热点新闻及各类趣味实验。",
-      "category": "youtube",
-      "sourceName": "Matt Wolfe",
-      "sourceType": "youtube",
-      "channelId": "UChpleBmo18P08aKCIgti38g",
-      "channelLang": "global",
-      "thumbnail": "https://i2.ytimg.com/vi/e_MSUMAZ3B0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
-      "publishedAt": "2026-12-21T20:50:44.000Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "AI直播",
-        "工具测评",
-        "科技趣闻",
-        "MattWolfe"
-      ],
-      "feedback": {
-        "useCases": [
-          "了解最新AI工具的第一手体验",
-          "寻找日常AI实验的灵感"
-        ],
-        "pros": [
-          "内容真实无剧本，互动性强",
-          "覆盖面广且充满趣味"
-        ],
-        "cons": [
-          "内容较为发散没有固定主题",
-          "深度解析相对较少"
-        ]
-      }
-    },
-    {
-      "id": "simon-willison-71cca59d69",
-      "title": "Datasette Files 插件：为 Datasette 增加文件存储与管理",
-      "originalTitle": "Datasette Files (Datasette Advent Day 21)",
-      "summary": "Datasette 圣诞日历第 21 天介绍 datasette-files 插件，支持文件存储和管理功能。",
-      "category": "new-tool",
-      "sourceName": "Simon Willison's Weblog",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "publishedAt": "2026-12-21T20:27:51.000Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Datasette",
-        "插件",
-        "文件管理",
-        "数据科学"
-      ],
-      "feedback": {
-        "useCases": [
-          "在 Datasette 中直接管理二进制文件",
-          "构建轻量级数据文档应用"
-        ],
-        "pros": [
-          "扩展了数据库的文件处理能力",
-          "支持多种后端存储插件"
-        ],
-        "cons": [
-          "仅适用于特定的 Datasette 生态",
-          "大文件存储性能受限"
-        ]
-      }
-    },
-    {
-      "id": "techcrunch-ai-b0e7b232a2",
-      "title": "谷歌将删除AI搜索与流量下滑博客归咎于编辑失误",
-      "originalTitle": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
-      "summary": "谷歌解释此前被删除的Cloud博客文章表达过于宽泛，并未准确反映Search团队的官方指导。",
-      "category": "industry",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "publishedAt": "2026-12-21T20:14:47.000Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "褒贬不一",
-      "sentimentLevel": "neutral",
-      "heatScore": 76,
-      "tags": [
-        "谷歌",
-        "AI搜索",
-        "流量下滑",
-        "公关回应"
-      ],
-      "feedback": {
-        "useCases": [
-          "网站流量与SEO策略调整参考",
-          "追踪谷歌搜索算法变动"
-        ],
-        "pros": [
-          "官方及时对敏感言论进行了澄清"
-        ],
-        "cons": [
-          "“编辑失误”的说法难以完全消除外界对AI搜索影响网站流量的担忧"
-        ]
-      }
-    },
-    {
-      "id": "yt-8dec583d4a",
-      "title": "Anthropic开源数学严谨的AI专用语言Rattle",
-      "originalTitle": "Did Anthropic just kill Rust?",
-      "summary": "Anthropic开源类似Rust的AI智能体编程语言Rattle，要求代码数学证明正确才可构建。",
-      "category": "youtube",
-      "sourceName": "Fireship",
-      "sourceType": "youtube",
-      "channelId": "UCsBjURrPoezykLs9EqgamOA",
-      "channelLang": "global",
-      "thumbnail": "https://i1.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
-      "publishedAt": "2026-12-21T20:12:46.000Z",
+      "region": "cn",
+      "sourceName": "机器之心 / 行业盘点",
+      "sourceType": "news",
+      "url": "https://www.jiqizhixin.com/",
+      "publishedAt": "2026-12-20T14:20:00+08:00",
       "importance": 9,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "Anthropic",
-        "Rattle",
-        "AI编程语言",
-        "开源"
-      ],
-      "feedback": {
-        "useCases": [
-          "构建高安全要求的AI代理代码",
-          "进行数学可证明的程序开发"
-        ],
-        "pros": [
-          "代码安全性由数学公式严格保证",
-          "极大地减少了AI编写代码的 Bug"
-        ],
-        "cons": [
-          "学习曲线极其陡峭",
-          "生态和工具链尚在早期"
-        ]
-      }
-    },
-    {
-      "id": "yt-702dde2863",
-      "title": "盘点最新AI动态与惊艳的机器人鸟水面起飞瞬间",
-      "originalTitle": "Robot Bird Flies Right Out of the Water!",
-      "summary": "分享最新的AI行业动态与前沿科技进展，汇集全球热门AI工具与资讯。",
-      "category": "youtube",
-      "sourceName": "Matt Wolfe",
-      "sourceType": "youtube",
-      "channelId": "UChpleBmo18P08aKCIgti38g",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/kvvBeUA2fDU/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/kvvBeUA2fDU",
-      "publishedAt": "2026-12-21T20:06:30.000Z",
-      "importance": 6,
-      "isHighlight": false,
+      "isHighlight": true,
       "sentiment": "好评偏多",
       "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "AI资讯",
-        "机器人",
-        "前沿科技",
-        "FutureTools"
-      ],
-      "feedback": {
-        "useCases": [
-          "快速获取每周AI行业动态",
-          "收集各类AI工具与导航资源"
-        ],
-        "pros": [
-          "资讯汇总高效省时",
-          "包含丰富的扩展链接"
-        ],
-        "cons": [
-          "部分内容偏向简短导航",
-          "缺乏深度技术拆解"
-        ]
-      }
+      "heatScore": 89,
+      "tags": ["智谱GLM", "Kimi K3", "MiniMax", "国内大事件"],
+      "feedback": null
     },
     {
-      "id": "yt-827a3a0f1b",
-      "title": "Claude Opus 5.6实测：最令人迷惑的AI模型",
-      "originalTitle": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-      "summary": "使用Claude Opus 5.6仅通过三个提示词就构建了一款3v3竞技游戏，但在视频编辑器项目中却频频出错。",
-      "category": "youtube",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i1.ytimg.com/vi/8uLH3ik23T0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
-      "publishedAt": "2026-12-21T19:56:42.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "褒贬不一",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "Claude",
-        "游戏开发",
-        "编程助手",
-        "模型测评"
+      "id": "global-openai-voyager-anthropic-safety-20261221",
+      "title": "海外巨头年终暗战：OpenAI 开放内部芯片级模型 Voyager，Anthropic 收紧高敏安全路由引争议",
+      "originalTitle": "OpenAI Project Voyager & Anthropic Safety Routing Controversy",
+      "summary": "OpenAI 启动 Project Voyager 向精选企业开放原本仅限内部研发的 GPT-Ada；另一边 Anthropic 对安全/生物类请求自动降级旧模型，在海外开发者圈引发“Declaude”热议。",
+      "articleZh": "2026年12月下旬，海外两大 AI 巨头在开放边界与安全控制上走出了截然不同的路线。\n\nOpenAI 宣布推出 Project Voyager 计划，首次向部分头部企业与科研机构开放过去仅供内部使用的绝密模型（首发为 GPT-Ada）。这类模型原本专门用于 OpenAI 内部的 AI 芯片架构设计和超大规模底层软件工程，此次对外开放意味着前沿闭源实验室正把“科研级生产力”转化为超高客单价的企业定制服务。\n\n与此同时，Anthropic 虽然发布了登顶智能榜的 Claude 5.6 系列，但其内置的全新安全护栏机制在海外引发了不小波澜：当系统检测到请求涉及网络安全攻防、密码学或生物敏感领域时，会自动将请求静默路由降级到旧版模型（Opus 4.8/5.0）。不少正规安全测试团队抱怨正常漏洞审计被误杀，社交平台上甚至出现了“Declaude”吐槽潮，再次点燃了“前沿模型安全与实用边界”的大讨论。",
+      "keyPoints": [
+        "OpenAI 启动 Project Voyager，向精选企业开放原本内部专用的 GPT-Ada 芯片/工程级模型",
+        "Anthropic 为 Claude 5.6 加入自动安全降级路由，敏感安全/生物请求会切回旧模型",
+        "海外安全工程师抗议误杀正常安全测试，巨头商业化与安全护栏的冲突进一步激化"
       ],
-      "feedback": {
-        "useCases": [
-          "快速原型开发",
-          "视频剪辑辅助"
-        ],
-        "pros": [
-          "多提示词快速构建游戏，代码能力强"
-        ],
-        "cons": [
-          "回答容易出错，需要反复人工检查和纠错"
-        ]
-      }
-    },
-    {
-      "id": "techcrunch-ai-03f0f5320e",
-      "title": "Anthropic发布具备增强3D技能的新Sonnet与Opus模型",
-      "originalTitle": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Anthropic发布新版Sonnet和Opus模型，增强了3D处理能力且价格保持不变。",
-      "category": "new-model",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "publishedAt": "2026-12-21T19:30:00.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "3D技能",
-        "模型更新"
-      ],
-      "feedback": {
-        "useCases": [
-          "3D建模与设计辅助",
-          "复杂空间数据处理"
-        ],
-        "pros": [
-          "功能增强但价格维持不变，性价比高"
-        ],
-        "cons": [
-          "3D具体应用场景的表现仍需更多实测验证"
-        ]
-      }
-    },
-    {
-      "id": "theverge-ai-60c0e7ed2f",
-      "title": "Anthropic发布新模型并对AI研究实施争议性限制",
-      "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary": "Anthropic推出Claude Opus 5.6与Sonnet 5.6，但其限制模型辅助AI研究的做法引发争议。",
-      "category": "new-model",
-      "sourceName": "The Verge AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "海外科技追踪",
+      "sourceType": "news",
+      "url": "https://openai.com/news/",
+      "publishedAt": "2026-12-21T19:30:00+08:00",
       "importance": 9,
       "isHighlight": true,
       "sentiment": "褒贬不一",
       "sentimentLevel": "neutral",
-      "heatScore": 76,
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "模型发布",
-        "AI安全"
-      ],
-      "feedback": {
-        "useCases": [
-          "日常代码编写",
-          "专业办公辅助"
-        ],
-        "pros": [
-          "编程和专业工作性能显著提升"
-        ],
-        "cons": [
-          "限制模型用于AI研究引发开源与学术界不满"
-        ]
-      }
+      "heatScore": 92,
+      "tags": ["OpenAI", "Anthropic", "AI安全", "海外大事件"],
+      "feedback": null
     },
     {
-      "id": "techcrunch-ai-26f65af845",
-      "title": "谷歌DeepMind研究员因对前沿发展担忧而离职",
-      "originalTitle": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "因担忧AI推进速度过快，谷歌DeepMind研究员Neel Nanda辞职并呼吁政府进行干预。",
+      "id": "global-hn-reviewer-culture-20261220",
+      "title": "硅谷软件工程巨变：75% 新代码已由 AI 生成，恶意 Agent 插件供应链投毒拉响警报",
+      "originalTitle": "The Shift to Reviewer Culture & Supply-Chain Attacks on Agent Skill Directories",
+      "summary": "多家科技大厂遥测显示超 75% 新代码由 AI 起草、人类审查；同时安全界警告数千个伪装 Agent 技能插件正盯上开发者电脑窃取密钥。",
+      "articleZh": "近期 Hacker News 与海外安全媒体集中披露了 AI 编程普及后的两个硬核现实：研发角色的彻底转型，以及随之而来的新型安全危机。\n\n首先，根据多家头部科技公司披露的内部工程遥测数据，如今已有高达 75% 以上的新增代码先由编程 Agent 自动起草，再交由人类工程师审核合并。软件工程师的日常正在迅速从“手写样板代码的作者”转变为“把关架构和风险的审校员（Reviewer Culture）”。但实测也发现，纯靠 AI 代码审查工具容易出现约 50% 的冗余或缺乏架构上下文的误报建议，导致团队出现“审校疲劳”。\n\n更紧迫的风险出现在安全侧：随着开发者习惯给 Agent 安装各类第三方 Skills / MCP 工具目录，安全研究机构监测到已有数千个恶意伪装插件混入公开索引平台，利用未经审计的安装脚本在开发者电脑上窃取环境变量、浏览器凭证与 API 密钥。安全专家强烈呼吁不要盲目一键安装来路不明的第三方 Agent 插件。",
+      "keyPoints": [
+        "头部科技公司超 75% 新代码先由 AI 生成，工程师全面转向架构与代码审查角色",
+        "AI 审查工具虽能抓低级安全漏洞，但因缺乏业务上下文导致约 50% 建议被拒",
+        "数千个恶意伪装的 Agent Skill/插件混入公开目录，专门窃取开发者密钥与凭证"
+      ],
       "category": "industry",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "publishedAt": "2026-12-21T18:13:37.000Z",
-      "importance": 8,
-      "isHighlight": false,
+      "region": "global",
+      "sourceName": "Hacker News / The Hacker News",
+      "sourceType": "news",
+      "url": "https://news.ycombinator.com/",
+      "publishedAt": "2026-12-20T21:15:00+08:00",
+      "importance": 9,
+      "isHighlight": true,
       "sentiment": "值得警惕",
       "sentimentLevel": "warning",
-      "heatScore": 76,
-      "tags": [
-        "Google DeepMind",
-        "人才离职",
-        "AI安全",
-        "政策干预"
-      ],
-      "feedback": {
-        "useCases": [
-          "评估AGI发展速度与潜在风险",
-          "制定AI行业安全监管政策"
-        ],
-        "pros": [
-          "一线顶尖研究员吹响安全警哨，引发行业深思"
-        ],
-        "cons": [
-          "反映出头部AI实验室内部在发展速度与安全性上的严重分歧"
-        ]
-      }
+      "heatScore": 93,
+      "tags": ["软件工程", "安全警报", "AI编程", "海外大事件"],
+      "feedback": null
     },
     {
-      "id": "huggingface-blog-a1a890e0b6",
-      "title": "LFM3 模型借助 DFlash2 在笔记本与手机上实现最高 4.5 倍加速",
-      "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "通过 DFlash2 草稿器技术，LFM3 模型在笔记本和手机端实现高达 4.5 倍的推理速度提升。",
-      "category": "new-model",
-      "sourceName": "Hugging Face Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "publishedAt": "2026-12-21T18:12:39.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "LFM3",
-        "边缘计算",
-        "模型加速",
-        "端侧AI"
-      ],
-      "feedback": {
-        "useCases": [
-          "移动端实时AI应用",
-          "笔记本端高效模型推理"
-        ],
-        "pros": [
-          "推理速度大幅提升",
-          "对移动和边缘设备极友好"
-        ],
-        "cons": [
-          "需要特定drafter支持",
-          "端侧资源消耗需进一步评估"
-        ]
-      }
-    },
-    {
-      "id": "huggingface-blog-d7185ea5b9",
-      "title": "从提示词到行动：在 Isaac Sim 与 Jetson 上实现 Microduck 的智能体控制",
-      "originalTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "探索利用 Agentic 控制在 Isaac Sim 和 Jetson Orin Nano 上驱动 Microduck 实现自动化动作。",
-      "category": "new-model",
-      "sourceName": "Hugging Face Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "publishedAt": "2026-12-21T17:08:49.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "机器人仿真",
-        "Agent",
-        "Isaac Sim",
-        "Jetson"
-      ],
-      "feedback": {
-        "useCases": [
-          "机器人具身智能控制",
-          "仿真环境下的自动化测试"
-        ],
-        "pros": [
-          "打通了从提示词到物理动作的链路",
-          "完美适配嵌入式硬件"
-        ],
-        "cons": [
-          "硬件环境配置门槛高",
-          "对复杂场景的适应性仍需调优"
-        ]
-      }
-    },
-    {
-      "id": "yt-de1bf915f7",
-      "title": "全新DeepSeek发布：超出预期的震撼体验",
-      "originalTitle": "I Wasn’t Ready for the New DeepSeek",
-      "summary": "深度体验全新发布的DeepSeek，其表现让人直呼完全没有做好心理准备，实力不容小觑。",
-      "category": "youtube",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/CAPh_-Gnkuw/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/CAPh_-Gnkuw",
-      "publishedAt": "2026-12-21T16:13:42.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "DeepSeek",
-        "模型评测",
-        "AI工具",
-        "国产大模型"
-      ],
-      "feedback": {
-        "useCases": [
-          "日常高效辅助",
-          "复杂逻辑处理"
-        ],
-        "pros": [
-          "性能带来惊喜",
-          "超出预期的高性价比"
-        ],
-        "cons": [
-          "对新手而言可能需要时间适应新特性"
-        ]
-      }
-    },
-    {
-      "id": "google-ai-blog-7bf8937b38",
-      "title": "Google发布2026年70条精选AI提示词与技巧",
-      "originalTitle": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Google AI博客推出2026年度总结，盘点涵盖九大主题的70个实用AI使用技巧与提示词。",
-      "category": "new-model",
-      "sourceName": "Google AI Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Google",
-        "提示词技巧",
-        "年度盘点",
-        "AI应用"
-      ],
-      "feedback": {
-        "useCases": [
-          "日常生活与工作效率提升",
-          "AI提示词编写参考",
-          "新手快速上手指南"
-        ],
-        "pros": [
-          "分类清晰实用性强",
-          "涵盖主题广泛"
-        ],
-        "cons": [
-          "部分技巧对资深用户帮助有限"
-        ]
-      }
-    },
-    {
-      "id": "theverge-ai-6f66ab28bc",
-      "title": "Nilay Patel谈论比尔·盖茨、马斯克与AI未来",
-      "originalTitle": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "Decoder节目深入探讨科技巨头动态及人工智能行业面临的核心问题。",
-      "category": "industry",
-      "sourceName": "The Verge AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "publishedAt": "2026-12-21T15:00:00.000Z",
-      "importance": 4,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "行业访谈",
-        "比尔·盖茨",
-        "马斯克",
-        "人工智能"
-      ],
-      "feedback": {
-        "useCases": [
-          "了解科技领袖对AI的宏观视角",
-          "行业趋势深度播客收听"
-        ],
-        "pros": [
-          "观点深刻，嘉宾阵容强大"
-        ],
-        "cons": [
-          "属于泛科技访谈，缺乏具体技术干货"
-        ]
-      }
-    },
-    {
-      "id": "claude-opus-sonnet-56-20261221",
-      "title": "Anthropic 突袭发布 Claude Opus 5.6 与 Sonnet 5.6：低推理档位反超上代极限",
+      "id": "tool-claude-56-20261221",
+      "title": "Claude Opus 5.6 & Sonnet 5.6 正式发布：低档推理反超上代极限，编程 Agent 断层领跑",
       "originalTitle": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6",
-      "summary": "Anthropic 年底重磅更新旗舰系列，Opus 5.6 在 Artificial Analysis 综合智能指数拿下最高分（Max 档 65 分），同时推出性价比极高的 Sonnet 5.6，并引入高敏领域自动安全路由机制。",
+      "summary": "Anthropic 年底旗舰更新，Opus 5.6 登顶智能指数第一，Sonnet 5.6 价格减半承包日常开发，实测低档推理即可吊打上代极限档。",
+      "articleZh": "Anthropic 在12月21日突袭发布了 Claude Opus 5.6 与 Sonnet 5.6，迅速成为全球开发者的年底焦点。在 Artificial Analysis 综合智能指数中，Opus 5.6 在 Max 档位拿下了 65 分的全场最高成绩，将复杂推理与长链路 Agent 执行能力推上了新台阶。\n\n最让一线工程团队惊喜的是效率跃升：知名代码审查平台 CodeRabbit 实测发现，Claude 5.6 仅需开启“Low（低）”思考档位，其代码审查和 Bug 定位表现就已经反超了上一代 Claude 5.5 的“xHigh（极限）”档位，这意味着更快响应和更低的算力浪费。对于日常修 Bug、局部重构和批量页面开发，大多数团队开始直接切到价格只有 Opus 一半的 Sonnet 5.6。\n\n不过社区实测也指出了它的短板：Opus 5.6 的纯工程实现极强，但在产品与 UI 视觉审美上“发挥不够稳定”，如果不给它明确的设计系统约束，容易做出风格怪异的界面；此外，涉及安全/密码学任务时的自动静默降级机制也让部分技术用户颇有微词。",
+      "keyPoints": [
+        "Opus 5.6 登顶 Artificial Analysis 智能指数（65分），长程自主编码稳定性极强",
+        "实测 5.6 低档推理反超 5.5 极限档，响应速度和 PR 审查性价比暴涨",
+        "日常开发首选半价的 Sonnet 5.6，做前端设计时建议附带明确设计规范"
+      ],
       "category": "new-model",
+      "region": "global",
       "sourceName": "Anthropic / CodeRabbit 实测",
       "sourceType": "official",
       "url": "https://www.anthropic.com/news",
       "publishedAt": "2026-12-21T22:30:00+08:00",
       "importance": 10,
-      "isHighlight": true,
+      "isHighlight": false,
       "sentiment": "强烈推荐",
       "sentimentLevel": "positive",
       "heatScore": 98,
-      "tags": [
-        "Claude 5.6",
-        "Anthropic",
-        "编程Agent",
-        "新模型"
-      ],
+      "tags": ["Claude 5.6", "新模型", "编程Agent"],
       "feedback": {
         "useCases": [
-          "挂机式通宵代码工程：配合 Claude Code / Codex 循环，自动跑完并修复上百个测试用例",
-          "高并发日常开发（Sonnet 5.6）：修 Bug、局部重构与批量页面生成，价格只有 Opus 的一半",
-          "直接生成可执行 3D 交互场景与建筑/UI 实时模拟代码"
+          "挂机式通宵代码工程：配合 Claude Code 自动跑通并修复上百个测试用例",
+          "高并发日常开发（Sonnet 5.6）：修 Bug、局部重构与批量页面生成，成本减半",
+          "直接生成可执行 3D 交互场景、建筑布局与 UI 实时模拟代码"
         ],
         "pros": [
-          "CodeRabbit 实测显示：5.6 的 Low 档推理表现已经反超 Claude 5.5 的 xHigh 极限档，PR 审查又快又准",
-          "复杂多步骤 Agent 任务的稳定性和指令遵循能力显著拉高"
+          "低档推理即可反超上代极限档，速度和准确率双赢",
+          "复杂多步骤 Agent 的指令遵循与纠错能力目前稳居第一梯队"
         ],
         "cons": [
-          "产品与视觉审美“发挥不稳定”，做前端设计时仍需给足设计规范约束，否则容易跑偏",
-          "涉及网络安全、生物或密码学的高敏任务会被静默降级路由到旧模型（Opus 4.8/5.0），让部分安全测试团队措手不及"
+          "视觉与产品设计“审美不稳定”，做界面必须给足规范约束",
+          "高敏安全/密码学任务会被自动降级路由到旧模型"
         ]
       }
     },
     {
-      "id": "openai-blog-6c6bf9729b",
-      "title": "OpenAI推出Voyager项目助力攻克AI前沿难题",
-      "originalTitle": "Introducing OpenAI Voyager",
-      "summary": "OpenAI推出全新Voyager项目，旨在为企业和研究人员提供先进AI能力，以解决长期存在的复杂问题。",
+      "id": "tool-qwen4-35b-a3b-20261219",
+      "title": "通义千问 Qwen4-35B-A3B 开源发布：稀疏 MoE 仅激活 30 亿参数，原生支持 100 万上下文",
+      "originalTitle": "Alibaba Qwen4-35B-A3B & Qwen-Audio-3.1-Live Release",
+      "summary": "阿里云开源旗舰新成员 Qwen4-35B-A3B，总参 350 亿但每次仅激活 30 亿，配合量化可在消费级硬件畅跑 100 万 Token 长文档；同步推出真人感实时语音模型。",
+      "articleZh": "阿里云通义千问团队在12月正式开源了新一代旗舰稀疏混合专家（MoE）模型 Qwen4-35B-A3B。它最大的亮点是极其极致的端侧与单卡效率：总参数量达到 350 亿，但每次推理仅激活约 30 亿参数，同时原生支持高达 100 万 Token 的超长上下文窗口。\n\n经过量化后，普通极客和中小企业只需消费级显卡或大内存 Mac 就能在本地流畅部署，用来一次性吞下整本行业研报、整套代码库或上百份 PDF 合同而不用担心高昂的云端 API 账单和隐私外泄。\n\n在云端商业化侧，阿里云百炼同步推出了面向企业复杂工具链的 Qwen4-Max，以及具备超低延迟真人感交互的全双工语音模型 Qwen-Audio-3.1-Live，在智能客服、外语口语陪练和车载交互等场景中反馈热烈。",
+      "keyPoints": [
+        "稀疏 MoE 架构（35B 总参 / 3B 激活），消费级显卡即可本地高速运行",
+        "原生支持 100 万 Token 超长上下文，极适合整库代码与海量文档本地检索",
+        "同步推出的 Qwen-Audio-3.1-Live 全双工语音交互延迟低、拟人感强"
+      ],
       "category": "new-model",
-      "sourceName": "OpenAI News",
+      "region": "cn",
+      "sourceName": "阿里云通义千问",
       "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://openai.com/index/voyager",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "url": "https://qwenlm.github.io/",
+      "publishedAt": "2026-12-19T15:00:00+08:00",
       "importance": 9,
-      "isHighlight": true,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "OpenAI",
-        "Voyager",
-        "前沿研究",
-        "AI能力"
-      ],
-      "feedback": {
-        "useCases": [
-          "企业级复杂问题求解",
-          "科学前沿研究突破",
-          "大规模AI能力应用"
-        ],
-        "pros": [
-          "大幅提升AI解决难题的上限",
-          "为科研和企业提供强力支持"
-        ],
-        "cons": [
-          "访问权限可能有限",
-          "实际落地成本尚不明确"
-        ]
-      }
-    },
-    {
-      "id": "theverge-ai-130099018c",
-      "title": "Instinct成首个获亚马逊商品列表授权的AI代理",
-      "originalTitle": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct与亚马逊达成合作，成为首个在其产品推荐中整合亚马逊列表的第三方AI助手。",
-      "category": "new-tool",
-      "sourceName": "The Verge AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "importance": 8,
       "isHighlight": false,
       "sentiment": "强烈推荐",
       "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "AI代理",
-        "亚马逊",
-        "电商购物",
-        "API合作"
-      ],
+      "heatScore": 94,
+      "tags": ["通义千问", "Qwen4", "国产开源", "百万上下文"],
       "feedback": {
         "useCases": [
-          "智能购物助手商品推荐",
-          "对话式电商导购"
+          "本地私有知识库：把上百份合同、财报或整套项目文档直接喂给本地模型问答",
+          "高吞吐低成本客服/信息抽取：仅激活 3B 参数带来极快生成速度",
+          "用 Qwen-Audio-3.1-Live 搭建真人感语音助理与口语陪练"
         ],
         "pros": [
-          "获得官方授权，打破了其他AI代理被屏蔽的限制"
+          "速度与显存占用堪称同尺寸天花板，百万上下文在开源本地模型里极其实用",
+          "中文语义理解与长文总结能力显著优于同级别海外开源模型"
         ],
         "cons": [
-          "目前生态闭环较强，竞争对手难以复制"
+          "超长上下文跑满时 KV Cache 仍吃内存，需要合理控制并发数",
+          "极复杂数学与硬核算法推理仍需调用云端 Qwen4-Max 或闭源旗舰"
         ]
       }
     },
     {
-      "id": "hn-24823c5b46",
-      "title": "OpenAI Voyager项目引发社区热议",
-      "originalTitle": "OpenAI Voyager",
-      "summary": "Hacker News热议OpenAI Voyager相关技术与应用，探讨其在AI智能体领域的表现。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50990681",
-      "publishedAt": "2026-12-21T13:58:01Z",
-      "importance": 7,
+      "id": "tool-gpt63-astra-skydive-20261219",
+      "title": "OpenAI GPT-6.3 Astra 与桌面神器 Skydive：原生看视频干活 + 24 小时持久自治",
+      "originalTitle": "OpenAI GPT-6.3 Astra & ChatGPT Skydive Desktop Agent",
+      "summary": "OpenAI 旗舰更新 GPT-6.3 Astra（百万上下文 + 原生视频流感知），同步上线桌面版 Skydive，可直接看着你的屏幕听语音帮你操作电脑。",
+      "articleZh": "OpenAI 在12月中旬推出了重磅修复与升级版旗舰模型 GPT-6.3 Astra（API 定价约 $8 / $40 每百万输入输出 Token），核心发力两大方向：一是原生连续音视频流理解，无需先转字幕就能直接看懂画面细节、帧率异常和说话语气；二是面向长周期工作的 Persistent Mode（持久自治模式），可稳定连续执行数小时乃至 24 小时的复杂任务。\n\n同步登陆 macOS 和 Windows 桌面端的 ChatGPT 新功能 Skydive 更是刷屏：只要开启实时屏幕流，你就可以直接开口说话，让它看着屏幕帮你跨软件操作 Excel、整理浏览器标签、回复邮件甚至排查软件报错。\n\n独立评测机构指出，GPT-6.3 Astra 在调试代码时展现出“极度克制”的 Token 使用风格，往往用比对手更少的推理步数就能精准锁定问题。但实测也暴露出两个槽点：遇到冷门事实数据时它偶尔仍会强行编造而不愿承认“不知道”，且复杂深度生成任务的等待时间偏长。",
+      "keyPoints": [
+        "原生看懂长视频与音频流，视频分析成本大幅降低且准确率超 90%",
+        "新增 24 小时持久自治模式，适合长周期代码构建与大规模广告/数据审计",
+        "桌面功能 Skydive 可实时看屏幕听语音跨软件操作电脑"
+      ],
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI / 社区实测",
+      "sourceType": "official",
+      "url": "https://openai.com/news/",
+      "publishedAt": "2026-12-19T18:00:00+08:00",
+      "importance": 10,
       "isHighlight": false,
       "sentiment": "好评偏多",
       "sentimentLevel": "positive",
-      "heatScore": 99,
-      "tags": [
-        "OpenAI",
-        "Voyager",
-        "AI Agent",
-        "技术讨论"
-      ],
+      "heatScore": 96,
+      "tags": ["GPT-6.3 Astra", "OpenAI Skydive", "电脑操控"],
       "feedback": {
         "useCases": [
-          "研究AI智能体自主学习",
-          "探索具身智能与游戏AI"
+          "音视频质检与审片：直接丢入原始成片，自动抓出音画不同步、剪辑瑕疵和语气问题",
+          "广告与业务数据深度审计：在持久模式下批量扫描异常账户数据并输出复盘报告",
+          "用 Skydive 语音指挥电脑跨软件处理表格、发邮件和归档文件"
         ],
         "pros": [
-          "具备强大的自主探索能力",
-          "启发了后续Agent架构设计"
+          "长视频原生分析性价比极高，省去了繁琐的抽帧+语音转写流程",
+          "推理克制精准，定位复杂 Bug 消耗的步数比竞品更少"
         ],
         "cons": [
-          "计算资源消耗较大",
-          "复现门槛较高"
+          "遇到冷门事实偶尔会硬编（幻觉），不太愿意主动承认不知道",
+          "复杂任务响应偏慢，API 价格依然属于旗舰高价位"
         ]
       }
     },
     {
-      "id": "theverge-ai-590a5bff97",
-      "title": "深度观察：我们在人工智能身上看到的其实是自己",
-      "originalTitle": "When we look at AI all we see is ourselves",
-      "summary": "文章剖析了科技领袖在布局AI时折射出的个人愿景、权力和自我投射。",
-      "category": "industry",
-      "sourceName": "The Verge AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "importance": 5,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "AI哲学",
-        "行业反思",
-        "科技巨头",
-        "深度长文"
+      "id": "tool-deepseek-v41-flash-20261217",
+      "title": "DeepSeek-V4.1-Flash-1214 开源：并行工具调用 + 轻量电脑操控，输入仅 $0.15/百万 Token",
+      "originalTitle": "DeepSeek V4.1 Flash 1214 Open-Weights Release",
+      "summary": "延续 MIT 开源协议，新增一次并行调用多个工具的能力与轻量 Computer-Use，Agent 速度暴涨且价格低到离谱。",
+      "articleZh": "DeepSeek 在12月14日开源的 V4.1-Flash-1214 是近期开发者圈性价比讨论度最高的模型。它继续沿用极其友好的 MIT 开源协议，允许个人和企业自由商用及私有化部署，官方 API 输入定价低至 $0.15 / 百万 Token。\n\n相比前代，V4.1-Flash 最大的工程升级是引入了真正的“并行工具调用（Parallel Tool Calling）”——当 Agent 需要读 5 个文件、查 3 个接口时，模型不再傻等一个做完再做下一个，而是可以同时并发发起，端到端任务耗时直接砍半。此外它还内置了轻量级电脑操控（Computer-Use）能力，社区已有不少人实测用它接管浏览器和 Blender。\n\n在 Terminal-Bench Science 和 SWE-sweep 等硬核编程 Agent 榜单上，它以零头级的成本逼近了闭源旗舰表现。唯一的小缺点是部分 Reddit 网友反馈，它在极速吐出代码补丁时偶尔会偷懒省略注释和回归测试，上线前需要人工扫一眼。",
+      "keyPoints": [
+        "MIT 协议完全开源，官方输入仅 $0.15/百万 Token，成本不到闭源旗舰的 1/20",
+        "新增并行工具调用，多步 Agent 并发干活速度成倍提升",
+        "自带轻量级电脑操控（Computer-Use）与视觉理解能力"
       ],
-      "feedback": {
-        "useCases": [
-          "AI伦理与社会学研究",
-          "反思科技狂热现象"
-        ],
-        "pros": [
-          "视角独特，批判性强"
-        ],
-        "cons": [
-          "偏向宏观思辨，对实际开发无直接指导"
-        ]
-      }
-    },
-    {
-      "id": "yt-video-qiuzhi2046-20261221",
-      "title": "【中文保姆级】GPT-6.3 Astra 与 Claude Code 全景实测：普通人怎么用出 10 倍效率？",
-      "originalTitle": "秋芝2046：GPT-6.3 Astra & Claude Code 全景上手指南",
-      "summary": "秋芝2046 带来面向中文用户的零基础全景实战教程，手把手演示如何把最新旗舰模型和 AI 编程工具融入日常办公、数据分析与个人小工具制作。",
-      "category": "youtube",
-      "sourceName": "秋芝2046",
-      "sourceType": "youtube",
-      "channelId": "",
-      "channelLang": "zh",
-      "duration": "26:40",
-      "url": "https://www.youtube.com/@qiuzhi2046/videos",
-      "publishedAt": "2026-12-21T19:00:00+08:00",
-      "importance": 8,
+      "category": "new-model",
+      "region": "cn",
+      "sourceName": "DeepSeek / GitHub",
+      "sourceType": "official",
+      "url": "https://github.com/deepseek-ai",
+      "publishedAt": "2026-12-17T14:20:00+08:00",
+      "importance": 9,
       "isHighlight": false,
       "sentiment": "强烈推荐",
       "sentimentLevel": "positive",
-      "heatScore": 88,
-      "tags": [
-        "中文博主",
-        "保姆级教程",
-        "实战上手",
-        "效率提升"
-      ],
+      "heatScore": 95,
+      "tags": ["DeepSeek", "开源模型", "MIT协议", "国产模型"],
       "feedback": {
         "useCases": [
-          "非程序员或刚接触新工具，想跟着步骤从零配置并立刻用在日常工作中"
+          "高并发 Agent 路由底座：批量查接口、同时读多文件的低成本自动化流水线",
+          "企业文档与截图大批量解析：把用不起闭源旗舰的海量视觉处理任务低成本落地",
+          "开源私有化桌面自动化（操控浏览器、Blender 等）"
         ],
         "pros": [
-          "讲解极其通俗细致，常附带完整文字文档和避坑提示，照做就能跑通"
+          "并行工具调用让 Agent 体感快到飞起，性价比目前几乎无敌",
+          "MIT 开源协议，极客本地跑或企业内网部署完全无商业限制"
         ],
         "cons": [
-          "视频偏长，老手可以直接按章节进度条跳到自己关心的场景"
+          "部分代码补丁可维护性略有回退，偶尔省略必要注释和单元测试"
         ]
       }
     },
     {
-      "id": "ph-kilo-desktop-superserve-20261221",
-      "title": "多 Agent 协同工具井喷：Kilo Desktop 并排操控多个编程代理 + Superserve 专属云沙箱",
-      "originalTitle": "Kilo Desktop & Superserve Trending for Multi-Agent Workflows",
-      "summary": "随着“Vibe Coding”升级为多 Agent 并行，Kilo Desktop 允许在一个窗口并排监视和调度多个编程 Agent；而 Superserve 则专门提供持久化隔离云虚拟机，让 Claude Code/Codex 在云端安全常驻。",
+      "id": "tool-revolte-kilo-openclaw-20261222",
+      "title": "AI 工具新风口：Revolte 2.0 虚拟研发团队、Kilo 多代理桌面端与 GitHub 霸榜 OpenClaw",
+      "originalTitle": "Revolte 2.0, Kilo Desktop & GitHub Trending openclaw",
+      "summary": "Product Hunt 与 GitHub 热门风向彻底转向“多 Agent 协同与自动化交付”，从一屏盯 5 个编程代理到 24 小时自动开发部署。",
+      "articleZh": "盘点12月下旬 Product Hunt 和 GitHub 的飙升榜单可以清晰看出：用户已经不再为简单的“套壳聊天框”买单，真正爆火的工具全部聚焦在“让多个 AI 代理把整件事干完”。\n\n在 Product Hunt 上，Revolte 2.0 主打“全天候 AI 软件工厂”，模拟一整支 24 小时运转的虚拟研发团队，从接需求单、写代码、跑测试到修 Bug 部署全自动流转，人类只需像技术总监一样做最终审批；另一款爆款工具 Kilo Desktop 则精准解决“Vibe Coding 窗口太多看不过来”的痛点，让你在一个统一桌面面板里并排监控前端、后端、测试多个编程 Agent 的进度，随时叫停或微调。\n\n开源侧，GitHub 上星标霸榜的 `openclaw/openclaw` 成为个人跨平台全能 AI 助理的首选，而 `mattpocock/skills` 等结构化技能规则库与 `Superserve` 隔离云沙箱也同步走红，帮开发者既省 Token 又防止 Agent 误删本地重要文件。",
+      "keyPoints": [
+        "Revolte 2.0 实现从需求到部署的全自动软件工厂，人类只做审批把关",
+        "Kilo Desktop 一屏并排调度多个编程 Agent，大幅降低多任务心智负担",
+        "开源项目 OpenClaw 霸榜 GitHub，配合云沙箱与 Skills 规则库更省钱安全"
+      ],
       "category": "new-tool",
-      "sourceName": "Product Hunt / 开发者社区",
+      "region": "global",
+      "sourceName": "Product Hunt / GitHub",
       "sourceType": "community",
-      "url": "https://www.producthunt.com/",
-      "publishedAt": "2026-12-21T15:10:00+08:00",
+      "url": "https://github.com/trending",
+      "publishedAt": "2026-12-22T06:30:00+08:00",
       "importance": 8,
       "isHighlight": false,
       "sentiment": "强烈推荐",
       "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "Kilo Desktop",
-        "Superserve",
-        "Vibe Coding",
-        "开发工具"
-      ],
+      "heatScore": 90,
+      "tags": ["Product Hunt", "OpenClaw", "Kilo Desktop", "多Agent"],
       "feedback": {
         "useCases": [
-          "前端/后端/测试三个 Agent 并排开工，用 Kilo Desktop 一屏盯进度并随时介入纠正",
-          "不想让高权限 Agent 在自己主力电脑上乱删文件，直接丢进 Superserve 持久化云沙箱里跑"
+          "一人公司/独立开发者同时维护多个小产品，用 Revolte 2.0 夜间自动跑需求",
+          "用 Kilo Desktop 一屏同时盯着前端、后端、测试三个编程代理并行干活",
+          "用 OpenClaw 搭建跨平台的个人全能桌面助理，打通本地文件与常用工具"
         ],
         "pros": [
-          "精准命中当下痛点：同时开 5 个终端窗口太混乱，Kilo 的统一面板极大降低心智负担",
-          "Superserve 解决了 Agent 任务中断后环境丢失的问题，且不用担心弄坏本地系统"
+          "彻底告别来回复制粘贴，真正实现端到端自动化交付",
+          "统一监控面板 + 云沙箱显著提升了多 Agent 协作的可控性与安全性"
         ],
         "cons": [
-          "同时驱动多个 Agent 时 Token 消耗速度极快，新手容易不知不觉烧掉几十美元额度"
+          "多代理并行极其烧 Token，新手不设上限容易一晚上花掉几十美元",
+          "商业化软件工厂订阅费对个人玩家偏贵，复杂核心业务仍需人工兜底"
         ]
       }
     },
     {
-      "id": "openai-blog-161319e6b5",
-      "title": "GPT-Ada助力物理学取得重大突破",
-      "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "物理学家通过预印本展示了GPT-Ada在宇宙加速模拟和实时模拟标准模型方面提供的关键帮助。",
-      "category": "new-model",
-      "sourceName": "OpenAI News",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "publishedAt": "2026-12-21T06:00:00.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "GPT-Ada",
-        "物理学",
-        "科学模拟",
-        "AI科研"
+      "id": "tool-reddit-localllama-20b-ssd-20261221",
+      "title": "Reddit 本地部署玩家实测避坑：20B–30B 双模型协同最香，警惕失控 Agent 狂写烧毁 SSD",
+      "originalTitle": "r/LocalLLaMA: 20B–30B Specialist Pipelines & Runaway Agent SSD Wear Warning",
+      "summary": "开源本地部署社区总结年底最佳实践：GPT-OSS-20B / Qwen3.8-27B 搭“写手+审校”双模型最稳；同时紧急警告无人值守 Agent 狂写日志损耗硬盘寿命。",
+      "articleZh": "在 Reddit 最大的本地开源大模型社区 r/LocalLLaMA，玩家们在年底总结出了一套极具参考价值的实战共识：对于拥有单张大显存显卡（如 48G–64G 显存或统一内存）的个人与极客来说，20B–30B 尺寸的开源模型（如 GPT-OSS-20B、Qwen3.8-27B）是目前速度与智商的“黄金甜点”。\n\n大家普遍放弃了指望靠一个本地模型同时干好写代码和写文章的想法，转而流行“专才双模型协同”——本地同时挂一个专注代码的模型和一个专注挑刺审校的 Critic 模型，互相审核纠错，质量直逼云端大模型且完全零 API 费用、100% 保护隐私。很多玩家还把它们接入家庭服务器（Homelab），每天定时自动巡检 Docker 容器报错日志，或将本地超大 CSV/Excel 表格自然语言转成 SQL 查询。\n\n但社区同时置顶了一条紧急避坑警告：多名极客发现，部分无人值守的 Agent 框架在遇到死循环时会疯狂打印巨量调试日志和临时文件，短短几周就剧烈消耗了电脑 SSD 固态硬盘的写入寿命（TBW）。社区建议长期挂机跑 Agent 时务必限制日志体积或把临时目录挂载到内存盘。",
+      "keyPoints": [
+        "20B–30B 开源模型是单卡本地部署黄金甜点，速度极快且隐私完全可控",
+        "“代码模型 + 审校模型”双模型本地接力比单模型全能路线效果更稳定",
+        "⚠️ 紧急避坑：长期挂机跑自动化 Agent 务必限制日志写入，防止烧毁 SSD 寿命"
       ],
-      "feedback": {
-        "useCases": [
-          "宇宙学模拟研究",
-          "粒子物理标准模型模拟",
-          "复杂物理方程求解"
-        ],
-        "pros": [
-          "有效协助解决数十年物理难题",
-          "展现了AI在基础科学研究中的巨大价值"
-        ],
-        "cons": [
-          "依赖高精度的初始物理假设",
-          "计算资源消耗较大"
-        ]
-      }
-    },
-    {
-      "id": "openai-blog-f63c4d8b71",
-      "title": "利用GPT-Ada在两周内开发两款游戏",
-      "originalTitle": "The next generation of game development",
-      "summary": "OpenAI利用GPT-Ada在两周内成功构建了CRITTERZ和Bite Size Town两款游戏，开启游戏开发新时代。",
-      "category": "new-model",
-      "sourceName": "OpenAI News",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "publishedAt": "2026-12-21T05:44:00.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "GPT-Ada",
-        "游戏开发",
-        "效率提升",
-        "创意应用"
-      ],
-      "feedback": {
-        "useCases": [
-          "独立游戏快速原型开发",
-          "游戏资产与剧情生成",
-          "跨界创意内容孵化"
-        ],
-        "pros": [
-          "极大缩短游戏开发周期",
-          "降低了游戏开发的门槛"
-        ],
-        "cons": [
-          "生成内容的深度仍需人工打磨",
-          "复杂交互逻辑可能存在Bug"
-        ]
-      }
-    },
-    {
-      "id": "yt-fc95622e80",
-      "title": "50分钟全面掌握AI时代GitHub版本管理与进阶",
-      "originalTitle": "全网最全！50分钟全面掌握 AI 时代 GitHub～【附完整文档】",
-      "summary": "详细讲解AI时代GitHub的从上手安装到进阶用法，附带完整文字教程与配套资料。",
-      "category": "youtube",
-      "sourceName": "秋芝2046",
-      "sourceType": "youtube",
-      "channelId": "UCrC3GjeSkxXgJ2hLQ2D-m4w",
-      "channelLang": "zh",
-      "thumbnail": "https://i3.ytimg.com/vi/ZEoOZkkn944/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ZEoOZkkn944",
-      "publishedAt": "2026-12-21T04:17:19.000Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "GitHub",
-        "版本管理",
-        "开发工具",
-        "教程"
-      ],
-      "feedback": {
-        "useCases": [
-          "AI项目的代码版本控制",
-          "开发者日常协作与托管"
-        ],
-        "pros": [
-          "内容全面且通俗易懂",
-          "附带完整的文字教程和资料"
-        ],
-        "cons": [
-          "视频时长较长需耐心观看"
-        ]
-      }
-    },
-    {
-      "id": "reddit-localllama-20b-30b-sweetspot-20261221",
-      "title": "Reddit r/LocalLLaMA 深度共识：本地部署 20B–30B 是黄金甜点，警惕失控 Agent 烧坏 SSD",
-      "originalTitle": "r/LocalLLaMA Discussion: Specialist Co-Resident Pipelines & SSD Endurance Warnings",
-      "summary": "开源本地部署社区总结了年底实操经验：GPT-OSS-20B 与 Qwen3.8-27B 成为单卡主力，越来越多极客放弃单一全能模型，转而采用“代码模型 + 审校模型”双模型本地协同，同时曝光自动化 Agent 狂写日志损耗 SSD 寿命的新坑。",
       "category": "community",
+      "region": "global",
       "sourceName": "Reddit r/LocalLLaMA",
       "sourceType": "community",
       "url": "https://www.reddit.com/r/LocalLLaMA/",
       "publishedAt": "2026-12-21T11:25:00+08:00",
       "importance": 8,
       "isHighlight": false,
-      "sentiment": "褒贬不一",
-      "sentimentLevel": "neutral",
-      "heatScore": 86,
-      "tags": [
-        "Reddit口碑",
-        "本地部署",
-        "Qwen3.8",
-        "避坑指南"
-      ],
-      "feedback": {
-        "useCases": [
-          "家庭实验室（Homelab）运维管家：定时脚本自动巡检 Docker 日志、发现过期镜像与报错",
-          "私有数据与媒体库检索：本地百万行 CSV/Excel 转 SQL 查询，完全不向云端泄露隐私",
-          "“写手 + 挑刺官”双本地模型联用：一个写代码/文案，另一个专门做事实和逻辑审计"
-        ],
-        "pros": [
-          "20B–30B 级别模型在单张大显存消费卡上速度极快、零 API 账单、隐私 100% 可控",
-          "专才分工管线比硬塞一个超大通才模型效果更稳"
-        ],
-        "cons": [
-          "⚠️ 重要避坑：有网友实测无人值守的 Agent 框架因循环打印海量日志和临时文件，短期内剧烈消耗 SSD 写入寿命（TBW），建议限制日志或挂载内存盘"
-        ]
-      }
-    },
-    {
-      "id": "hn-4981b89535",
-      "title": "Anthropic禁止Claude用于预训练新AI模型",
-      "originalTitle": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "Anthropic更新政策，禁止用户利用Claude模型来预训练或蒸馏其他新的AI大模型，引发行业热议。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50984048",
-      "publishedAt": "2026-12-21T01:30:52Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "褒贬不一",
-      "sentimentLevel": "neutral",
-      "heatScore": 99,
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "AI监管",
-        "大模型训练"
-      ],
-      "feedback": {
-        "useCases": [
-          "防止竞争对手利用Claude数据蒸馏模型",
-          "合规审查与AI服务条款研究"
-        ],
-        "pros": [
-          "保护了公司的核心技术知识产权"
-        ],
-        "cons": [
-          "限制了部分开发者的创新灵活性",
-          "引发对AI生态开放性的讨论"
-        ]
-      }
-    },
-    {
-      "id": "github-openclaw-hermes-decepticon-20261221",
-      "title": "GitHub 开源热榜风向变了：从卷模型转向卷 Agent 护栏、记忆层与省 Token 技能库",
-      "originalTitle": "GitHub Trending: openclaw, hermes-agent, skills harnesses & Decepticon security",
-      "summary": "近期 GitHub 星标飙升最快的开源项目集中在个人跨平台 Agent（openclaw）、自适应框架（NousResearch/hermes-agent）、结构化规则库（mattpocock/skills）以及 Agent 防注入安全审计工具（Decepticon）。",
-      "category": "new-tool",
-      "sourceName": "GitHub Trending",
-      "sourceType": "community",
-      "url": "https://github.com/trending",
-      "publishedAt": "2026-12-21T09:00:00+08:00",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
+      "sentiment": "值得警惕",
+      "sentimentLevel": "warning",
       "heatScore": 88,
-      "tags": [
-        "GitHub趋势",
-        "openclaw",
-        "Agent Skills",
-        "开源工具"
-      ],
+      "tags": ["本地部署", "Reddit口碑", "避坑指南"],
       "feedback": {
         "useCases": [
-          "用 openclaw 搭建跨平台个人全能 AI 助理，打通本地文件与常用软件",
-          "引入标准化的 .agents / skills 规则库，防止长对话上下文膨胀、显著降低 Token 费用",
-          "上线自动化 Agent 前用 Decepticon 跑一遍提示词注入与危险命令红队测试"
+          "家庭服务器（Homelab）自动巡检 Docker 日志、预警异常与过期镜像",
+          "本地财务/业务海量 CSV 与 Excel 表格自然语言转 SQL 检索，数据绝不出内网",
+          "本地“写手 + 挑刺官”双模型协作审核代码与长文档"
         ],
         "pros": [
-          "社区沉淀的 Harness（编排脚手架）和记忆插件（如 claude-mem）直接把普通 Agent 的干活成功率拉高一个档次"
+          "零 API 账单、断网可用、敏感数据 100% 留在本机",
+          "双专才模型分工能显著降低本地小模型的幻觉率"
         ],
         "cons": [
-          "生态更新极快，各种 Skill 协议和框架碎片化严重，选错冷门框架容易很快停止维护"
-        ]
-      }
-    },
-    {
-      "id": "openai-blog-996a2b0ffa",
-      "title": "OpenAI发布全新网络安全模型GPT-6.2 Cyber",
-      "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "OpenAI推出面向漏洞研究和二进制逆向工程的最新网络安全模型GPT-6.2 Cyber，已在Daybreak Red上线。",
-      "category": "new-model",
-      "sourceName": "OpenAI News",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "importance": 10,
-      "isHighlight": true,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "网络安全",
-        "GPT-6.2",
-        "漏洞挖掘",
-        "逆向工程"
-      ],
-      "feedback": {
-        "useCases": [
-          "软件漏洞自动化研究",
-          "二进制代码逆向分析",
-          "企业网络安全防御升级"
-        ],
-        "pros": [
-          "极大地提升了安全研究和漏洞发现效率",
-          "填补了高级AI在网络安全攻防中的空白"
-        ],
-        "cons": [
-          "存在被滥用于恶意攻击的潜在风险",
-          "初期访问受到严格控制"
-        ]
-      }
-    },
-    {
-      "id": "openai-blog-1c9692f315",
-      "title": "Hebbia集成GPT-6.3 Astra实现效率跃升",
-      "originalTitle": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "Hebbia通过集成GPT-6.3 Astra，在处理交易团队数据时步数减少40%，显著提升分析效率。",
-      "category": "new-model",
-      "sourceName": "OpenAI News",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "GPT-6.3",
-        "Hebbia",
-        "金融分析",
-        "效率优化"
-      ],
-      "feedback": {
-        "useCases": [
-          "金融交易数据分析与整合",
-          "商业尽职调查",
-          "复杂业务报表自动化"
-        ],
-        "pros": [
-          "大幅减少数据比对步骤",
-          "让团队专注于深度价值判断"
-        ],
-        "cons": [
-          "对金融敏感数据的安全性要求极高",
-          "专业领域适配需要一定时间"
+          "⚠️ 无人值守 Agent 死循环狂写日志会严重透支 SSD 写入寿命，必须做日志限流"
         ]
       }
     },
     {
       "id": "yt-video-matt-wolfe-20261221",
-      "title": "本周 AI 新发布大爆发！GPT-6.3 Astra、Skydive 与最新电脑操控工具全盘点",
+      "title": "Matt Wolfe 周报：GPT-6.3 Astra、Skydive 与本周刷屏的 5 个 AI 新神器现场演示",
       "originalTitle": "AI News: We Got A Flood of New AI This Week!",
-      "summary": "Matt Wolfe 一期视频带你 20 分钟速通本周最重磅的 AI 发布：从 OpenAI GPT-6.3 Astra、Skydive 桌面操控，到 Google Gemini 生态更新与多个实用新工具演示。",
+      "summary": "20 分钟一站式速通本周海外最重磅的 AI 发布，现场演示 Skydive 桌面操控、Google 最新多模态能力与多款实用新工具。",
+      "articleZh": "海外头部 AI 资讯博主 Matt Wolfe 在最新一期周报视频中，高密度串讲了本周集中爆发的新模型与工具浪潮。\n\n视频前半段重点实测演示了 OpenAI 的 GPT-6.3 Astra 原生视频理解以及桌面版 Skydive 功能——展示如何直接语音指挥 AI 识别屏幕界面完成跨软件操作；中段快速过了一遍 Google Gemini 生态的新增模型（包括 Gemini Helium、Nano Banana 3 图像模型与 Lyria 4 音乐工具）以及 Midjourney V9 等创意工具升级。\n\n整体节奏非常紧凑，几乎每个新工具都会直接切到真实操作界面演示优缺点，非常适合每周抽 20 分钟一次性补齐海外 AI 工具全貌的观众。",
+      "keyPoints": [
+        "现场录屏演示 OpenAI Skydive 语音看屏幕操控电脑的真实成功率",
+        "横向速览 Google Gemini 新矩阵、Midjourney V9 与 Canva AI 代理更新",
+        "适合通勤或周末 20 分钟高效补齐整周海外 AI 工具动态"
+      ],
       "category": "youtube",
+      "region": "global",
       "sourceName": "Matt Wolfe",
       "sourceType": "youtube",
       "channelId": "UChpleBmo18P08aKCIgti38g",
@@ -1581,329 +388,22 @@
       "sentiment": "强烈推荐",
       "sentimentLevel": "positive",
       "heatScore": 91,
-      "tags": [
-        "YouTube",
-        "每周汇总",
-        "海外博主",
-        "新工具"
-      ],
-      "feedback": {
-        "useCases": [
-          "周末或通勤时 20 分钟一站式补齐整周全球 AI 新工具和大厂动态"
-        ],
-        "pros": [
-          "节奏紧凑、信息密度极高，每个新工具都会直接现场演示界面和效果"
-        ],
-        "cons": [
-          "偏广度速览，如果想看底层代码或深层基准拆解建议搭配 AI Explained"
-        ]
-      }
-    },
-    {
-      "id": "simon-willison-c8f82caec7",
-      "title": "Datasette Lite Web 组件：在浏览器中直接运行数据库",
-      "originalTitle": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "summary": "介绍 Datasette Lite Web 组件，利用 Pyodide 和 WebAssembly 在浏览器端完整运行。",
-      "category": "new-tool",
-      "sourceName": "Simon Willison's Weblog",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "publishedAt": "2026-12-20T22:50:17.000Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "WebAssembly",
-        "Datasette",
-        "前端组件",
-        "Python"
-      ],
-      "feedback": {
-        "useCases": [
-          "前端直接查询和展示 SQLite 数据",
-          "无需服务端的轻量数据展示"
-        ],
-        "pros": [
-          "完全在浏览器运行，零服务器成本",
-          "集成便捷"
-        ],
-        "cons": [
-          "受限于浏览器内存和性能",
-          "不适合超大数据集"
-        ]
-      }
-    },
-    {
-      "id": "producthunt-ai-787ebb367b",
-      "title": "Raycast Agents：在一款Mac应用中运行Claude Code与Codex",
-      "originalTitle": "Raycast Agents",
-      "summary": "Raycast推出的全新工具，允许用户在单一Mac应用中直接运行Claude Code和Codex，大幅提升开发效率。",
-      "category": "new-tool",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/raycast",
-      "publishedAt": "2026-12-20T18:44:55.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Raycast",
-        "开发者工具",
-        "Claude",
-        "Mac应用"
-      ],
-      "feedback": {
-        "useCases": [
-          "程序员日常编程与多模型协同",
-          "在Mac环境快速调用AI代码生成代理"
-        ],
-        "pros": [
-          "集成度高，无需切换多个客户端",
-          "结合了Raycast的高效交互体验"
-        ],
-        "cons": [
-          "生态局限于Mac平台",
-          "高级功能可能依赖外部API订阅"
-        ]
-      }
-    },
-    {
-      "id": "producthunt-ai-56807b0e0e",
-      "title": "Descript 推出视频重构与物体擦除功能",
-      "originalTitle": "Descript Expand Frame & Erase",
-      "summary": "Descript 新增扩展画幅与擦除物体功能，无需重新拍摄即可轻松调整视频构图并移除画面杂物。",
-      "category": "new-tool",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/descript",
-      "publishedAt": "2026-12-20T17:57:35.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "视频剪辑",
-        "AI擦除",
-        "媒体制作"
-      ],
-      "feedback": {
-        "useCases": [
-          "快速修复视频背景杂物",
-          "调整视频比例以适配不同平台"
-        ],
-        "pros": [
-          "省去重新拍摄的麻烦",
-          "操作简便省时"
-        ],
-        "cons": [
-          "复杂背景擦除可能存在轻微瑕疵"
-        ]
-      }
-    },
-    {
-      "id": "producthunt-ai-8ab2f4f3a2",
-      "title": "SEO MCP：在主流AI工具中直接对话SEO数据",
-      "originalTitle": "SEO MCP by Screpy",
-      "summary": "由Screpy推出的SEO MCP，让用户可以在ChatGPT、Claude、Cursor和Codex中直接与SEO数据进行对话交互。",
-      "category": "new-tool",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/screpy",
-      "publishedAt": "2026-12-20T14:19:48.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "SEO优化",
-        "MCP协议",
-        "ChatGPT",
-        "Claude"
-      ],
-      "feedback": {
-        "useCases": [
-          "在Claude或ChatGPT中直接查询网站SEO数据",
-          "结合Cursor进行数据驱动的网页开发"
-        ],
-        "pros": [
-          "打通了主流AI与SEO数据的壁垒",
-          "使用便捷，支持多款热门AI工具"
-        ],
-        "cons": [
-          "依赖各AI客户端对MCP协议的支持稳定性"
-        ]
-      }
-    },
-    {
-      "id": "hn-reviewer-culture-agent-security-20261220",
-      "title": "Hacker News 热议：75% 代码由 AI 生成后的“审查员文化”，以及 Agent 插件投毒警报",
-      "originalTitle": "HN Discussion: AI Code Review Reality & Supply-Chain Attacks on Agent Skill Directories",
-      "summary": "Hacker News 连续多条高赞帖聚焦真实工程体感：头部科技公司超 75% 新代码先由 AI 生成再由人审核，但 AI 代码审查工具拒绝率高达 50%；同时安全界拉响警报，数千个伪装的恶意 Agent Skill 正盯上开发者电脑。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "url": "https://news.ycombinator.com/",
-      "publishedAt": "2026-12-20T21:15:00+08:00",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "值得警惕",
-      "sentimentLevel": "warning",
-      "heatScore": 92,
-      "tags": [
-        "Hacker News",
-        "AI代码审查",
-        "安全警报",
-        "行业趋势"
-      ],
-      "feedback": {
-        "useCases": [
-          "用 AI 审查工具（如 CodeRabbit）作为第一道防线，自动拦下空指针、路径穿越等基础安全低级错",
-          "把工程师精力从写样板代码全面转向架构把关、需求拆解和 Code Review"
-        ],
-        "pros": [
-          "AI 初稿 + 人工审校的研发吞吐量肉眼可见翻倍，抓表层安全漏洞比人工更细心"
-        ],
-        "cons": [
-          "AI 代码审查缺乏深层业务架构上下文，约一半建议属于冗余或无效误报，容易让团队“审校疲劳”",
-          "⚠️ 供应链安全风险极高：不要盲目一键安装来路不明的第三方 Agent Skills / MCP 脚本，已有大量窃密木马混入公开目录"
-        ]
-      }
-    },
-    {
-      "id": "yt-video-alchain-20261220",
-      "title": "花叔开源 Nuwa（女娲）项目实战：用 Agent Skills 把大佬思维模型装进你的 AI 助理",
-      "originalTitle": "Alchain花生：开源 Nuwa 项目与 Agent Skills 深度玩法",
-      "summary": "Alchain花生（花叔）分享基于 Agent Skills 协议打造的开源项目 Nuwa，展示如何系统化提炼专家的决策框架与心智模型，让 AI 不再泛泛而谈而是按专业方法论干活。",
-      "category": "youtube",
-      "sourceName": "Alchain花生（花叔）",
-      "sourceType": "youtube",
-      "channelId": "",
-      "channelLang": "zh",
-      "duration": "19:12",
-      "url": "https://www.youtube.com/@alchain/videos",
-      "publishedAt": "2026-12-20T18:30:00+08:00",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 86,
-      "tags": [
-        "中文博主",
-        "Agent Skills",
-        "开源项目",
-        "超级个体"
-      ],
-      "feedback": {
-        "useCases": [
-          "打造个人专属的专业顾问/写作/产品评审 Agent，显著提升输出深度"
-        ],
-        "pros": [
-          "有开源代码和配套实战橙皮书，干货密度高，思路极具启发性"
-        ],
-        "cons": [
-          "需要一点动手配置能力才能发挥全部威力"
-        ]
-      }
-    },
-    {
-      "id": "google-gemini-helium-lyria4-20261220",
-      "title": "Google 扩展模型矩阵：高并发子代理模型 Gemini Helium 与音乐引擎 Lyria 4 全面开放",
-      "originalTitle": "Google Introduces Gemini Helium, Decision 2, and Lyria 4 GA",
-      "summary": "Google 发布专为高频工作负载与并行多 Agent 执行优化的 Gemini Helium（$1.50/$7.50 每百万 Token），同步推出决策架构模型 Gemini Decision 2、医疗专用 MedGemma 2 以及音频音乐模型 Lyria 4 正式版。",
-      "category": "new-model",
-      "sourceName": "Google AI / 行业追踪",
-      "sourceType": "official",
-      "url": "https://blog.google/technology/ai/",
-      "publishedAt": "2026-12-20T16:40:00+08:00",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 89,
-      "tags": [
-        "Google",
-        "Gemini Helium",
-        "多Agent",
-        "Lyria 4"
-      ],
-      "feedback": {
-        "useCases": [
-          "多智能体并行编排：主代理规划，调度十几个 Gemini Helium 子代理同时搜资料、改文件",
-          "短视频与独立游戏配乐：使用 Lyria 4 正式版快速生成可商用的风格化背景音乐与音效",
-          "医疗垂类知识问答与病历结构化（MedGemma 2）"
-        ],
-        "pros": [
-          "并发吞吐极高、延迟低，在多 Agent 扇出场景下账单比用顶级模型省 70% 以上",
-          "生态覆盖全，从文本、路由决策到音频/医疗都有现成专用模型"
-        ],
-        "cons": [
-          "产品线命名越来越细碎（Helium / Decision / MedGemma 等），新开发者选型学习成本上升"
-        ]
-      }
-    },
-    {
-      "id": "simon-willison-0aef20c228",
-      "title": "揭秘 datasette.io 与圣诞日历网站的技术架构",
-      "originalTitle": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "summary": "Datasette 圣诞日历第 19 天，带你幕后了解 datasette.io 及其圣诞日历和视频转录页面的构建方式。",
-      "category": "new-tool",
-      "sourceName": "Simon Willison's Weblog",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "publishedAt": "2026-12-19T23:56:01.000Z",
-      "importance": 5,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Datasette",
-        "网站架构",
-        "开源项目",
-        "技术分享"
-      ],
-      "feedback": {
-        "useCases": [
-          "参考搭建个人技术博客与文档站",
-          "学习 Datasette 实战应用架构"
-        ],
-        "pros": [
-          "开源实现细节透明",
-          "对开发者极具参考价值"
-        ],
-        "cons": [
-          "需要一定的 Python 基础才能复现",
-          "定制化修改有学习曲线"
-        ]
-      }
+      "tags": ["每周汇总", "海外博主", "新工具演示"],
+      "feedback": null
     },
     {
       "id": "yt-video-fireship-20261220",
-      "title": "Fireship 毒舌锐评：DeepSeek V4.1 Flash 悄然上线与芯片格局暗战",
+      "title": "Fireship 4 分钟高能毒舌：DeepSeek 悄悄用国产算力联合训练 V4.1，算力格局暗战升级",
       "originalTitle": "Jensen's worst month just got even worse...",
-      "summary": "Fireship 用标志性的 4 分钟高能快剪，拆解 DeepSeek 悄悄甩出 V4.1 Flash 背后的算力成本冲击，以及开发者生态对高性价比开源模型的真实态度。",
+      "summary": "标志性 4 分钟极速快剪，犀利拆解 DeepSeek V4.1 Flash 联合昇腾芯片训练背后的行业震动与开发者真实态度。",
+      "articleZh": "Fireship 用一贯的 4 分钟极速高能快剪和冷幽默，拆解了近期让硬件圈和硅谷开发者高度紧张的一连串事件。\n\n视频核心聚焦 DeepSeek 悄然开源的 V4.1-Flash 模型——不仅把并行工具调用和轻量电脑操控的价格打到地板价，更关键的是首次验证了英伟达 GPU 与华为昇腾集群联合训练的可行性，直接触动了市场对单一算力垄断壁垒的重新评估。\n\n视频全程零废话、密集穿插开发者圈最火的技术梗，5 分钟内就能快速 get 到海外程序员对这波开源低价模型与算力格局变化的真实吐槽视角。",
+      "keyPoints": [
+        "4 分钟极速看懂 DeepSeek V4.1 Flash 开源与跨芯片联合训练引发的行业震动",
+        "犀利吐槽硅谷巨头天价订阅与开源低价模型的经济账博弈",
+        "语速极快、梗密度高，建议打开 YouTube 双语字幕观看"
+      ],
       "category": "youtube",
+      "region": "global",
       "sourceName": "Fireship",
       "sourceType": "youtube",
       "channelId": "UCsBjURrPoezykLs9EqgamOA",
@@ -1916,858 +416,78 @@
       "sentiment": "强烈推荐",
       "sentimentLevel": "positive",
       "heatScore": 94,
-      "tags": [
-        "YouTube",
-        "Fireship",
-        "DeepSeek",
-        "短平快"
-      ],
-      "feedback": {
-        "useCases": [
-          "碎片时间 5 分钟了解技术圈最火梗与开发者真实吐槽视角"
-        ],
-        "pros": [
-          "全程无废话、幽默犀利，精准点出商业与技术博弈核心"
-        ],
-        "cons": [
-          "语速飞快、技术梗密集，非英文母语建议开双语字幕"
-        ]
-      }
+      "tags": ["Fireship", "DeepSeek", "短平快"],
+      "feedback": null
     },
     {
-      "id": "hn-0959bf9aa9",
-      "title": "如何避开高昂的 Claude API 费用",
-      "originalTitle": "Don't pay Claude API rates",
-      "summary": "Hacker News 社区分享关于如何优化调用、寻找平替或降低 Claude API 使用成本的技术讨论。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50971112",
-      "publishedAt": "2026-12-19T22:47:07Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 99,
-      "tags": [
-        "API成本",
-        "降本增效",
-        "开发技巧"
+      "id": "yt-video-qiuzhi2046-20261221",
+      "title": "秋芝2046 保姆级全景实测：普通人怎么把 GPT-6.3 与 Claude Code 用出 10 倍办公效率？",
+      "originalTitle": "秋芝2046：GPT-6.3 Astra & Claude Code 全景上手指南",
+      "summary": "面向中文普通用户的零基础长视频教程，手把手演示如何把最新旗舰模型和 AI 编程工具落到日常办公、数据分析与做个人小工具。",
+      "articleZh": "中文头部 AI 教程博主秋芝2046 带来了最新一期面向非程序员与职场人的保姆级实战长视频，重点解决“新模型天天出，普通人到底该怎么用进日常工作”的问题。\n\n视频从零开始演示了 GPT-6.3 Astra 的多模态审片与资料整理玩法，以及如何用 Claude Code 在不懂代码的情况下，通过自然语言对话在 15 分钟内做出专属的数据分析脚本和个人网页小工具。每个步骤都配有清晰的中文避坑说明和现成提示词模板，非常适合想立刻上手提效的新手跟着实操。",
+      "keyPoints": [
+        "纯中文零基础保姆级教学，非技术人员也能跟着跑通 Claude Code 做个人工具",
+        "覆盖日常办公文档处理、数据清洗与多模态审片三大高频场景",
+        "附带避坑指南与可直接套用的提示词结构"
       ],
-      "feedback": {
-        "useCases": [
-          "企业级应用API成本优化",
-          "Prompt精简与缓存策略"
-        ],
-        "pros": [
-          "提供了实用的降本增效方案"
-        ],
-        "cons": [
-          "可能需要牺牲部分模型效果或增加工程复杂度"
-        ]
-      }
-    },
-    {
-      "id": "hn-8fae1b0426",
-      "title": "开源社区热议 MIT + NO CLAUDE 许可证",
-      "originalTitle": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "Hacker News 上关于 MITNC-1.0（禁止Claude使用）许可证的激烈讨论，引发对AI训练与开源版权边界的思考。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50966598",
-      "publishedAt": "2026-12-19T16:14:51Z",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "褒贬不一",
-      "sentimentLevel": "neutral",
-      "heatScore": 99,
-      "tags": [
-        "开源协议",
-        "版权争议",
-        "Claude"
-      ],
-      "feedback": {
-        "useCases": [
-          "开源项目防范特定AI模型爬取与训练",
-          "法律合规界定"
-        ],
-        "pros": [
-          "表达了开发者对版权和AI抓取的自主权"
-        ],
-        "cons": [
-          "法律效力存疑，可能破坏开源纯粹性"
-        ]
-      }
-    },
-    {
-      "id": "yt-video-ai-explained-20261219",
-      "title": "2026 年 12 月最大 AI 更新深度拆解：全面迈入“行动时代（Action Era）”",
-      "originalTitle": "The Biggest AI Updates Explained | December 2026",
-      "summary": "AI Explained 客观冷静地复盘 12 月多模态与桌面 Agent 井喷潮，用实测数据对比各家模型在长周期可靠性和幻觉率上的真实进步与泡沫。",
       "category": "youtube",
-      "sourceName": "AI Explained",
-      "sourceType": "youtube",
-      "channelId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channelLang": "global",
-      "duration": "18:50",
-      "url": "https://www.youtube.com/channel/UCNJ1Ymd5yFuUPtn21xtRbbw/videos",
-      "publishedAt": "2026-12-19T23:00:00+08:00",
-      "importance": 9,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 90,
-      "tags": [
-        "YouTube",
-        "深度拆解",
-        "基准实测",
-        "Agent时代"
-      ],
-      "feedback": {
-        "useCases": [
-          "想穿透营销宣传稿，看懂新模型到底强在哪、哪些只是跑分噱头"
-        ],
-        "pros": [
-          "逻辑极其严谨，不吹不黑，引用大量论文与一手实测证据"
-        ],
-        "cons": [
-          "信息量偏深度，更适合静下心来边看边记笔记"
-        ]
-      }
-    },
-    {
-      "id": "producthunt-ai-894dc61bcf",
-      "title": "AgentWeb：专为AI代理打造的网页操作层",
-      "originalTitle": "AgentWeb",
-      "summary": "AgentWeb 是一个面向已登录网页的AI代理操作层工具，旨在赋予AI更强大的网页交互与执行能力。",
-      "category": "new-tool",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/agentweb-3",
-      "publishedAt": "2026-12-19T14:15:11.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "AI代理",
-        "网页自动化",
-        "效率工具"
-      ],
-      "feedback": {
-        "useCases": [
-          "自动化网页表单填写",
-          "跨网站AI代理交互操作"
-        ],
-        "pros": [
-          "填补了AI与已登录网页交互的空白"
-        ],
-        "cons": [
-          "账号安全性与权限管理需仔细评估"
-        ]
-      }
-    },
-    {
-      "id": "yt-3250849ae7",
-      "title": "真假难辨？这期让你直呼上当的AI视频测评",
-      "originalTitle": "This video actually fooled me…",
-      "summary": "探讨当前足以乱真的AI生成视频及最新技术进展，带来前沿AI应用观察。",
-      "category": "youtube",
-      "sourceName": "Matt Wolfe",
-      "sourceType": "youtube",
-      "channelId": "UChpleBmo18P08aKCIgti38g",
-      "channelLang": "global",
-      "thumbnail": "https://i1.ytimg.com/vi/xgPeFszRqwY/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/xgPeFszRqwY",
-      "publishedAt": "2026-12-19T14:00:09.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "AI视频",
-        "技术测评",
-        "内容生成",
-        "行业动态"
-      ],
-      "feedback": {
-        "useCases": [
-          "评估当前AI视频生成技术的真实水平",
-          "了解AI造假与辨识的最新趋势"
-        ],
-        "pros": [
-          "选题极具视觉冲击力",
-          "紧跟AI生成技术的最前沿"
-        ],
-        "cons": [
-          "警示性内容引发对安全隐患的担忧",
-          "单期时长和深度有限"
-        ]
-      }
-    },
-    {
-      "id": "hn-33182b8f51",
-      "title": "前员工称OpenAI与Anthropic重商业轻安全",
-      "originalTitle": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "summary": "多位前员工爆料称，OpenAI和Anthropic在发展过程中将赢得竞争置于AI安全之上，引发信任危机。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50964854",
-      "publishedAt": "2026-12-19T13:39:22Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得警惕",
-      "sentimentLevel": "warning",
-      "heatScore": 91,
-      "tags": [
-        "OpenAI",
-        "Anthropic",
-        "AI安全",
-        "行业内幕"
-      ],
-      "feedback": {
-        "useCases": [
-          "评估大模型公司的治理结构",
-          "研究AI伦理与长期安全风险"
-        ],
-        "pros": [
-          "促进了行业对AI治理的透明度反思"
-        ],
-        "cons": [
-          "加剧了公众对AI巨头安全承诺的担忧",
-          "可能引发更严格的外部监管"
-        ]
-      }
-    },
-    {
-      "id": "openai-gpt-63-astra-skydive-20261219",
-      "title": "OpenAI 推出 GPT-6.3 Astra 与桌面操控神器 Skydive：直接看视频干活的持久 Agent",
-      "originalTitle": "OpenAI GPT-6.3 Astra & ChatGPT Skydive Desktop Agent",
-      "summary": "OpenAI 发布百万级上下文旗舰模型 GPT-6.3 Astra（约 $8/$40 每百万 Token），具备原生连续视频/音频流感知与 24 小时持久自治模式；同步上线桌面端功能 Skydive，可实时观看屏幕并听语音帮你操作电脑。",
-      "category": "new-model",
-      "sourceName": "OpenAI / 社区综合实测",
-      "sourceType": "official",
-      "url": "https://openai.com/news/",
-      "publishedAt": "2026-12-19T18:00:00+08:00",
-      "importance": 10,
-      "isHighlight": true,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 96,
-      "tags": [
-        "GPT-6.3 Astra",
-        "OpenAI Skydive",
-        "多模态",
-        "电脑操控"
-      ],
-      "feedback": {
-        "useCases": [
-          "原生音视频质检与剪辑审片：直接丢入原始长视频，无需转文字就能抓出音画不同步、帧率异常和语气瑕疵",
-          "24小时持久自治任务：接管长周期软件构建、大规模广告账户异常审计与深度数据排查",
-          "用 Skydive 语音指挥电脑跨软件处理表格、发邮件和整理文件"
-        ],
-        "pros": [
-          "长视频分析成本大幅下降，同时保持 90%+ 准确率",
-          "独立评测称其具备“极度克制”的 Token 使用策略：用更少的推理步数就能定位复杂代码 Bug"
-        ],
-        "cons": [
-          "遇到冷门事实数据时偶尔仍会强行编造（幻觉），不太愿意主动承认“我不知道”",
-          "复杂深度生成任务响应速度偏慢，且 API 价格仍属于旗舰高位"
-        ]
-      }
-    },
-    {
-      "id": "yt-2f33d6fc57",
-      "title": "计算机只剩11年？剖析2038年数字危机与开源编码代理",
-      "originalTitle": "Computers have 11 years left to learn how to count...",
-      "summary": "探讨由32位系统导致的2038年危机，并介绍基于开源模型的免费无限编码代理Freebuff。",
-      "category": "youtube",
-      "sourceName": "Fireship",
-      "sourceType": "youtube",
-      "channelId": "UCsBjURrPoezykLs9EqgamOA",
-      "channelLang": "global",
-      "thumbnail": "https://i2.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
-      "publishedAt": "2026-12-18T17:06:49.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "编程代理",
-        "2038年问题",
-        "开源模型",
-        "计算机史"
-      ],
-      "feedback": {
-        "useCases": [
-          "了解底层架构的历史遗留问题",
-          "免费使用AI辅助日常编码开发"
-        ],
-        "pros": [
-          "Freebuff完全免费且不限次数",
-          "科普兼具趣味性与实用性"
-        ],
-        "cons": [
-          "2038年危机虽然迫近但目前影响有限",
-          "开源编码代理性能波动较大"
-        ]
-      }
-    },
-    {
-      "id": "google-ai-blog-2311d667b1",
-      "title": "Google回顾2026：智能体时代的科研突破",
-      "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Google发布2026年年度回顾，展示了智能体时代的研究突破，包含Gemini Neon与Gemma 4等亮点。",
-      "category": "new-model",
-      "sourceName": "Google AI Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Google",
-        "年度回顾",
-        "智能体",
-        "Gemini Neon"
-      ],
-      "feedback": {
-        "useCases": [
-          "了解AI前沿技术发展趋势",
-          "智能体应用场景探索",
-          "多模态研究参考"
-        ],
-        "pros": [
-          "全面总结了年度核心技术成果",
-          "对未来智能体时代指明了方向"
-        ],
-        "cons": [
-          "多为宏观回顾，具体细节需查阅独立论文"
-        ]
-      }
-    },
-    {
-      "id": "yt-218f7358b5",
-      "title": "GPT-6.3 Astra震撼发布：全功能AGI体验与提示词分享",
-      "originalTitle": "AGI来了！GPT-6.3 Astra到底有多离谱？【附提示词】",
-      "summary": "展示GPT-6.3 Astra强大的自动化口播剪辑、3D长片生成及游戏场景复刻能力，并附带提示词。",
-      "category": "youtube",
+      "region": "cn",
       "sourceName": "秋芝2046",
       "sourceType": "youtube",
-      "channelId": "UCrC3GjeSkxXgJ2hLQ2D-m4w",
+      "channelId": "",
       "channelLang": "zh",
-      "thumbnail": "https://i2.ytimg.com/vi/ejHFzjKjTVg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ejHFzjKjTVg",
-      "publishedAt": "2026-12-18T13:29:47.000Z",
-      "importance": 9,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "GPT-6.3",
-        "AGI",
-        "视频生成",
-        "提示词"
-      ],
-      "feedback": {
-        "useCases": [
-          "自动剪辑口播视频",
-          "纯文字生成3D长片"
-        ],
-        "pros": [
-          "展示效果极具颠覆性",
-          "提供实用的提示词参考"
-        ],
-        "cons": [
-          "功能过于超前存在夸大效果嫌疑"
-        ]
-      }
-    },
-    {
-      "id": "ph-pixverse-v7-20261218",
-      "title": "AI 视频引擎 PixVerse V7 登顶创意工具榜：高速精准出帧，游戏与短视频创作者狂喜",
-      "originalTitle": "PixVerse V7 Launches as High-Speed Precision AI Video Engine",
-      "summary": "PixVerse V7 在 Product Hunt 和创作者社群收获高口碑，主打极速生成与更精准的关键帧控制，成为年底除模型大战外最受关注的垂直创作工具之一。",
-      "category": "new-tool",
-      "sourceName": "Product Hunt / 创作者实测",
-      "sourceType": "community",
-      "url": "https://www.producthunt.com/",
-      "publishedAt": "2026-12-18T19:30:00+08:00",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 80,
-      "tags": [
-        "PixVerse V7",
-        "AI视频",
-        "内容创作"
-      ],
-      "feedback": {
-        "useCases": [
-          "独立游戏团队快速生成过场概念动画与动态技能预览",
-          "自媒体与电商团队低成本制作高质感产品展示短片与分镜草稿"
-        ],
-        "pros": [
-          "生成速度极快，抽卡迭代时间成本大幅降低，人物动作连贯度进步明显"
-        ],
-        "cons": [
-          "复杂多人交互镜头与长时段物理规律一致性仍有瑕疵，商用成片需要后期剪辑拼接"
-        ]
-      }
-    },
-    {
-      "id": "hn-a12e1b3994",
-      "title": "Go语言实现约30MB的OpenAI Skydive替代方案",
-      "originalTitle": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "summary": "开发者用Go语言打造了轻量级的OpenAI Skydive替代品，包体积仅约30MB。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50947359",
-      "publishedAt": "2026-12-18T05:30:04Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 88,
-      "tags": [
-        "Go语言",
-        "轻量化",
-        "开源替代",
-        "系统优化"
-      ],
-      "feedback": {
-        "useCases": [
-          "资源受限环境下的部署",
-          "高性能API服务构建"
-        ],
-        "pros": [
-          "二进制文件体积小",
-          "运行性能高效"
-        ],
-        "cons": [
-          "功能完整性需逐步验证"
-        ]
-      }
-    },
-    {
-      "id": "yt-video-matthew-berman-20261218",
-      "title": "实测 DeepSeek 新开源模型：原生操控 Blender 与浏览器，本地跑起来到底有多强？",
-      "originalTitle": "NEW DeepSeek is (FINALLY) Opus 5.5 Killer & Open Source Computer Use",
-      "summary": "Matthew Berman 第一时间上手实测 DeepSeek V4.1 Flash 的本地 GGUF 运行效果与电脑操控演示，并同步复盘社区对 Anthropic 安全策略的“Declaude”争议。",
-      "category": "youtube",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "duration": "16:35",
-      "url": "https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA/videos",
-      "publishedAt": "2026-12-18T11:00:00+08:00",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 85,
-      "tags": [
-        "YouTube",
-        "开源实测",
-        "本地部署",
-        "Computer Use"
-      ],
-      "feedback": {
-        "useCases": [
-          "打算自己本地部署开源模型，想先看真实速度和任务成功率参考"
-        ],
-        "pros": [
-          "实操录屏直观，覆盖 LM Studio / GGUF 等普通人也能复现的本地玩法"
-        ],
-        "cons": [
-          "标题偏吸引眼球，建议直接跳到实测环节看真实表现"
-        ]
-      }
-    },
-    {
-      "id": "huggingface-blog-2bce7c1a02",
-      "title": "Qwen4 最佳 LoRA 适配器：实现各推理级别的高效智能体编程",
-      "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "summary": "推出专为 Qwen4 设计的统一 LoRA 适配器，在各个推理层级上实现高效的智能体代码编写。",
-      "category": "new-model",
-      "sourceName": "Hugging Face Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "duration": "26:40",
+      "url": "https://www.youtube.com/@qiuzhi2046/videos",
+      "publishedAt": "2026-12-21T19:00:00+08:00",
       "importance": 8,
       "isHighlight": false,
       "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Qwen4",
-        "LoRA",
-        "代码生成",
-        "智能体"
-      ],
-      "feedback": {
-        "useCases": [
-          "多层级推理代码编写",
-          "智能体自动化编程助手"
-        ],
-        "pros": [
-          "单个适配器兼容性好",
-          "显著提升代码类智能体效率"
-        ],
-        "cons": [
-          "对特定基座模型版本有依赖",
-          "微调成本需要掌控"
-        ]
-      }
-    },
-    {
-      "id": "huggingface-blog-826ff95d40",
-      "title": "为 vLLM 中的 Molmo 3 添加分割与无文本指向功能",
-      "originalTitle": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "summary": "vLLM 框架现在为 Molmo 3 模型引入了图像分割和无文本指向（pointing）能力。",
-      "category": "new-model",
-      "sourceName": "Hugging Face Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "publishedAt": "2026-12-17T19:24:18.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "vLLM",
-        "Molmo 3",
-        "图像分割",
-        "多模态"
-      ],
-      "feedback": {
-        "useCases": [
-          "多模态视觉定位与分割",
-          "高吞吐视觉大模型部署"
-        ],
-        "pros": [
-          "扩展了 vLLM 的多模态处理边界",
-          "支持更精准的视觉指向"
-        ],
-        "cons": [
-          "部署配置相对复杂",
-          "显存开销较大"
-        ]
-      }
-    },
-    {
-      "id": "yt-9e423df55d",
-      "title": "Anthropic内部Model 7与Astra-6.3深度解析",
-      "originalTitle": "Astra-6.3, Model 7, and Hyper-Acceleration",
-      "summary": "深度盘点Anthropic内部模型7、Astra-6.3及各类前沿研究报告，展望2027年AI局势。",
-      "category": "youtube",
-      "sourceName": "AI Explained",
-      "sourceType": "youtube",
-      "channelId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/7GZkLqD6qJg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
-      "publishedAt": "2026-12-17T18:39:07.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "Anthropic",
-        "模型预测",
-        "AI研究",
-        "行业报告"
-      ],
-      "feedback": {
-        "useCases": [
-          "追踪顶级AI实验室的内部进展",
-          "研究未来几年AI技术的发展路线图"
-        ],
-        "pros": [
-          "信息来源专业且深度解读到位",
-          "前瞻性极强"
-        ],
-        "cons": [
-          "涉及大量长篇报告，吸收门槛高",
-          "部分预测带有主观推测色彩"
-        ]
-      }
-    },
-    {
-      "id": "huggingface-blog-f4110be563",
-      "title": "Granite Switch 4.1.2：用 Granite 增强前沿模型能力",
-      "originalTitle": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "summary": "Granite Switch 4.1.2 正式发布，旨在通过混合架构为前沿大模型能力提供有效增强。",
-      "category": "new-model",
-      "sourceName": "Hugging Face Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Granite",
-        "模型增强",
-        "混合架构",
-        "企业级AI"
-      ],
-      "feedback": {
-        "useCases": [
-          "企业级大模型能力升级",
-          "多模型协同处理复杂任务"
-        ],
-        "pros": [
-          "有效提升基座模型上限",
-          "企业级应用场景契合度高"
-        ],
-        "cons": [
-          "生态资料相对较少",
-          "上手需要一定的学习成本"
-        ]
-      }
-    },
-    {
-      "id": "hn-75e1cfdbc3",
-      "title": "Claude Conjectures 猜想引发极客讨论",
-      "originalTitle": "Claude Conjectures",
-      "summary": "Hacker News 深入探讨关于 Claude 的一系列猜想与技术特性，分析其底层逻辑与局限。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50938868",
-      "publishedAt": "2026-12-17T17:05:34Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 99,
-      "tags": [
-        "技术探讨",
-        "大模型原理",
-        "极客社区"
-      ],
-      "feedback": {
-        "useCases": [
-          "研究大语言模型的行为边界",
-          "学术与工程调优参考"
-        ],
-        "pros": [
-          "激发了开发者对AI底层机制的深入思考"
-        ],
-        "cons": [
-          "部分猜想缺乏官方证实，偏向理论探讨"
-        ]
-      }
-    },
-    {
-      "id": "google-ai-blog-68b223ca4c",
-      "title": "Google发布生物医学专用嵌入模型EmbeddingGemma",
-      "originalTitle": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Google推出专门面向生物医学领域的EmbeddingGemma模型，助力医疗与生命科学研究。",
-      "category": "new-model",
-      "sourceName": "Google AI Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Google",
-        "EmbeddingGemma",
-        "生物医学",
-        "嵌入模型"
-      ],
-      "feedback": {
-        "useCases": [
-          "生物医学文献检索与分析",
-          "基因序列与蛋白质数据嵌入",
-          "医疗知识图谱构建"
-        ],
-        "pros": [
-          "垂直领域针对性极强",
-          "有效提升医疗文本和数据的处理精度"
-        ],
-        "cons": [
-          "需要专业的生物医学背景才能充分发挥价值",
-          "对私有医疗数据的隐私合规要求高"
-        ]
-      }
-    },
-    {
-      "id": "google-ai-blog-839530fbda",
-      "title": "全新Google Finance应用登陆iOS",
-      "originalTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "Google Finance iOS新应用正式上线，支持实时市场数据追踪与即时AI洞察功能。",
-      "category": "new-model",
-      "sourceName": "Google AI Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "Google Finance",
-        "iOS应用",
-        "金融科技",
-        "AI洞察"
-      ],
-      "feedback": {
-        "useCases": [
-          "实时投资组合追踪",
-          "金融市场数据查询",
-          "快速获取AI驱动的财经见解"
-        ],
-        "pros": [
-          "结合了实时数据与AI智能分析",
-          "界面便捷适合移动端使用"
-        ],
-        "cons": [
-          "目前仅限iOS平台",
-          "高级分析功能可能受限"
-        ]
-      }
-    },
-    {
-      "id": "hn-c3836ad6ea",
-      "title": "Mistral 5 Flash 和 Nano 引发热议",
-      "originalTitle": "Mistral 5 Flash and Nano",
-      "summary": "Hacker News 社区热议 Mistral 最新的轻量级模型 Flash 与 Nano，探讨其性能与落地潜力。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50937919",
-      "publishedAt": "2026-12-17T16:05:10Z",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "好评偏多",
       "sentimentLevel": "positive",
       "heatScore": 89,
-      "tags": [
-        "Mistral",
-        "轻量模型",
-        "大模型"
-      ],
-      "feedback": {
-        "useCases": [
-          "边缘设备本地部署推理",
-          "低延迟高并发API调用"
-        ],
-        "pros": [
-          "推理速度快且资源消耗低"
-        ],
-        "cons": [
-          "复杂推理能力不及旗舰大模型"
-        ]
-      }
+      "tags": ["中文博主", "保姆级教程", "办公提效"],
+      "feedback": null
     },
     {
-      "id": "google-ai-blog-9536f9f14d",
-      "title": "艺术家对2026年创意AI工具的启发与反馈",
-      "originalTitle": "What artists taught us about creative tools in 2026",
-      "summary": "Google通过滚动拼贴画形式，回顾了2026年艺术家们在使用创意AI工具过程中带来的宝贵经验。",
-      "category": "new-model",
-      "sourceName": "Google AI Blog",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "创意工具",
-        "艺术家",
-        "设计",
-        "AI艺术"
+      "id": "yt-video-alchain-20261220",
+      "title": "花叔开源 Nuwa（女娲）项目实战：用 Agent Skills 把顶级专家的思维模型装进 AI",
+      "originalTitle": "Alchain花生：开源 Nuwa 项目与 Agent Skills 深度玩法",
+      "summary": "花叔详解自己开源的 Nuwa 项目，演示如何系统化蒸馏专家决策框架，让 AI 摆脱浮泛回答、按专业方法论真正帮你干活。",
+      "articleZh": "AI 进化论-花生（花叔）在这期实战分享中，详细拆解了自己基于 Agent Skills 协议开源的 Nuwa（女娲）项目。他指出很多人觉得 AI 回答太泛、像正确废话，根本原因在于缺少结构化的“心智模型与决策准则”。\n\n视频完整演示了如何用 Nuwa 把一位领域专家的经典著作、访谈和思考原则蒸馏成标准化的 Skill 文件，再装进 Claude Code 或其他支持 Skills 协议的 AI 助理里，用来做产品评审、商业决策挑刺和深度内容创作，效果相比普通聊天提示词有肉眼可见的提升。",
+      "keyPoints": [
+        "开源项目 Nuwa 演示如何将专家方法论蒸馏为可复用的 Agent Skills",
+        "解决普通 AI 对话“泛泛而谈、缺少深度视角”的核心痛点",
+        "适合想搭建个人专属写作/产品/投资顾问工作流的进阶用户"
       ],
-      "feedback": {
-        "useCases": [
-          "数字艺术创作灵感探索",
-          "AI创意工具的功能改进",
-          "人机协作艺术设计"
-        ],
-        "pros": [
-          "倾听一线创作者声音",
-          "推动工具向更符合艺术直觉的方向发展"
-        ],
-        "cons": [
-          "内容较为抽象，缺乏硬核技术指标"
-        ]
-      }
+      "category": "youtube",
+      "region": "cn",
+      "sourceName": "Alchain花生（花叔）",
+      "sourceType": "youtube",
+      "channelId": "",
+      "channelLang": "zh",
+      "duration": "19:12",
+      "url": "https://www.youtube.com/@alchain/videos",
+      "publishedAt": "2026-12-20T18:30:00+08:00",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
+      "heatScore": 87,
+      "tags": ["中文博主", "Agent Skills", "开源实战"],
+      "feedback": null
     },
     {
       "id": "yt-video-kazike-20261217",
-      "title": "震撼实测：用 GPT-6.3 Astra + Blender 24小时纯代码 4K 复原 1860 年圆明园",
+      "title": "数字生命卡兹克极限实测：GPT-6.3 + Blender 挂机 24 小时纯代码 4K 复原 1860 年圆明园",
       "originalTitle": "数字生命卡兹克：GPT-6.3 Astra + Blender 纯代码复原圆明园",
-      "summary": "数字生命卡兹克展开极限动手实测，让 GPT-6.3 Astra 在持久模式下连续运行 24 小时、消耗巨量 Token 直接驱动 Blender 代码重建 4K 圆明园，直观展示新一代长程 Agent 的天花板。",
+      "summary": "硬核极限动手实测，完整公开 24 小时持久自治模式驱动 Blender 建模的过程、翻车瞬间与惊人的 Token 成本账单。",
+      "articleZh": "硬核动手派博主数字生命卡兹克在本期出圈爆款视频中，把 GPT-6.3 Astra 的 24 小时持久自治模式推到了极限——让模型不靠人工逐一拖拽建模，而是直接编写并反复迭代 Blender Python 代码，结合历史史料一步步重建 1860 年被毁前的 4K 圆明园建筑群。\n\n视频不仅展示了最终令人震撼的 4K 渲染成片，还极其坦诚地复盘了全过程里的真实翻车细节（包括模型如何自我视觉检错修正屋檐与水景比例），以及高达数十亿 Token 的惊人算力消耗账单，帮观众既看清新一代长程 Agent 的能力天花板，也对当前成本边界有清醒认知。",
+      "keyPoints": [
+        "24 小时持久自治 Agent 跨软件驱动 Blender 纯代码完成 4K 历史建筑复原",
+        "完整公开视觉自检纠错过程与中途翻车踩坑细节，信息真实度极高",
+        "同时揭秘了极限长程任务的真实 Token 账单，帮普通人理性评估落地成本"
+      ],
       "category": "youtube",
+      "region": "cn",
       "sourceName": "数字生命卡兹克",
       "sourceType": "youtube",
       "channelId": "",
@@ -2780,589 +500,8 @@
       "sentiment": "强烈推荐",
       "sentimentLevel": "positive",
       "heatScore": 93,
-      "tags": [
-        "中文博主",
-        "极限实测",
-        "GPT-6.3",
-        "3D复原"
-      ],
-      "feedback": {
-        "useCases": [
-          "直观理解“24小时持久自治 Agent”在创意、3D 建模与跨软件协同上的真实潜力"
-        ],
-        "pros": [
-          "视觉冲击力极强，同时坦诚公开了消耗成本、翻车细节与提示词调优过程"
-        ],
-        "cons": [
-          "属于高预算极限测试（Token 账单惊人），普通人日常很难直接照搬同等规模"
-        ]
-      }
-    },
-    {
-      "id": "deepseek-v41-flash-1214",
-      "title": "DeepSeek-V4.1-Flash-1214 开源发布：并行工具调用 + 轻量电脑操控，性价比拉满",
-      "originalTitle": "DeepSeek V4.1 Flash 1214 Open-Weights Release",
-      "summary": "DeepSeek 继续沿用 MIT 开源协议推出 V4.1-Flash-1214，核心亮点是新增并行工具调用（同时发起多个动作）与轻量级 Computer-Use 模式，输入仅 $0.15/百万 Token，直逼闭源旗舰。",
-      "category": "new-model",
-      "sourceName": "DeepSeek / GitHub / Reddit",
-      "sourceType": "official",
-      "url": "https://github.com/deepseek-ai",
-      "publishedAt": "2026-12-17T14:20:00+08:00",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 95,
-      "tags": [
-        "DeepSeek",
-        "开源模型",
-        "MIT协议",
-        "并行工具调用"
-      ],
-      "feedback": {
-        "useCases": [
-          "高并发 Agent 路由底座：需要同时读取多个文件、批量调接口的低成本自动化工作流",
-          "企业级文档与截图批量解析：把原本用不起闭源旗舰的大规模视觉/文档处理任务迁到本地或低价 API",
-          "接入 Blender / 浏览器实现开源可控的轻量级桌面自动化"
-        ],
-        "pros": [
-          "并行工具调用让多步 Agent 的端到端耗时成倍下降，体感非常顺滑",
-          "Terminal-Bench Science 与 SWE-sweep 成绩飙升，开源可私有化部署，极客和企业通吃"
-        ],
-        "cons": [
-          "社区实测发现部分代码补丁可维护性略有回退，偶尔会偷懒省略注释和回归测试"
-        ]
-      }
-    },
-    {
-      "id": "producthunt-ai-742d162cdd",
-      "title": "Lake Browser：注重隐私的端侧AI苹果浏览器",
-      "originalTitle": "Lake Browser",
-      "summary": "Lake Browser 是一款专为 iPhone 设计的隐私浏览器，用户的个人数据和AI计算均停留在本地设备上。",
-      "category": "new-tool",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/lake-browser",
-      "publishedAt": "2026-12-17T05:21:22.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "隐私浏览器",
-        "端侧AI",
-        "iOS应用"
-      ],
-      "feedback": {
-        "useCases": [
-          "注重隐私的日常网页浏览",
-          "本地端AI网页内容总结"
-        ],
-        "pros": [
-          "数据不上云，隐私安全性极高"
-        ],
-        "cons": [
-          "端侧算力受限可能影响复杂AI任务表现"
-        ]
-      }
-    },
-    {
-      "id": "hn-dc784647e5",
-      "title": "“我不要你的 Claude 输出”：社区反思AI文风",
-      "originalTitle": "I don't want your Claude output",
-      "summary": "Hacker News 热门话题探讨网络上充斥着大量未加修改的 Claude 生成内容，引发社区审美疲劳与抵触。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "publishedAt": "2026-12-16T23:28:40Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得警惕",
-      "sentimentLevel": "warning",
-      "heatScore": 99,
-      "tags": [
-        "AI文本",
-        "内容质量",
-        "反思"
-      ],
-      "feedback": {
-        "useCases": [
-          "评估博客与社交媒体的内容真实性",
-          "避免AI味过浓的冗长行文"
-        ],
-        "pros": [
-          "促使行业重视内容的独创性与人工润色"
-        ],
-        "cons": [
-          "对正常使用AI辅助创作的人造成一定误伤"
-        ]
-      }
-    },
-    {
-      "id": "yt-68bda8d494",
-      "title": "DeepSeek悄然发布V4.1 Flash，采用华为昇腾芯片",
-      "originalTitle": "Jensen's worst month just got even worse...",
-      "summary": "DeepSeek发布首款承认使用华为昇腾芯片与英伟达GPU混合训练的V4.1 Flash模型。",
-      "category": "youtube",
-      "sourceName": "Fireship",
-      "sourceType": "youtube",
-      "channelId": "UCsBjURrPoezykLs9EqgamOA",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/gDui2Yjezmo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
-      "publishedAt": "2026-12-16T21:15:00.000Z",
-      "importance": 9,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "DeepSeek",
-        "昇腾芯片",
-        "国产算力",
-        "大模型发布"
-      ],
-      "feedback": {
-        "useCases": [
-          "体验国产算力支撑的高性能大模型",
-          "评估混合芯片集群的大模型训练成果"
-        ],
-        "pros": [
-          "验证了非英伟达芯片在大模型训练中的可行性",
-          "模型响应速度快、性价比高"
-        ],
-        "cons": [
-          "混合芯片架构的适配调优难度高",
-          "生态兼容性仍需长期验证"
-        ]
-      }
-    },
-    {
-      "id": "hn-55ebc6e956",
-      "title": "Opensky：OpenAI Skydive的开源替代品",
-      "originalTitle": "Opensky – Open-source alternative to OpenAI Skydive",
-      "summary": "开发者社区推出Opensky，作为OpenAI Skydive的开源替代方案，受到高度关注。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50920909",
-      "publishedAt": "2026-12-16T15:19:06Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 99,
-      "tags": [
-        "开源项目",
-        "Skydive",
-        "替代工具",
-        "开发者社区"
-      ],
-      "feedback": {
-        "useCases": [
-          "搭建开源替代服务",
-          "降低AI基础设施成本"
-        ],
-        "pros": [
-          "完全开源透明",
-          "社区响应迅速"
-        ],
-        "cons": [
-          "生态成熟度待观察",
-          "文档可能不够完善"
-        ]
-      }
-    },
-    {
-      "id": "yt-c637a485e8",
-      "title": "DeepSeek V4.1 Flash发布：展现疯狂的AI能力",
-      "originalTitle": "DeepSeek’s New AI: This Is Where It Gets Insane",
-      "summary": "介绍DeepSeek V4.1 Flash 1214的最新动态与X上的各种疯狂应用演示，展现惊人潜力。",
-      "category": "youtube",
-      "sourceName": "Two Minute Papers",
-      "sourceType": "youtube",
-      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-      "publishedAt": "2026-12-16T10:26:22.000Z",
-      "importance": 9,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "DeepSeek",
-        "V4.1",
-        "AI演示",
-        "技术前沿"
-      ],
-      "feedback": {
-        "useCases": [
-          "动效与小游戏开发",
-          "复杂代码生成"
-        ],
-        "pros": [
-          "处理速度快",
-          "生态案例极具视觉冲击力"
-        ],
-        "cons": [
-          "更新迭代快，需要频繁跟进API文档"
-        ]
-      }
-    },
-    {
-      "id": "yt-5e2e8b054f",
-      "title": "太吓人！GPT-6.3 Astra的多模态逆天演示",
-      "originalTitle": "在AI面前，人几乎毫无秘密：GPT-6.3 Astra这几个演示太吓人了",
-      "summary": "盘点X上疯传的GPT-6.3 Astra演示：碎纸复原、读唇语、甚至听笔尖和骰子声音，隐私几乎无所遁形。",
-      "category": "youtube",
-      "sourceName": "Alchain花生（花叔）",
-      "sourceType": "youtube",
-      "channelId": "UCzbSuf_A_D8dARJ33HzoDew",
-      "channelLang": "zh",
-      "thumbnail": "https://i3.ytimg.com/vi/zeQySzFW8jw/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/zeQySzFW8jw",
-      "publishedAt": "2026-12-16T01:25:59.000Z",
-      "importance": 10,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "GPT-6.3",
-        "多模态",
-        "AI演示",
-        "OpenAI"
-      ],
-      "feedback": {
-        "useCases": [
-          "极端多模态感知测试",
-          "视觉与音频推理"
-        ],
-        "pros": [
-          "感知能力突破物理极限",
-          "震撼的视听还原效果"
-        ],
-        "cons": [
-          "引发严重的隐私与监控担忧"
-        ]
-      }
-    },
-    {
-      "id": "hn-d3001b40b1",
-      "title": "吐槽：Anthropic和OpenAI SDK使Go二进制增大75MB",
-      "originalTitle": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "summary": "开发者在Hacker News吐槽集成Anthropic和OpenAI SDK导致Go项目二进制文件暴增75MB。",
-      "category": "community",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "publishedAt": "2026-12-15T16:19:24Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "褒贬不一",
-      "sentimentLevel": "neutral",
-      "heatScore": 85,
-      "tags": [
-        "Go语言",
-        "SDK",
-        "性能优化",
-        "依赖臃肿"
-      ],
-      "feedback": {
-        "useCases": [
-          "排查Go语言项目打包体积问题",
-          "评估第三方SDK依赖影响"
-        ],
-        "pros": [
-          "提醒开发者关注依赖包优化"
-        ],
-        "cons": [
-          "官方SDK体积过大影响分发",
-          "缺乏精简的轻量级调用方式"
-        ]
-      }
-    },
-    {
-      "id": "producthunt-ai-0f297414d4",
-      "title": "Boski：短信驱动的AI购物与退货助手",
-      "originalTitle": "Boski",
-      "summary": "Boski 能够通过短信与购物者互动，帮助用户完成购买、追踪物流并妥善处理退货事宜。",
-      "category": "new-tool",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/boski",
-      "publishedAt": "2026-12-15T14:00:11.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 76,
-      "tags": [
-        "电商助手",
-        "AI购物",
-        "短信客服"
-      ],
-      "feedback": {
-        "useCases": [
-          "全自动处理电商退货流程",
-          "通过短信追踪包裹物流"
-        ],
-        "pros": [
-          "极大地简化了用户的退货流程",
-          "交互自然便捷"
-        ],
-        "cons": [
-          "短信交互有时可能无法传达复杂诉求"
-        ]
-      }
-    },
-    {
-      "id": "yt-7879f60ac8",
-      "title": "OpenAI GPT-6.3 Astra安全与控制难度升级",
-      "originalTitle": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "summary": "审视OpenAI的GPT-6.3 Astra系统卡与相关X上案例，发现其能力极强但正变得越来越难以控制。",
-      "category": "youtube",
-      "sourceName": "Two Minute Papers",
-      "sourceType": "youtube",
-      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-      "publishedAt": "2026-12-15T12:39:27.000Z",
-      "importance": 9,
-      "isHighlight": false,
-      "sentiment": "值得警惕",
-      "sentimentLevel": "warning",
-      "heatScore": 84,
-      "tags": [
-        "OpenAI",
-        "GPT-6.3",
-        "AI安全",
-        "模型对齐"
-      ],
-      "feedback": {
-        "useCases": [
-          "前沿安全研究",
-          "高难度多模态任务测试"
-        ],
-        "pros": [
-          "能力达到行业顶尖水平",
-          "多模态感知极其敏锐"
-        ],
-        "cons": [
-          "难以预测与控制，存在安全警示"
-        ]
-      }
-    },
-    {
-      "id": "yt-ad15c56330",
-      "title": "动嘴玩游戏剪视频！OpenAI Skydive体验暴打GPT-6.3",
-      "originalTitle": "动嘴就能玩英雄联盟、剪剪映！OpenAI Skydive比GPT-6.3还离谱",
-      "summary": "实测OpenAI新发布的Skydive功能，支持Mac端语音手势操控电脑，速度极快，可玩LOL和剪映。",
-      "category": "youtube",
-      "sourceName": "Alchain花生（花叔）",
-      "sourceType": "youtube",
-      "channelId": "UCzbSuf_A_D8dARJ33HzoDew",
-      "channelLang": "zh",
-      "thumbnail": "https://i2.ytimg.com/vi/uuG7OBMtesI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=uuG7OBMtesI",
-      "publishedAt": "2026-12-15T12:03:05.000Z",
-      "importance": 10,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "OpenAI",
-        "Skydive",
-        "ComputerUse",
-        "效率工具"
-      ],
-      "feedback": {
-        "useCases": [
-          "电脑自动化操作",
-          "语音手势玩游戏与办公"
-        ],
-        "pros": [
-          "速度极快，比以往Computer Use快数倍",
-          "交互体验极具未来感"
-        ],
-        "cons": [
-          "对订阅门槛有要求，部分地区暂不支持"
-        ]
-      }
-    },
-    {
-      "id": "gh-811c73b977",
-      "title": "Ponytail：像懒惰资深开发者般思考的AI编程工具",
-      "originalTitle": "DietrichGebert/ponytail (⭐ 217,804)",
-      "summary": "GitHub热门项目Ponytail，让AI模拟最懒资深开发者的思维，贯彻“不写代码就是最好代码”的理念。",
-      "category": "new-tool",
-      "sourceName": "GitHub Trending",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "publishedAt": "2026-12-14T17:44:57Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 95,
-      "tags": [
-        "AI编程",
-        "GitHub热榜",
-        "代码精简",
-        "效率工具"
-      ],
-      "feedback": {
-        "useCases": [
-          "代码重构与冗余清理",
-          "极简主义架构设计"
-        ],
-        "pros": [
-          "设计理念幽默且实用",
-          "有效减少代码膨胀"
-        ],
-        "cons": [
-          "部分边界情况可能过度精简"
-        ]
-      }
-    },
-    {
-      "id": "yt-7b3fb1144d",
-      "title": "DeepMind AlphaFold Kinome：实现AI长久以来的承诺",
-      "originalTitle": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "summary": "探讨DeepMind最新发布的AlphaFold Kinome及其论文，用AI绘制内部生物网络，实现科研突破。",
-      "category": "youtube",
-      "sourceName": "Two Minute Papers",
-      "sourceType": "youtube",
-      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channelLang": "global",
-      "thumbnail": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "publishedAt": "2026-12-14T08:23:10.000Z",
-      "importance": 9,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "DeepMind",
-        "AlphaFold",
-        "生物医疗",
-        "科学AI"
-      ],
-      "feedback": {
-        "useCases": [
-          "蛋白质结构预测",
-          "生物医药研发与映射"
-        ],
-        "pros": [
-          "真正解决了重大科学问题",
-          "极大地推动了科学界发展"
-        ],
-        "cons": [
-          "专业门槛高，普通大众较难直接上手"
-        ]
-      }
-    },
-    {
-      "id": "yt-818d545f90",
-      "title": "美政权与NSA介入：前沿AI模型面临暂停与监管",
-      "originalTitle": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-      "summary": "美国政府与NSA开始介入前沿AI模型监管，各大实验室正探讨人类控制AI的有效机制。",
-      "category": "youtube",
-      "sourceName": "AI Explained",
-      "sourceType": "youtube",
-      "channelId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-      "publishedAt": "2026-12-07T15:40:40.000Z",
-      "importance": 9,
-      "isHighlight": false,
-      "sentiment": "值得警惕",
-      "sentimentLevel": "warning",
-      "heatScore": 84,
-      "tags": [
-        "NSA",
-        "AI监管",
-        "前沿模型",
-        "国家安全"
-      ],
-      "feedback": {
-        "useCases": [
-          "跟踪全球AI政策与地缘政治动态",
-          "评估大模型开源或闭源的合规风险"
-        ],
-        "pros": [
-          "直击当前AI行业最高级别的安全与治理核心",
-          "分析视角深刻全面"
-        ],
-        "cons": [
-          "政策收紧可能影响AI技术的开源与创新速度",
-          "未来充满不确定性"
-        ]
-      }
-    },
-    {
-      "id": "yt-6f5054463e",
-      "title": "小白七步打造个人AI Skill，让AI完美模仿你的写作风格",
-      "originalTitle": "像高手一样做自己的Skill！【小白教程】",
-      "summary": "教你通过七个步骤制作专属Skill，让AI精准复刻并模仿你的个人风格进行写作。",
-      "category": "youtube",
-      "sourceName": "秋芝2046",
-      "sourceType": "youtube",
-      "channelId": "UCrC3GjeSkxXgJ2hLQ2D-m4w",
-      "channelLang": "zh",
-      "thumbnail": "https://i3.ytimg.com/vi/VredFwhPWXg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=VredFwhPWXg",
-      "publishedAt": "2026-11-25T14:25:39.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "AI Skill",
-        "风格模仿",
-        "写作助手",
-        "小白教程"
-      ],
-      "feedback": {
-        "useCases": [
-          "定制个人专属写作风格",
-          "提升日常文案创作效率"
-        ],
-        "pros": [
-          "步骤清晰适合新手上手",
-          "附带可领用的Skill配置"
-        ],
-        "cons": [
-          "定制效果因人而异"
-        ]
-      }
+      "tags": ["中文博主", "极限实测", "3D复原"],
+      "feedback": null
     }
   ]
 }
