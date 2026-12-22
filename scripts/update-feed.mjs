@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 /**
- * AI Pulse Board — Automated Data Fetcher & AI Summarizer (Node.js 20+, zero npm dependencies!)
+ * AI Pulse Board v2.0 — Full-Article Fetcher & Deep Chinese Translator (Node.js 20+, zero deps)
  *
- * Runs on GitHub Actions every 6 hours (or locally with Node 20+).
- * - Fetches RSS/Atom feeds (OpenAI, Google AI, Hugging Face, Simon Willison, The Verge, TechCrunch, Product Hunt)
- * - Fetches Hacker News (Algolia API) & Reddit (r/LocalLLaMA, r/artificial, r/ClaudeAI, r/OpenAI)
- * - Fetches GitHub Trending AI repositories (GitHub Search API)
- * - Fetches YouTube AI Creators via official YouTube Atom RSS (auto-resolves @handles to UC channel IDs!)
- * - Summarizes & extracts structured Chinese feedback (应用场景 / 真香点 / 槽点 / 重要性评分) using Gemini / OpenAI / DeepSeek if an API key is set, with a clean heuristic fallback otherwise.
- * - Incrementally merges into data/feed.json and retains 30 days of history so no big events are missed!
+ * Key v2 upgrades:
+ * - Covers BOTH Domestic China AI sources (量子位, 机器之心, 36氪 AI, 爱范儿 AI, 少数派) & Global sources
+ * - Fetches full webpage body text (plus HN / Reddit top comments & GitHub README) before calling Gemini
+ * - Generates rich 300–500 Chinese character full-reading digests (`articleZh`) + `keyPoints` so users
+ *   get full article substance in Chinese directly inside the app without opening slow English pages
+ * - Only attaches `feedback` (应用场景 / 真香点 / 槽点) to actual models, tools, and community reviews
+ * - Strictly separates 3 sections: industry news (`industry`), models/tools (`new-model`/`new-tool`/`community`), YouTube (`youtube`)
  */
 
 import fs from 'node:fs/promises';
@@ -21,13 +21,24 @@ const ROOT = path.resolve(__dirname, '..');
 const SOURCES_PATH = path.join(ROOT, 'data', 'sources.json');
 const FEED_PATH = path.join(ROOT, 'data', 'feed.json');
 
-const USER_AGENT = 'AI-Pulse-Board/1.0 (+https://github.com/)';
+const USER_AGENT =
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
+
+const AI_KEYWORD_RE =
+  /(ai|人工智能|大模型|llm|gpt|claude|gemini|deepseek|通义|千问|qwen|豆包|kimi|智谱|glm|minimax|昇腾|算力|agent|智能体|多模态|具身智能|机器人|sora|midjourney|openai|anthropic|英伟达|nvidia|copilot|cursor|mcp|开源模型)/i;
+
+const CN_ENTITY_RE =
+  /(中国|国内|国产|深度求索|deepseek|阿里|通义|千问|qwen|字节|豆包|腾讯|混元|百度|文心|华为|昇腾|智谱|glm|月之暗面|kimi|minimax|商汤|科大讯飞|阶跃星辰|零一万物|面壁|宇树|小鹏|北京|上海|深圳|杭州)/i;
 
 function stripHtml(html = '') {
   return html
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<noscript[\s\S]*?<\/noscript>/gi, ' ')
+    .replace(/<nav[\s\S]*?<\/nav>/gi, ' ')
+    .replace(/<footer[\s\S]*?<\/footer>/gi, ' ')
+    .replace(/<header[\s\S]*?<\/header>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&amp;/g, '&')
     .replace(/&lt;/g, '<')
@@ -35,8 +46,30 @@ function stripHtml(html = '') {
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
     .replace(/&nbsp;/g, ' ')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function extractMainArticleText(html = '') {
+  if (!html) return '';
+  // Prefer <article> or <main> block if available
+  const articleMatch = html.match(/<article[^>]*>([\s\S]*?)<\/article>/i);
+  const mainMatch = html.match(/<main[^>]*>([\s\S]*?)<\/main>/i);
+  const target = articleMatch ? articleMatch[1] : mainMatch ? mainMatch[1] : html;
+
+  const paragraphs = [];
+  const pMatches = target.match(/<(p|h2|h3|li)[^>]*>([\s\S]*?)<\/\1>/gi) || [];
+  for (const tag of pMatches) {
+    const txt = stripHtml(tag);
+    if (txt.length >= 25 && !/^(cookie|subscribe|sign up|privacy policy|read more|share|advertisement)/i.test(txt)) {
+      paragraphs.push(txt);
+    }
+    if (paragraphs.join('\n').length > 3600) break;
+  }
+
+  const combined = paragraphs.length >= 2 ? paragraphs.join('\n') : stripHtml(target);
+  return combined.slice(0, 3600);
 }
 
 function makeId(prefix, key) {
@@ -44,13 +77,18 @@ function makeId(prefix, key) {
   return `${prefix}-${hash}`;
 }
 
-async function fetchText(url, timeoutMs = 15000) {
+async function fetchText(url, timeoutMs = 12000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const res = await fetch(url, {
       signal: controller.signal,
-      headers: { 'User-Agent': USER_AGENT, Accept: 'application/xml, application/atom+xml, application/rss+xml, application/json, text/html, */*' }
+      redirect: 'follow',
+      headers: {
+        'User-Agent': USER_AGENT,
+        Accept: 'text/html,application/xhtml+xml,application/xml,application/json,*/*;q=0.8',
+        'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8'
+      }
     });
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
     return await res.text();
@@ -59,7 +97,7 @@ async function fetchText(url, timeoutMs = 15000) {
   }
 }
 
-async function fetchJson(url, timeoutMs = 15000) {
+async function fetchJson(url, timeoutMs = 12000) {
   const text = await fetchText(url, timeoutMs);
   return JSON.parse(text);
 }
@@ -87,7 +125,9 @@ function parseXmlItems(xml, maxItems = 8) {
       getTag('updated') ||
       getTag('dc:date') ||
       new Date().toISOString();
-    const summary = getTag('media:description') || getTag('description') || getTag('summary') || getTag('content');
+    const contentEncoded = getTag('content:encoded') || getTag('content');
+    const desc = getTag('media:description') || getTag('description') || getTag('summary');
+    const bestBody = contentEncoded.length > desc.length ? contentEncoded : desc;
     const videoId = getTag('yt:videoId');
     const thumbMatch = block.match(/<media:thumbnail[^>]+url=["']([^"']+)["']/i);
 
@@ -96,7 +136,7 @@ function parseXmlItems(xml, maxItems = 8) {
         title,
         link: link.trim(),
         publishedAt: isNaN(Date.parse(published)) ? new Date().toISOString() : new Date(published).toISOString(),
-        summary: summary.slice(0, 800),
+        summary: bestBody.slice(0, 3200),
         videoId: videoId || '',
         thumbnail: thumbMatch ? thumbMatch[1] : videoId ? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg` : ''
       });
@@ -109,7 +149,7 @@ async function resolveYoutubeChannelId(channel) {
   if (channel.channelId) return channel.channelId;
   if (!channel.url) return '';
   try {
-    const html = await fetchText(channel.url, 12000);
+    const html = await fetchText(channel.url, 10000);
     const match = html.match(/"channelId":"(UC[a-zA-Z0-9_-]{22})"/) || html.match(/channel_id=(UC[a-zA-Z0-9_-]{22})/);
     return match ? match[1] : '';
   } catch {
@@ -117,28 +157,82 @@ async function resolveYoutubeChannelId(channel) {
   }
 }
 
+async function enrichFullBody(item) {
+  // If RSS already gave us rich content (> 700 chars), keep it
+  if (item.rawBody && item.rawBody.length >= 700) return item.rawBody.slice(0, 3600);
+
+  // Hacker News: pull top community comments + linked article excerpt
+  if (item.hnId) {
+    const chunks = [];
+    if (item.externalUrl && !item.externalUrl.includes('news.ycombinator.com')) {
+      try {
+        const html = await fetchText(item.externalUrl, 9000);
+        const txt = extractMainArticleText(html);
+        if (txt.length > 120) chunks.push(`【原文内容】\n${txt.slice(0, 2000)}`);
+      } catch {}
+    }
+    try {
+      const hnItem = await fetchJson(`https://hn.algolia.com/api/v1/items/${item.hnId}`, 8000);
+      const topComments = (hnItem.children || [])
+        .map((c) => stripHtml(c.text || ''))
+        .filter((t) => t.length > 35)
+        .slice(0, 5);
+      if (topComments.length) {
+        chunks.push(`【Hacker News 工程师高赞评论】\n- ${topComments.join('\n- ').slice(0, 1500)}`);
+      }
+    } catch {}
+    if (chunks.length) return chunks.join('\n\n').slice(0, 3600);
+  }
+
+  // GitHub Repo: pull README text
+  if (item.githubRepo) {
+    try {
+      const readme = await fetchText(`https://raw.githubusercontent.com/${item.githubRepo}/HEAD/README.md`, 8000);
+      const cleaned = stripHtml(readme).slice(0, 2600);
+      if (cleaned.length > 80) return `${item.rawBody}\n\n【README 说明】\n${cleaned}`;
+    } catch {}
+  }
+
+  // Regular web article: fetch page HTML & extract main text
+  if (item.sourceType !== 'youtube' && item.url && /^https?:\/\//i.test(item.url) && !item.url.includes('reddit.com')) {
+    try {
+      const html = await fetchText(item.url, 9000);
+      const txt = extractMainArticleText(html);
+      if (txt.length > (item.rawBody || '').length) return txt;
+    } catch {}
+  }
+
+  return (item.rawBody || '').slice(0, 3200);
+}
+
 async function collectRss(sources) {
   const results = [];
   for (const feed of sources.rssFeeds || []) {
     if (!feed.enabled) continue;
     try {
-      const xml = await fetchText(feed.url);
-      const entries = parseXmlItems(xml, 5);
+      const xml = await fetchText(feed.url, 12000);
+      const entries = parseXmlItems(xml, feed.aiOnly ? 12 : 5);
+      let kept = 0;
       for (const e of entries) {
+        if (feed.aiOnly && !AI_KEYWORD_RE.test(`${e.title} ${e.summary.slice(0, 300)}`)) continue;
+        if (kept >= 4) break;
+        kept++;
+        const region = feed.region === 'cn' || CN_ENTITY_RE.test(e.title) ? 'cn' : 'global';
         results.push({
           id: makeId(feed.id, e.link),
           rawTitle: e.title,
-          rawSummary: e.summary,
+          rawBody: e.summary,
           category: feed.category || 'industry',
+          region,
           sourceName: feed.name,
-          sourceType: feed.category === 'new-model' ? 'official' : 'community',
+          sourceType: feed.category === 'new-model' ? 'official' : 'news',
           url: e.link,
           publishedAt: e.publishedAt,
-          heatScore: 76,
+          heatScore: region === 'cn' ? 82 : 78,
           tags: [feed.name]
         });
       }
-      console.log(`[RSS] ${feed.name}: ${entries.length} items`);
+      console.log(`[RSS] ${feed.name}: ${kept} items`);
     } catch (err) {
       console.warn(`[RSS] Failed ${feed.name}: ${err.message}`);
     }
@@ -154,24 +248,25 @@ async function collectHackerNews(cfg) {
 
   for (const q of (cfg.queries || ['AI']).slice(0, 4)) {
     try {
-      const url = `https://hn.algolia.com/api/v1/search?query=${encodeURIComponent(q)}&tags=story&numericFilters=created_at_i>${sinceEpoch},points>${cfg.minPoints || 80}&hitsPerPage=5`;
+      const url = `https://hn.algolia.com/api/v1/search?query=${encodeURIComponent(q)}&tags=story&numericFilters=created_at_i>${sinceEpoch},points>${cfg.minPoints || 100}&hitsPerPage=4`;
       const data = await fetchJson(url);
       for (const hit of data.hits || []) {
-        const storyUrl = hit.url || `https://news.ycombinator.com/item?id=${hit.objectID}`;
         if (seen.has(hit.objectID)) continue;
         seen.add(hit.objectID);
         results.push({
           id: makeId('hn', hit.objectID),
+          hnId: hit.objectID,
+          externalUrl: hit.url || '',
           rawTitle: hit.title,
-          rawSummary: `Hacker News 热议帖（${hit.points} 赞，${hit.num_comments} 条评论）。原帖讨论地址：https://news.ycombinator.com/item?id=${hit.objectID}`,
+          rawBody: `Hacker News 热议帖（${hit.points} 赞，${hit.num_comments} 条评论）。`,
           category: 'community',
+          region: CN_ENTITY_RE.test(hit.title) ? 'cn' : 'global',
           sourceName: 'Hacker News',
           sourceType: 'community',
           url: `https://news.ycombinator.com/item?id=${hit.objectID}`,
-          externalUrl: storyUrl,
           publishedAt: hit.created_at || new Date().toISOString(),
-          heatScore: Math.min(99, 68 + Math.round((hit.points || 0) / 15)),
-          tags: ['Hacker News', '社区热议']
+          heatScore: Math.min(99, 70 + Math.round((hit.points || 0) / 15)),
+          tags: ['Hacker News', '社区口碑']
         });
       }
     } catch (err) {
@@ -187,22 +282,23 @@ async function collectReddit(cfg) {
   const results = [];
   for (const sub of cfg.subreddits || []) {
     try {
-      const url = `https://www.reddit.com/r/${sub}/top.json?t=week&limit=6`;
+      const url = `https://www.reddit.com/r/${sub}/top.json?t=week&limit=4`;
       const data = await fetchJson(url);
       for (const child of data?.data?.children || []) {
         const p = child.data;
-        if (!p || p.stickied || (p.score || 0) < (cfg.minScore || 100)) continue;
+        if (!p || p.stickied || (p.score || 0) < (cfg.minScore || 120)) continue;
         results.push({
           id: makeId(`reddit-${sub}`, p.id),
           rawTitle: p.title,
-          rawSummary: (p.selftext || '').slice(0, 600) || `Reddit r/${sub} 热帖（${p.score} 赞，${p.num_comments} 条评论）`,
+          rawBody: (p.selftext || '').slice(0, 2400) || `Reddit r/${sub} 热帖（${p.score} 赞，${p.num_comments} 条评论）`,
           category: 'community',
+          region: CN_ENTITY_RE.test(p.title) ? 'cn' : 'global',
           sourceName: `Reddit r/${sub}`,
           sourceType: 'community',
           url: `https://www.reddit.com${p.permalink}`,
           publishedAt: new Date((p.created_utc || Date.now() / 1000) * 1000).toISOString(),
-          heatScore: Math.min(98, 70 + Math.round((p.score || 0) / 30)),
-          tags: [`r/${sub}`, '社区口碑']
+          heatScore: Math.min(98, 72 + Math.round((p.score || 0) / 30)),
+          tags: [`r/${sub}`, '社区实测']
         });
       }
       console.log(`[Reddit] r/${sub}: ok`);
@@ -218,20 +314,22 @@ async function collectGitHub(cfg) {
   const results = [];
   const sinceDate = new Date(Date.now() - 14 * 86400 * 1000).toISOString().slice(0, 10);
   try {
-    const q = encodeURIComponent(`(ai agent OR llm OR mcp) pushed:>=${sinceDate} stars:>=${cfg.minStars || 200}`);
-    const url = `https://api.github.com/search/repositories?q=${q}&sort=stars&order=desc&per_page=6`;
+    const q = encodeURIComponent(`(ai agent OR llm OR mcp) pushed:>=${sinceDate} stars:>=${cfg.minStars || 300}`);
+    const url = `https://api.github.com/search/repositories?q=${q}&sort=stars&order=desc&per_page=5`;
     const data = await fetchJson(url);
     for (const repo of data.items || []) {
       results.push({
         id: makeId('gh', repo.full_name),
+        githubRepo: repo.full_name,
         rawTitle: `${repo.full_name} (⭐ ${repo.stargazers_count.toLocaleString()})`,
-        rawSummary: repo.description || 'GitHub 近期热门 AI 开源项目',
+        rawBody: repo.description || 'GitHub 近期热门 AI 开源项目',
         category: 'new-tool',
+        region: CN_ENTITY_RE.test(`${repo.full_name} ${repo.description || ''}`) ? 'cn' : 'global',
         sourceName: 'GitHub Trending',
         sourceType: 'community',
         url: repo.html_url,
         publishedAt: repo.pushed_at || repo.created_at || new Date().toISOString(),
-        heatScore: Math.min(95, 74 + Math.round(Math.log10(Math.max(10, repo.stargazers_count)) * 4)),
+        heatScore: Math.min(95, 76 + Math.round(Math.log10(Math.max(10, repo.stargazers_count)) * 4)),
         tags: ['GitHub开源', ...(repo.topics || []).slice(0, 2)]
       });
     }
@@ -259,8 +357,9 @@ async function collectYouTube(channels) {
         results.push({
           id: makeId('yt', e.videoId || e.link),
           rawTitle: e.title,
-          rawSummary: e.summary || `${ch.name} 最新发布视频`,
+          rawBody: e.summary || `${ch.name} 最新发布视频`,
           category: 'youtube',
+          region: ch.lang === 'zh' ? 'cn' : 'global',
           sourceName: ch.name,
           sourceType: 'youtube',
           channelId,
@@ -281,22 +380,17 @@ async function collectYouTube(channels) {
 }
 
 function heuristicFormat(item) {
-  const titleLower = `${item.rawTitle} ${item.rawSummary}`.toLowerCase();
-  let category = item.category;
-  if (category !== 'youtube') {
-    if (/(release|launch|introducing|gpt-|claude|gemini|deepseek|qwen|llama|model)/i.test(titleLower)) {
-      category = 'new-model';
-    } else if (/(tool|app|agent|ide|open.?source|github|workflow|cli)/i.test(titleLower)) {
-      category = 'new-tool';
-    }
-  }
+  const isToolLike = ['new-model', 'new-tool', 'community'].includes(item.category);
   const importance = Math.min(10, Math.max(5, Math.round((item.heatScore || 75) / 10)));
   return {
     id: item.id,
     title: item.rawTitle,
     originalTitle: item.rawTitle,
-    summary: item.rawSummary.slice(0, 220) || '点击下方链接查看原帖或视频完整内容。',
-    category,
+    summary: (item.rawBody || '').slice(0, 140) || '点击查看原文详情。',
+    articleZh: (item.rawBody || '').slice(0, 1200) || '暂无抓取到正文，请点击下方原链接查看完整报道。',
+    keyPoints: [],
+    category: item.category,
+    region: item.region || 'global',
     sourceName: item.sourceName,
     sourceType: item.sourceType,
     channelId: item.channelId || '',
@@ -305,59 +399,83 @@ function heuristicFormat(item) {
     url: item.url,
     publishedAt: item.publishedAt,
     importance,
-    isHighlight: importance >= 9 && category !== 'youtube',
+    isHighlight: importance >= 9 && item.category !== 'youtube',
     sentiment: '值得关注',
     sentimentLevel: 'neutral',
     heatScore: item.heatScore || 78,
     tags: Array.from(new Set(item.tags || [])).slice(0, 4),
-    feedback: {
-      useCases: [
-        category === 'youtube'
-          ? `点击直达 YouTube 观看 ${item.sourceName} 的最新完整演示与解读`
-          : '配置大模型 API Key 后，此处将自动提炼全网实战应用场景'
-      ],
-      pros: [
-        `来源：${item.sourceName}，热度评分 ${item.heatScore || 78}`
-      ],
-      cons: [
-        '当前为免 API 自动抓取模式；配置 Gemini / OpenAI / DeepSeek Key 可开启深度中文口碑总结'
-      ]
-    }
+    feedback: isToolLike
+      ? {
+          useCases: ['详情见上方正文说明'],
+          pros: [`来源：${item.sourceName}`],
+          cons: ['等待 AI 深度口碑分析']
+        }
+      : null
   };
 }
 
 async function callLLM(itemsBatch) {
   const geminiKey = process.env.GEMINI_API_KEY;
   const openaiKey = process.env.OPENAI_API_KEY || process.env.DEEPSEEK_API_KEY;
-  const openaiBase = process.env.OPENAI_BASE_URL || (process.env.DEEPSEEK_API_KEY && !process.env.OPENAI_API_KEY ? 'https://api.deepseek.com/v1' : 'https://api.openai.com/v1');
-  const openaiModel = process.env.AI_MODEL || (process.env.DEEPSEEK_API_KEY && !process.env.OPENAI_API_KEY ? 'deepseek-chat' : 'gpt-4o-mini');
+  const openaiBase =
+    process.env.OPENAI_BASE_URL ||
+    (process.env.DEEPSEEK_API_KEY && !process.env.OPENAI_API_KEY
+      ? 'https://api.deepseek.com/v1'
+      : 'https://api.openai.com/v1');
+  const openaiModel =
+    process.env.AI_MODEL ||
+    (process.env.DEEPSEEK_API_KEY && !process.env.OPENAI_API_KEY ? 'deepseek-chat' : 'gpt-4o-mini');
 
   if (!geminiKey && !openaiKey) return null;
 
-  const prompt = `你是专业AI资讯与产品口碑编辑。请将下面这批英文/中文原始AI动态整理为严格JSON数组（不要markdown围栏），每个元素保留原 id，并输出：
-- title: 精炼中文标题（35字以内，突出发布内容或核心看点）
-- summary: 80字以内中文核心摘要
-- category: 只能是 "new-model" | "new-tool" | "community" | "youtube" | "industry" 之一（若原条目 sourceType=="youtube" 必须保持 "youtube"）
-- importance: 1到10整数（9-10仅给重磅新模型/爆款工具/全网大事件）
+  const prompt = `你是顶级中文科技主编兼 AI 产品评测专家。用户不想跳转缓慢的英文原网页，希望在你的网站里直接读到【完整、扎实、流畅的中文精读内容】。
+请将下面这批原始 AI 文章/工具/社区讨论/视频简介整理为严格 JSON 数组（不要 markdown 代码块围栏），每条必须保留原 id，并严格按以下字段输出：
+- title: 清晰准确的中文标题（32字以内）
+- summary: 1-2句简明导语（70字以内）
+- articleZh: 【核心字段】300～500字的完整中文精读正文！用 \\n\\n 分成 2-4 个自然段，把原文里的核心事实、具体功能/参数/价格、重要数据、人物原话或网友实测细节完整翻译并通顺重写成中文，严禁只写一句空话！
+- keyPoints: 3～4 条简明核心要点字符串数组（每条 15～40 字，信息密度高）
+- category: 只能是以下 5 个值之一（注意严格区分，不要混淆）：
+  * "industry": 行业新闻、公司融资、人物访谈、政策监管、算力趋势、市场动态（归入【全球资讯】板块）
+  * "new-model": 具体新大模型发布或版本升级（归入【模型与工具】板块）
+  * "new-tool": 具体新 AI 工具、App、软件、开源项目发布（归入【模型与工具】板块）
+  * "community": 社区对某款 AI 工具/模型的真实使用反馈、评测对比或避坑讨论（归入【模型与工具】板块）
+  * "youtube": 若输入 sourceType=="youtube"，必须保持 "youtube"（归入【油管博主】板块）
+- region: "cn"（涉及中国公司/中国AI大模型/国内政策市场/中文博主）或 "global"（海外动态）
+- importance: 1 到 10 的整数（仅重磅模型发布、现象级工具或全行业大事件给 9-10）
 - sentiment: 只能是 "强烈推荐" | "好评偏多" | "褒贬不一" | "值得警惕"
 - sentimentLevel: 对应 "positive" | "positive" | "neutral" | "warning"
-- tags: 3-4个简短中文标签数组
-- feedback: { useCases: [2-3条具体应用场景], pros: [1-2条真实好评/优势], cons: [1-2条吐槽/局限/注意点] }
+- tags: 2～4 个简短中文标签数组
+- feedback:
+  * 仅当 category 为 "new-model" | "new-tool" | "community" 时填写对象：{ "useCases": [2-3条真实具体应用场景], "pros": [1-2条好评/优势], "cons": [1-2条槽点/局限] }
+  * 当 category 为 "industry" 或 "youtube" 时必须设为 null（严禁给普通新闻或访谈强行编造“大家拿它干嘛”！）
 
 输入数据：
-${JSON.stringify(itemsBatch.map(({ id, rawTitle, rawSummary, sourceName, sourceType, category }) => ({ id, rawTitle, rawSummary: rawSummary.slice(0, 420), sourceName, sourceType, category })))}`;
+${JSON.stringify(
+  itemsBatch.map(({ id, rawTitle, rawBody, sourceName, sourceType, category, region }) => ({
+    id,
+    rawTitle,
+    rawBody: (rawBody || '').slice(0, 2200),
+    sourceName,
+    sourceType,
+    category,
+    region
+  }))
+)}`;
 
   let rawText = '';
   if (geminiKey) {
     const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: { responseMimeType: 'application/json', temperature: 0.3 }
-      })
-    });
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`,
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: { responseMimeType: 'application/json', temperature: 0.25 }
+        })
+      }
+    );
     if (!res.ok) throw new Error(`Gemini API ${res.status}`);
     const data = await res.json();
     rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
@@ -367,7 +485,7 @@ ${JSON.stringify(itemsBatch.map(({ id, rawTitle, rawSummary, sourceName, sourceT
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${openaiKey}` },
       body: JSON.stringify({
         model: openaiModel,
-        temperature: 0.3,
+        temperature: 0.25,
         messages: [
           { role: 'system', content: '你只输出合法的 JSON 数组。' },
           { role: 'user', content: prompt }
@@ -383,14 +501,66 @@ ${JSON.stringify(itemsBatch.map(({ id, rawTitle, rawSummary, sourceName, sourceT
   return JSON.parse(cleaned);
 }
 
+async function processWithAI(rawItems, aiEnabled) {
+  // Fetch full article text concurrently (batches of 6)
+  for (let i = 0; i < rawItems.length; i += 6) {
+    await Promise.all(
+      rawItems.slice(i, i + 6).map(async (item) => {
+        item.rawBody = await enrichFullBody(item);
+      })
+    );
+  }
+
+  const formatted = [];
+  if (aiEnabled && rawItems.length > 0) {
+    const batchSize = 5; // Smaller batches so Gemini has plenty of output tokens for rich 400-char Chinese articles!
+    for (let i = 0; i < rawItems.length; i += batchSize) {
+      const batch = rawItems.slice(i, i + batchSize);
+      try {
+        const aiResult = await callLLM(batch);
+        const aiMap = new Map((aiResult || []).map((r) => [r.id, r]));
+        for (const raw of batch) {
+          const base = heuristicFormat(raw);
+          const ai = aiMap.get(raw.id);
+          if (ai) {
+            const cat = raw.sourceType === 'youtube' ? 'youtube' : ai.category || base.category;
+            const isToolLike = ['new-model', 'new-tool', 'community'].includes(cat);
+            formatted.push({
+              ...base,
+              title: ai.title || base.title,
+              summary: ai.summary || base.summary,
+              articleZh: ai.articleZh || ai.summary || base.articleZh,
+              keyPoints: Array.isArray(ai.keyPoints) ? ai.keyPoints.slice(0, 5) : [],
+              category: cat,
+              region: ai.region === 'cn' || raw.region === 'cn' ? 'cn' : 'global',
+              importance: Number(ai.importance) || base.importance,
+              isHighlight: (Number(ai.importance) || base.importance) >= 9 && cat !== 'youtube',
+              sentiment: ai.sentiment || base.sentiment,
+              sentimentLevel: ai.sentimentLevel || base.sentimentLevel,
+              tags: Array.isArray(ai.tags) && ai.tags.length ? ai.tags.slice(0, 4) : base.tags,
+              feedback: isToolLike ? ai.feedback || base.feedback : null
+            });
+          } else {
+            formatted.push(base);
+          }
+        }
+      } catch (err) {
+        console.warn(`[AI] Batch ${i + 1} failed, keeping fallback: ${err.message}`);
+        batch.forEach((raw) => formatted.push(heuristicFormat(raw)));
+      }
+    }
+  } else {
+    rawItems.forEach((raw) => formatted.push(heuristicFormat(raw)));
+  }
+  return formatted;
+}
+
 async function main() {
   const sources = JSON.parse(await fs.readFile(SOURCES_PATH, 'utf8'));
   let existing = { meta: {}, items: [] };
   try {
     existing = JSON.parse(await fs.readFile(FEED_PATH, 'utf8'));
-  } catch {
-    // First run
-  }
+  } catch {}
 
   const existingById = new Map((existing.items || []).map((i) => [i.id, i]));
   const existingByUrl = new Map((existing.items || []).map((i) => [i.url, i]));
@@ -403,59 +573,56 @@ async function main() {
     ...(await collectYouTube(sources.youtubeChannels))
   ];
 
-  // Only summarize brand-new items so we save tokens & keep existing curated items intact
   const brandNew = collected.filter((c) => !existingById.has(c.id) && !existingByUrl.has(c.url));
   console.log(`Collected ${collected.length} total, ${brandNew.length} brand-new items.`);
 
   const aiEnabled = Boolean(process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY || process.env.DEEPSEEK_API_KEY);
-  const formattedNew = [];
 
-  if (aiEnabled && brandNew.length > 0) {
-    const batchSize = 10;
-    for (let i = 0; i < brandNew.length; i += batchSize) {
-      const batch = brandNew.slice(i, i + batchSize);
-      try {
-        const aiResult = await callLLM(batch);
-        const aiMap = new Map((aiResult || []).map((r) => [r.id, r]));
-        for (const raw of batch) {
-          const base = heuristicFormat(raw);
-          const ai = aiMap.get(raw.id);
-          if (ai) {
-            formattedNew.push({
-              ...base,
-              title: ai.title || base.title,
-              summary: ai.summary || base.summary,
-              category: raw.sourceType === 'youtube' ? 'youtube' : (ai.category || base.category),
-              importance: Number(ai.importance) || base.importance,
-              isHighlight: (Number(ai.importance) || base.importance) >= 9 && raw.sourceType !== 'youtube',
-              sentiment: ai.sentiment || base.sentiment,
-              sentimentLevel: ai.sentimentLevel || base.sentimentLevel,
-              tags: Array.isArray(ai.tags) && ai.tags.length ? ai.tags : base.tags,
-              feedback: ai.feedback || base.feedback
-            });
-          } else {
-            formattedNew.push(base);
-          }
-        }
-      } catch (err) {
-        console.warn(`[AI] Batch summarization failed, using fallback: ${err.message}`);
-        batch.forEach((raw) => formattedNew.push(heuristicFormat(raw)));
-      }
-    }
-  } else {
-    brandNew.forEach((raw) => formattedNew.push(heuristicFormat(raw)));
+  // Also upgrade up to 20 older v1 shallow items (missing `articleZh`) so existing items get full Chinese translations!
+  const shallowToUpgrade = (existing.items || [])
+    .filter((i) => !i.articleZh || i.articleZh.length < 120)
+    .slice(0, 20)
+    .map((i) => ({
+      id: i.id,
+      rawTitle: i.originalTitle || i.title,
+      rawBody: i.summary || '',
+      category: i.category,
+      region: i.region || (CN_ENTITY_RE.test(i.title) ? 'cn' : 'global'),
+      sourceName: i.sourceName,
+      sourceType: i.sourceType,
+      channelId: i.channelId || '',
+      channelLang: i.channelLang || '',
+      thumbnail: i.thumbnail || '',
+      url: i.url,
+      publishedAt: i.publishedAt,
+      heatScore: i.heatScore || 80,
+      tags: i.tags || []
+    }));
+
+  if (shallowToUpgrade.length > 0) {
+    console.log(`Upgrading ${shallowToUpgrade.length} shallow v1 items with full-article Chinese digests...`);
   }
 
-  // Merge + retain up to retentionDays (default 30 days)
+  const processed = await processWithAI([...brandNew, ...shallowToUpgrade], aiEnabled);
+  const processedMap = new Map(processed.map((i) => [i.id, i]));
+
+  // Merge + retain up to retentionDays (30 days)
   const retentionMs = (sources.retentionDays || 30) * 86400 * 1000;
   const cutoff = Date.now() - retentionMs;
 
   const mergedMap = new Map();
-  for (const item of [...formattedNew, ...(existing.items || [])]) {
-    if (!mergedMap.has(item.id)) {
-      const ts = Date.parse(item.publishedAt || '');
-      if (isNaN(ts) || ts >= cutoff || item.isHighlight) {
-        mergedMap.set(item.id, item);
+  for (const item of [...processed, ...(existing.items || [])]) {
+    const finalItem = processedMap.get(item.id) || item;
+    if (!mergedMap.has(finalItem.id)) {
+      const ts = Date.parse(finalItem.publishedAt || '');
+      if (isNaN(ts) || ts >= cutoff) {
+        // Ensure region & clean feedback rule on legacy items
+        const normalized = {
+          ...finalItem,
+          region: finalItem.region || (CN_ENTITY_RE.test(`${finalItem.title} ${finalItem.sourceName}`) ? 'cn' : 'global'),
+          feedback: ['new-model', 'new-tool', 'community'].includes(finalItem.category) ? finalItem.feedback : null
+        };
+        mergedMap.set(finalItem.id, normalized);
       }
     }
   }
@@ -468,14 +635,14 @@ async function main() {
     meta: {
       lastUpdated: new Date().toISOString(),
       aiSummarized: aiEnabled,
-      pipelineVersion: '1.0.0',
+      pipelineVersion: '2.0.0',
       sourcesCount: (sources.rssFeeds?.length || 0) + (sources.youtubeChannels?.length || 0) + 3
     },
     items: finalItems
   };
 
   await fs.writeFile(FEED_PATH, JSON.stringify(output, null, 2), 'utf8');
-  console.log(`Saved ${finalItems.length} items to data/feed.json (AI enabled: ${aiEnabled}).`);
+  console.log(`Saved ${finalItems.length} items to data/feed.json (v2.0, AI enabled: ${aiEnabled}).`);
 }
 
 main().catch((err) => {
