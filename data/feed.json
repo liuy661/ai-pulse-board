@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T01:57:10.067Z",
+    "lastUpdated": "2026-12-22T02:31:50.046Z",
     "aiSummarized": true,
     "pipelineVersion": "1.0.0",
     "sourcesCount": 18
@@ -1672,6 +1672,44 @@
         ],
         "cons": [
           "复杂背景擦除可能存在轻微瑕疵"
+        ]
+      }
+    },
+    {
+      "id": "producthunt-ai-8ab2f4f3a2",
+      "title": "SEO MCP：在主流AI工具中直接对话SEO数据",
+      "originalTitle": "SEO MCP by Screpy",
+      "summary": "由Screpy推出的SEO MCP，让用户可以在ChatGPT、Claude、Cursor和Codex中直接与SEO数据进行对话交互。",
+      "category": "new-tool",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "community",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/screpy",
+      "publishedAt": "2026-12-20T14:19:48.000Z",
+      "importance": 7,
+      "isHighlight": false,
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
+      "heatScore": 76,
+      "tags": [
+        "SEO优化",
+        "MCP协议",
+        "ChatGPT",
+        "Claude"
+      ],
+      "feedback": {
+        "useCases": [
+          "在Claude或ChatGPT中直接查询网站SEO数据",
+          "结合Cursor进行数据驱动的网页开发"
+        ],
+        "pros": [
+          "打通了主流AI与SEO数据的壁垒",
+          "使用便捷，支持多款热门AI工具"
+        ],
+        "cons": [
+          "依赖各AI客户端对MCP协议的支持稳定性"
         ]
       }
     },
