@@ -25,7 +25,9 @@ const USER_AGENT =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
 
 const AI_KEYWORD_RE =
-  /(ai|人工智能|大模型|llm|gpt|claude|gemini|deepseek|通义|千问|qwen|豆包|kimi|智谱|glm|minimax|昇腾|算力|agent|智能体|多模态|具身智能|机器人|sora|midjourney|openai|anthropic|英伟达|nvidia|copilot|cursor|mcp|开源模型)/i;
+  /((?<![a-zA-Z])(ai|aigc|llm|llms|gpt|claude|gemini|deepseek|qwen|kimi|glm|minimax|openai|anthropic|nvidia|sora|midjourney|copilot|cursor|mcp|agent|agents|rag|robotaxi|vibe\s?coding)(?![a-zA-Z])|人工智能|大模型|大语言模型|智能体|多模态|具身智能|人形机器人|自动驾驶|算力|芯片|通义|千问|豆包|智谱|昇腾|文心一言|混元|开源模型|机器学习|深度学习|神经网络|英伟达)/i;
+
+const GENERAL_TECH_SOURCES = new Set(['少数派 AI工具', '爱范儿 AI', '36氪 AI']);
 
 const CN_ENTITY_RE =
   /(中国|国内|国产|深度求索|deepseek|阿里|通义|千问|qwen|字节|豆包|腾讯|混元|百度|文心|华为|昇腾|智谱|glm|月之暗面|kimi|minimax|商汤|科大讯飞|阶跃星辰|零一万物|面壁|宇树|小鹏|北京|上海|深圳|杭州)/i;
@@ -214,7 +216,7 @@ async function collectRss(sources) {
       const entries = parseXmlItems(xml, feed.aiOnly ? 12 : 5);
       let kept = 0;
       for (const e of entries) {
-        if (feed.aiOnly && !AI_KEYWORD_RE.test(`${e.title} ${e.summary.slice(0, 300)}`)) continue;
+        if (feed.aiOnly && !AI_KEYWORD_RE.test(`${e.title} ${e.summary.slice(0, 180)}`)) continue;
         if (kept >= 4) break;
         kept++;
         const region = feed.region === 'cn' || CN_ENTITY_RE.test(e.title) ? 'cn' : 'global';
@@ -430,6 +432,7 @@ async function callLLM(itemsBatch) {
 
   const prompt = `你是顶级中文科技主编兼 AI 产品评测专家。用户不想跳转缓慢的英文原网页，希望在你的网站里直接读到【完整、扎实、流畅的中文精读内容】。
 请将下面这批原始 AI 文章/工具/社区讨论/视频简介整理为严格 JSON 数组（不要 markdown 代码块围栏），每条必须保留原 id，并严格按以下字段输出：
+- isAiRelated: 布尔值（true/false）。【严格把关】只有核心主题直接涉及人工智能（AI模型、AI工具/Agent、AI编程、AI算力/芯片、AI公司融资/政策、自动驾驶/具身智能等）才设为 true；如果是普通家装、生活方式、普通数码开箱、游戏攻略或与 AI 无关的杂文，必须设为 false！
 - title: 清晰准确的中文标题（32字以内）
 - summary: 1-2句简明导语（70字以内）
 - articleZh: 【核心字段】300～500字的完整中文精读正文！用 \\n\\n 分成 2-4 个自然段，把原文里的核心事实、具体功能/参数/价格、重要数据、人物原话或网友实测细节完整翻译并通顺重写成中文，严禁只写一句空话！
@@ -523,6 +526,10 @@ async function processWithAI(rawItems, aiEnabled) {
           const base = heuristicFormat(raw);
           const ai = aiMap.get(raw.id);
           if (ai) {
+            if (ai.isAiRelated === false) {
+              console.log(`[Filter] Dropped non-AI item: ${raw.rawTitle}`);
+              continue;
+            }
             const cat = raw.sourceType === 'youtube' ? 'youtube' : ai.category || base.category;
             const isToolLike = ['new-model', 'new-tool', 'community'].includes(cat);
             formatted.push({
@@ -606,13 +613,20 @@ async function main() {
   const processed = await processWithAI([...brandNew, ...shallowToUpgrade], aiEnabled);
   const processedMap = new Map(processed.map((i) => [i.id, i]));
 
-  // Merge + retain up to retentionDays (30 days)
+  // Merge + retain up to retentionDays (30 days) + scrub any off-topic items from general tech sources
   const retentionMs = (sources.retentionDays || 30) * 86400 * 1000;
   const cutoff = Date.now() - retentionMs;
 
   const mergedMap = new Map();
   for (const item of [...processed, ...(existing.items || [])]) {
     const finalItem = processedMap.get(item.id) || item;
+    if (
+      GENERAL_TECH_SOURCES.has(finalItem.sourceName) &&
+      !AI_KEYWORD_RE.test(`${finalItem.title || ''} ${finalItem.originalTitle || ''} ${finalItem.summary || ''}`)
+    ) {
+      console.log(`[Scrub] Removed off-topic item from ${finalItem.sourceName}: ${finalItem.title}`);
+      continue;
+    }
     if (!mergedMap.has(finalItem.id)) {
       const ts = Date.parse(finalItem.publishedAt || '');
       if (isNaN(ts) || ts >= cutoff) {
