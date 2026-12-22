@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T02:41:12.595Z",
+    "lastUpdated": "2026-12-22T02:54:14.868Z",
     "aiSummarized": true,
     "pipelineVersion": "2.0.0",
     "sourcesCount": 23
@@ -1615,54 +1615,6 @@
       "feedback": null
     },
     {
-      "id": "sspai-cn-485c9ab897",
-      "title": "AppleDB 离线查阅工具 Hoardware 4.0 与视频管理工具 Trimly 2.0 评测",
-      "originalTitle": "派评 | 近期值得关注的 App",
-      "summary": "AppleDB 硬件资料库应用 Hoardware 4.0 与全景视频素材管理工具 Trimly 2.0 同步迎来重大更新。",
-      "articleZh": "独立开发者 Aaron Perris 推出了 Hoardware 4.0，将 AppleDB 数据库从幕后搬到前台，支持离线查阅 Apple 设备的硬件规格、系统版本并直接下载各版本固件。新版本全面适配 Liquid Glass 设计语言，并优化了 iCloud 同步性能。\n\n与此同时，视频素材管理工具 Trimly 2.0 也迎来了重磅升级。新版本全面支持 360° 全景视频，用户可直接从相机导入 Insta360、GoPro 等设备拍摄的全景素材，并支持 Apple Vision Pro 沉浸式观看。此外，Trimly 2.0 还加入了 watchOS 标记支持与 iCloud 共享工作区功能，方便多人协同整理视频片段。\n\n这两款工具在苹果生态内的深度集成与功能拓展，为主机收藏爱好者和视频创作者提供了极佳的效率提升体验，基础功能完全免费或采用一次性买断制。",
-      "keyPoints": [
-        "Hoardware 4.0 支持离线查阅 AppleDB，可直接下载各类硬件官方固件",
-        "Trimly 2.0 全面支持 360° 全景视频导入与 Apple Vision Pro 沉浸式观看",
-        "新增 watchOS 快速标记功能，支持 iCloud 多人共享工作区协同剪辑",
-        "全面采用苹果最新设计语言，优化多端设备的交互体验"
-      ],
-      "category": "new-tool",
-      "region": "cn",
-      "sourceName": "少数派 AI工具",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://sspai.com/post/121178",
-      "publishedAt": "2026-12-21T09:29:33.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 82,
-      "tags": [
-        "App",
-        "苹果生态",
-        "效率工具",
-        "Hoardware"
-      ],
-      "feedback": {
-        "useCases": [
-          "离线查阅苹果设备硬件参数与下载固件",
-          "全景视频素材的剪辑、视角转换与多人生态协作",
-          "使用 Apple Watch 快捷标记视频精彩时刻"
-        ],
-        "pros": [
-          "UI 设计精美，深度适配苹果生态最新设计语言",
-          "功能实用，有效解决特定硬件与视频管理痛点"
-        ],
-        "cons": [
-          "部分高级剪辑与协作功能需要付费解锁完整版",
-          "多端大文件共享仍依赖外部存储配合"
-        ]
-      }
-    },
-    {
       "id": "cn-doubao-monetization-geo-20261221",
       "title": "字节豆包“分级付费”跑通商业闭环，年底国内企业疯狂押注 GEO（AI搜索优化）",
       "originalTitle": "字节豆包分级订阅常态化与国内 AI 流量入口之争",
@@ -1691,53 +1643,6 @@
         "国内大事件"
       ],
       "feedback": null
-    },
-    {
-      "id": "sspai-cn-601c32b4b5",
-      "title": "老房子的自我救赎：装修三年后我把家改成了理想中的样子",
-      "originalTitle": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
-      "summary": "少数派作者分享了深度参与旧房改造3年后的真实体验，通过打破窄小过道、重构U型厨房与多功能书房，把一个小户型改造成了又美又好住的治愈系居所。",
-      "articleZh": "这是一个关于旧房改造与生活治愈的真实故事。作者在结束了3年租房生活后，决定搬回与母亲同住，并对旧居进行了深度重新装修。这次改造最大的亮点在于空间格局的彻底颠覆，尤其是原本逼仄、采光极差的入户过道。通过拆除两面墙，将其与厨房、生活阳台联通，打造出一个通透的U型开放式厨房，瞬间点亮了整个回家的心情。\n\n在收纳与动线设计上，作者同样用尽心思。顶天立地的玄关柜巧妙隐藏了鞋柜、次净衣挂衣区和全身镜；餐区则放弃了传统成品柜，定制了兼具呼吸感的悬浮柜，用来收纳各种杂物与小电器。原本不规则的储物间被改造成灵活的多功能书房，内置一个进深达1米2的奇妙三角柜，完美收纳了行李箱与换季杂物。\n\n客厅则保留了温馨舒适的传统布局，舍弃茶几换成移动小推车，铺上温润的木地板，让西晒的阳光成为日常的高光时刻。虽然装修并非100%完美，留下了诸如无主灯稍显单一等小遗憾，但这套历经变故的房子，用它洒满阳光的光影与陪伴自己喜欢的一切，在漫长岁月中给予了作者无声的治愈与滋养。",
-      "keyPoints": [
-        "拆除过道两面墙改造U型开放式厨房，引入阳台光线点亮采光",
-        "定制悬浮式餐边柜与巧妙的三角储物柜，实现极强杂物收纳能力",
-        "不规则储物间变身灵活多功能书房，兼顾临时客卧与日常阅读区",
-        "木地板搭配西晒阳光带来治愈感，真实记录了旧房改造的遗憾与幸福"
-      ],
-      "category": "new-tool",
-      "region": "cn",
-      "sourceName": "少数派 AI工具",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://sspai.com/post/120733",
-      "publishedAt": "2026-12-21T06:57:33.000Z",
-      "importance": 6,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 82,
-      "tags": [
-        "家居改造",
-        "室内设计",
-        "少数派",
-        "生活方式"
-      ],
-      "feedback": {
-        "useCases": [
-          "小户型老房改造与空间格局重新规划",
-          "开放式厨房与多功能书房设计参考"
-        ],
-        "pros": [
-          "空间通透采光极大改善",
-          "收纳细节丰富且兼顾美观与实用"
-        ],
-        "cons": [
-          "装修过程中暴露出一些小遗憾（如无主灯略显单一）",
-          "部分非标结构定制成本较高"
-        ]
-      }
     },
     {
       "id": "openai-blog-161319e6b5",
@@ -1865,52 +1770,6 @@
       "feedback": null
     },
     {
-      "id": "sspai-cn-5bb2673263",
-      "title": "2026国内主流网盘大盘点：哪家云存储服务最划算？",
-      "originalTitle": "一起盘算盘算，2026 到底哪家盘划算？",
-      "summary": "面对网盘权益频繁调整与用户囤货需求，少数派对国内10大主流网盘进行深度横向测评，对比空间容量、下载速度与真实续费价格。",
-      "articleZh": "随着123网盘权益的调整，不少囤货用户和免费用户面临重新抉择。过去挑网盘只看免费容量和速度，而如今各家规则多变、隐形搬家成本高昂。为此，少数派对百度网盘、阿里云盘、夸克网盘、123云盘等国内主流网盘进行了一次全面且深度的价格与权益大盘点。\n\n作为行业老兵，百度网盘SVIP提供5TB存储空间、不限量极速下载、300GB大文件上传等全套权益。价格方面，连续订阅价为268元/年，新客首购优惠价为174元。若折算每1元人民币对应的容量，首购或大促期间性价比颇高。同时，百度凭借强大的生态，提供了视频、自动备份、文档处理及AI等丰富增值服务，但普通VIP会员由于严重限制了下载与空间权益，性价比相对较低。\n\n阿里云盘则经历过多轮风波。其超级会员年付标价360元，常规优惠与连续包年价格为168元（新客首购148元），可获得8TB大空间与极速下载权益。相比之下，单独购买存储空间的性价比极低，例如同花198元，买单项空间只能扩容2TB，而直接买超级会员则可享受8TB及全套极速下载和文件处理权益，因此直接购买或续费超级会员是更划算的选择。",
-      "keyPoints": [
-        "横向对比国内10大主流网盘，全面梳理空间、速度、价格与增值服务",
-        "百度网盘SVIP连续订阅价268元/年，新客首购174元，生态功能全面",
-        "阿里云盘超级会员连续包年168元可得8TB空间，单独买空间性价比偏低"
-      ],
-      "category": "new-tool",
-      "region": "cn",
-      "sourceName": "少数派 AI工具",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://sspai.com/post/121117",
-      "publishedAt": "2026-12-21T03:30:00.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 82,
-      "tags": [
-        "网盘评测",
-        "云存储",
-        "生产力工具",
-        "少数派"
-      ],
-      "feedback": {
-        "useCases": [
-          "日常大文件备份与多端同步",
-          "个人影视库与海量资料存储方案选择"
-        ],
-        "pros": [
-          "覆盖国内主流网盘的详尽价格与容量换算",
-          "为用户更换或续费网盘提供了明确的避坑建议"
-        ],
-        "cons": [
-          "网盘官方促销策略多变，实际到手价存在波动",
-          "部分网盘存在功能阉割和降速争议"
-        ]
-      }
-    },
-    {
       "id": "tool-reddit-localllama-20b-ssd-20261221",
       "title": "Reddit 本地部署玩家实测避坑：20B–30B 双模型协同最香，警惕失控 Agent 狂写烧毁 SSD",
       "originalTitle": "r/LocalLLaMA: 20B–30B Specialist Pipelines & Runaway Agent SSD Wear Warning",
@@ -1999,6 +1858,42 @@
       }
     },
     {
+      "id": "openai-blog-1c9692f315",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "originalTitle": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsoug",
+      "articleZh": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nHow GPT‑6.3 Astra works across documents\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nTracking loan covenants and amendments with GPT‑6.3 Astra\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant h",
+      "keyPoints": [],
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：OpenAI 官方"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
+    },
+    {
       "id": "openai-blog-996a2b0ffa",
       "title": "OpenAI发布GPT-6.2 Cyber网络安全大模型",
       "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -2077,6 +1972,42 @@
         "新工具演示"
       ],
       "feedback": null
+    },
+    {
+      "id": "sspai-cn-c5f42d7579",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "originalTitle": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "summary": "Anthropic 宣布扩大 Claude 安全限制 9\n尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 15\n1Password 被假面试者植入恶意代码导致数据泄漏 2\nAnthropic 宣布扩大 Claude 安全限制\n12 月 18 日，Anthropic 宣布 扩大",
+      "articleZh": "Anthropic 宣布扩大 Claude 安全限制 9\n尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 15\n1Password 被假面试者植入恶意代码导致数据泄漏 2\nAnthropic 宣布扩大 Claude 安全限制\n12 月 18 日，Anthropic 宣布 扩大 Claude 模型的安全限制，表示将从下一代 Opus 模型起，拦截与大语言模型预训练相关的研究请求。Anthropic 还将调整公开模型的训练方式，放缓模型在 AI 研发方面的能力提升，维持在 Claude Opus 5.5 的水平附近。\nAnthropic 称，受限范围涵盖全尺寸模型的预训练数据、分词器、模型架构、优化器及规模扩展。触发拦截的请求会向用户发出提示，并自动回退至旧版 Claude 模型处理。金融建模、推荐系统等非大语言模型相关的编程与机器学习工作不在拦截之列。此外，Anthropic 已将下一次重大预训练推迟至少六周，并正在内部测试新模型投入辅助后续研发前的 14 天等待期。\nAnthropic 联合创始人 Sam McCandlish 表示，此举旨在防范「算力倍增改进」（compute multipliers，即能大幅降低模型训练算力需求的算法改进）快速扩散。该公司认为，高端芯片可通过管控限制流通，但算法一旦公开便无法收回，不仅可能导致缺乏安全防护的模型扩散或引发技术失控，还可能让中国实验室绕开芯片出口管制缩小与美国的差距。\n由于 Anthropic 内部研发模型不受上述限制，该政策在科技界引发强烈反弹。Epic Games 首席执行官 Tim Sweeney 及多位业内人士批评此举并非出于安全考量，而是借安全与监管之名打压竞争对手、维护自身技术壁垒。\n在 Hacker News 上， 评论 广泛谴责 Anthropic 的限制措施是从开放研究中获益后扼杀潜在竞争对手，认为将商业保护主义和反竞争行为包装成利他主义的安全措施是不诚实的。评论者还批评了 Anthropic 用来为其行为辩护的存亡风险，将该公司的文化描述一种救世主妄想，即一小撮精英自以为有权控制全球知识，而所谓的安全论调不过是集权和逃避问责的烟幕弹。\n尊界制动踏板支架断裂事件通报调查结果，厂商启动召回\n12 月 19 日，工业和信息化部、中央网信办、市场监管总局联合调查组 通报 关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。\n通报指出，经调查，尊界 V800 制动踏板总成支架断裂发生于销轴（用于连接踏板臂与支架的轴）孔处，断口形貌符合常温下的瞬时过载断裂特征。支架断裂的主要原因是，尊界 V800 制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。调查未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "cn",
+      "sourceName": "少数派 AI工具",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://sspai.com/post/121121",
+      "publishedAt": "2026-12-20T23:11:40.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "少数派 AI工具"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：少数派 AI工具"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
     },
     {
       "id": "simon-willison-c8f82caec7",
@@ -2260,6 +2191,42 @@
         "国内大事件"
       ],
       "feedback": null
+    },
+    {
+      "id": "producthunt-ai-2e0eb3e623",
+      "title": "Year of Travel",
+      "originalTitle": "Year of Travel",
+      "summary": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-ato",
+      "articleZh": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372108?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/year-of-travel",
+      "publishedAt": "2026-12-20T02:30:17.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
     },
     {
       "id": "yt-video-fireship-20261220",
@@ -3748,6 +3715,42 @@
         "AI科研"
       ],
       "feedback": null
+    },
+    {
+      "id": "producthunt-ai-399b659acc",
+      "title": "Koji",
+      "originalTitle": "Koji",
+      "summary": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-",
+      "articleZh": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1349448?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "publishedAt": "2026-12-08T07:37:47.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
     },
     {
       "id": "yt-818d545f90",
