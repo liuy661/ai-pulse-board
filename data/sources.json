@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-22T09:30:00+08:00",
+  "retentionDays": 30,
+  "rssFeeds": [
+    {
+      "id": "openai-blog",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "category": "new-model",
+      "region": "global",
+      "enabled": true
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "category": "new-model",
+      "region": "global",
+      "enabled": true
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "category": "new-model",
+      "region": "global",
+      "enabled": true
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/atom/everything/",
+      "category": "new-tool",
+      "region": "global",
+      "enabled": true
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "category": "industry",
+      "region": "global",
+      "enabled": true
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "industry",
+      "region": "global",
+      "enabled": true
+    },
+    {
+      "id": "producthunt-ai",
+      "name": "Product Hunt AI",
+      "url": "https://www.producthunt.com/feed?category=artificial-intelligence",
+      "category": "new-tool",
+      "region": "global",
+      "enabled": true
+    }
+  ],
+  "communitySources": {
+    "hackerNews": {
+      "enabled": true,
+      "queries": ["AI model release", "LLM tool review", "Claude", "OpenAI", "DeepSeek", "AI agent"],
+      "minPoints": 80
+    },
+    "reddit": {
+      "enabled": true,
+      "subreddits": ["LocalLLaMA", "artificial", "ClaudeAI", "OpenAI"],
+      "minScore": 120
+    },
+    "githubTrending": {
+      "enabled": true,
+      "topics": ["ai-agent", "llm", "mcp"],
+      "minStars": 200
+    }
+  },
+  "youtubeChannels": [
+    {
+      "id": "yt-matt-wolfe",
+      "name": "Matt Wolfe",
+      "handle": "@mreflow",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "url": "https://www.youtube.com/channel/UChpleBmo18P08aKCIgti38g",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g",
+      "lang": "global",
+      "focus": "每周AI重磅汇总与新工具速览",
+      "enabled": true
+    },
+    {
+      "id": "yt-fireship",
+      "name": "Fireship",
+      "handle": "@Fireship",
+      "channelId": "UCsBjURrPoezykLs9EqgamOA",
+      "url": "https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+      "lang": "global",
+      "focus": "高密度硬核开发资讯与毒舌点评",
+      "enabled": true
+    },
+    {
+      "id": "yt-ai-explained",
+      "name": "AI Explained",
+      "handle": "@aiexplained-official",
+      "channelId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "url": "https://www.youtube.com/channel/UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "lang": "global",
+      "focus": "深度拆解模型能力、基准测试与行业趋势",
+      "enabled": true
+    },
+    {
+      "id": "yt-matthew-berman",
+      "name": "Matthew Berman",
+      "handle": "@matthew_berman",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "url": "https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA",
+      "lang": "global",
+      "focus": "开源模型实测、本地部署与每日快报",
+      "enabled": true
+    },
+    {
+      "id": "yt-two-minute-papers",
+      "name": "Two Minute Papers",
+      "handle": "@TwoMinutePapers",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
+      "lang": "global",
+      "focus": "前沿AI论文与图形/多模态突破",
+      "enabled": true
+    },
+    {
+      "id": "yt-alchain",
+      "name": "Alchain花生（花叔）",
+      "handle": "@alchain",
+      "channelId": "",
+      "url": "https://www.youtube.com/@alchain",
+      "rssUrl": "",
+      "lang": "zh",
+      "focus": "AI 编程实战、Agent 工作流与超级个体工具",
+      "enabled": true
+    },
+    {
+      "id": "yt-qiuzhi2046",
+      "name": "秋芝2046",
+      "handle": "@qiuzhi2046",
+      "channelId": "",
+      "url": "https://www.youtube.com/@qiuzhi2046",
+      "rssUrl": "",
+      "lang": "zh",
+      "focus": "保姆级 AI 工具全景测评与新手上手指南",
+      "enabled": true
+    },
+    {
+      "id": "yt-kazike",
+      "name": "数字生命卡兹克",
+      "handle": "@数字生命卡兹克",
+      "channelId": "",
+      "url": "https://www.youtube.com/@%E6%95%B0%E5%AD%97%E7%94%9F%E5%91%BD%E5%8D%A1%E5%85%B9%E5%85%8B",
+      "rssUrl": "",
+      "lang": "zh",
+      "focus": "硬核 AI 创意落地、前沿大模型极限实测",
+      "enabled": true
+    }
+  ]
+}
