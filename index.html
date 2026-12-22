@@ -21,19 +21,20 @@
         <div class="brand" id="brandHome" role="button" tabindex="0">
           <img src="./icons/icon.svg" alt="AI Pulse" class="brand-logo" />
           <div class="brand-text">
-            <div class="brand-title">AI Pulse <span class="brand-pill">防漏看</span></div>
-            <div class="brand-sub" id="lastUpdatedLabel">正在加载最新情报...</div>
+            <div class="brand-title">AI Pulse <span class="brand-pill">中文精读</span></div>
+            <div class="brand-sub" id="lastUpdatedLabel">正在加载情报...</div>
           </div>
         </div>
 
-        <!-- Desktop Nav -->
+        <!-- Desktop Nav (3 mutually exclusive channels + Bookmarks) -->
         <nav class="desktop-nav" aria-label="主导航">
-          <button class="nav-btn active" data-tab="feed">
-            <span>📰 资讯看板</span>
-            <span class="nav-badge hidden" id="desktopBadgeNew">0</span>
+          <button class="nav-btn active" data-tab="news">
+            <span>📰 全球资讯</span>
+            <span class="nav-badge hidden" id="desktopBadgeNews">0</span>
           </button>
-          <button class="nav-btn" data-tab="reviews">
-            <span>🛠️ 工具口碑</span>
+          <button class="nav-btn" data-tab="tools">
+            <span>🛠️ 模型与工具</span>
+            <span class="nav-badge hidden" id="desktopBadgeTools">0</span>
           </button>
           <button class="nav-btn" data-tab="youtube">
             <span>🎬 油管博主</span>
@@ -45,7 +46,7 @@
         </nav>
 
         <div class="header-actions">
-          <button class="icon-btn" id="btnRefresh" title="立即刷新最新数据" aria-label="刷新数据">
+          <button class="icon-btn" id="btnRefresh" title="同步最新情报" aria-label="刷新数据">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
           </button>
           <button class="icon-btn" id="btnTheme" title="切换浅色/深色模式" aria-label="切换主题">
@@ -57,11 +58,11 @@
         </div>
       </div>
 
-      <!-- Search bar -->
+      <!-- Compact Search -->
       <div class="search-strip">
         <div class="search-box">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input type="search" id="searchInput" placeholder="搜模型、工具、应用场景、博主或槽点（如 Claude、本地部署、剪辑）..." />
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="searchInput" placeholder="搜索国内外新闻、模型、工具、应用场景或博主..." />
           <button class="search-clear hidden" id="searchClear" aria-label="清除搜索">✕</button>
         </div>
       </div>
@@ -69,130 +70,140 @@
 
     <!-- Main Content -->
     <main class="main-content">
-      <!-- TAB 1: FEED -->
-      <section class="tab-panel active" id="panel-feed">
-        <!-- Smart Catch-Up Banner -->
-        <div class="catchup-banner" id="catchupBanner">
-          <div class="catchup-left">
-            <div class="catchup-title" id="catchupTitle">欢迎回来！正在统计未读动态...</div>
-            <div class="catchup-sub" id="catchupSub">后台持续保留 30 天记录，每天看有新内容，隔几天看也不漏大事件。</div>
-          </div>
-          <div class="catchup-actions">
-            <button class="btn-chip primary" id="btnShowSinceLast">✨ 只看新增</button>
-            <button class="btn-chip ghost" id="btnMarkAllRead">全部已读</button>
-          </div>
+      <!-- Slim Catch-up Bar (Shared across News & Tools) -->
+      <div class="catchup-strip" id="catchupStrip">
+        <div class="catchup-text" id="catchupText">正在统计上次查看后的新增动态...</div>
+        <div class="catchup-btns">
+          <button class="mini-btn primary" id="btnShowSinceLast">✨ 只看新增</button>
+          <button class="mini-btn" id="btnMarkAllRead">全部已读</button>
         </div>
+      </div>
 
-        <!-- Top Weekly Highlights (Pinned so multi-day gaps never miss big events) -->
-        <div class="section-block" id="highlightsSection">
-          <div class="section-header">
-            <div>
-              <h2 class="section-title">🔥 近期必看大事 <span class="section-tag">近7天高权重置顶</span></h2>
-              <p class="section-hint">哪怕隔了三五天才打开，先扫这一排就不会错过核心发布</p>
-            </div>
+      <!-- TAB 1: GLOBAL & DOMESTIC NEWS (Only industry/macro/company news) -->
+      <section class="tab-panel active" id="panel-news">
+        <!-- Compact Top Highlights Strip -->
+        <div class="highlights-wrap" id="highlightsSection">
+          <div class="sub-header">
+            <span class="sub-title">🔥 近7天必看大事</span>
+            <span class="sub-hint">隔几天打开先看这里，点标题读中文全文</span>
           </div>
           <div class="highlights-rail" id="highlightsRail"></div>
         </div>
 
-        <!-- Smart Time Window & Category Filters -->
-        <div class="filter-bar">
-          <div class="pill-scroll" id="timeFilterRow" role="group" aria-label="时间范围">
-            <button class="pill" data-window="since-last">✨ 上次后新增 <span class="pill-count" id="countSinceLast">0</span></button>
-            <button class="pill" data-window="24h">24小时</button>
-            <button class="pill" data-window="3d">近3天</button>
-            <button class="pill active" data-window="7d">近7天</button>
-            <button class="pill" data-window="all">全部(30天)</button>
+        <!-- Clean Filter Strip -->
+        <div class="toolbar">
+          <div class="pill-scroll" id="newsRegionRow">
+            <button class="pill active" data-region="all">全部地区</button>
+            <button class="pill" data-region="cn">🇨🇳 国内大事</button>
+            <button class="pill" data-region="global">🌍 海外动态</button>
           </div>
-          <div class="filter-secondary">
-            <div class="pill-scroll" id="catFilterRow" role="group" aria-label="分类筛选">
-              <button class="pill sm active" data-cat="all">全部</button>
-              <button class="pill sm" data-cat="new-model">🚀 新模型</button>
-              <button class="pill sm" data-cat="new-tool">🛠️ 新工具/开源</button>
-              <button class="pill sm" data-cat="community">💬 社区口碑</button>
-              <button class="pill sm" data-cat="youtube">🎬 油管视频</button>
+          <div class="toolbar-row2">
+            <div class="pill-scroll" id="timeFilterRow">
+              <button class="pill sm" data-window="since-last">✨ 上次后新增 <span class="pill-count" id="countSinceLast">0</span></button>
+              <button class="pill sm" data-window="24h">24h</button>
+              <button class="pill sm" data-window="3d">近3天</button>
+              <button class="pill sm active" data-window="7d">近7天</button>
+              <button class="pill sm" data-window="all">30天</button>
             </div>
             <label class="unread-toggle">
               <input type="checkbox" id="toggleUnreadOnly" />
-              <span>仅看未读</span>
+              <span>仅未读</span>
             </label>
           </div>
         </div>
 
-        <div class="cards-grid" id="feedList"></div>
+        <div class="clean-list" id="newsList"></div>
       </section>
 
-      <!-- TAB 2: TOOL & MODEL REVIEWS -->
-      <section class="tab-panel" id="panel-reviews">
-        <div class="panel-intro">
+      <!-- TAB 2: MODELS & TOOLS (Only models, tools, open-source & community reviews — ZERO overlap with News) -->
+      <section class="tab-panel" id="panel-tools">
+        <div class="tab-banner">
           <div>
-            <h2 class="section-title">🛠️ 模型与工具实战口碑库</h2>
-            <p class="section-hint">聚焦「大家拿它干嘛（真实应用场景）」+「真香点与槽点」，帮你快速判断值不值得上手</p>
+            <h2 class="tab-title">🛠️ 模型、工具与真实口碑</h2>
+            <p class="tab-desc">只收新模型发布、实用工具与社区实测（与全球资讯不重复），点标题查看完整中文介绍 + 应用场景与真香/槽点</p>
           </div>
         </div>
-        <div class="pill-scroll mb-16" id="sentimentFilterRow">
-          <button class="pill active" data-sentiment="all">全部口碑</button>
-          <button class="pill" data-sentiment="强烈推荐">🔥 强烈推荐</button>
-          <button class="pill" data-sentiment="好评偏多">👍 好评偏多</button>
-          <button class="pill" data-sentiment="褒贬不一">⚖️ 褒贬不一</button>
-          <button class="pill" data-sentiment="值得警惕">⚠️ 避坑/警惕</button>
+
+        <div class="toolbar">
+          <div class="pill-scroll" id="toolTypeRow">
+            <button class="pill active" data-ttype="all">全部</button>
+            <button class="pill" data-ttype="new-model">🚀 新模型</button>
+            <button class="pill" data-ttype="new-tool">🛠️ 新工具/开源</button>
+            <button class="pill" data-ttype="community">💬 社区实测</button>
+          </div>
+          <div class="toolbar-row2">
+            <div class="pill-scroll" id="toolRegionRow">
+              <button class="pill sm active" data-tregion="all">全部地区</button>
+              <button class="pill sm" data-tregion="cn">🇨🇳 国内</button>
+              <button class="pill sm" data-tregion="global">🌍 海外</button>
+            </div>
+            <div class="pill-scroll" id="sentimentFilterRow">
+              <button class="pill sm active" data-sentiment="all">全部推荐度</button>
+              <button class="pill sm" data-sentiment="强烈推荐">🔥 强烈推荐</button>
+              <button class="pill sm" data-sentiment="好评偏多">👍 好评偏多</button>
+              <button class="pill sm" data-sentiment="值得警惕">⚠️ 避坑</button>
+            </div>
+          </div>
         </div>
-        <div class="cards-grid" id="reviewsList"></div>
+
+        <div class="clean-list" id="toolsList"></div>
       </section>
 
-      <!-- TAB 3: YOUTUBE CREATORS -->
+      <!-- TAB 3: YOUTUBE CREATORS (Only YouTube videos — ZERO overlap with News/Tools) -->
       <section class="tab-panel" id="panel-youtube">
-        <div class="panel-intro split">
+        <div class="tab-banner split">
           <div>
-            <h2 class="section-title">🎬 YouTube AI 博主动态</h2>
-            <p class="section-hint">海外头部 + 中文实战博主最新视频，点击直达 YouTube 观看，支持自定义增删订阅</p>
+            <h2 class="tab-title">🎬 YouTube AI 博主</h2>
+            <p class="tab-desc">先看中文视频提要，感兴趣再一键跳 YouTube 观看，支持随时增删订阅博主</p>
           </div>
-          <button class="btn-chip primary" id="btnManageChannels">⚙️ 管理订阅博主</button>
+          <button class="mini-btn primary" id="btnManageChannels">⚙️ 管理博主</button>
         </div>
 
-        <div class="filter-bar compact">
+        <div class="toolbar">
           <div class="pill-scroll" id="ytLangFilterRow">
             <button class="pill active" data-lang="all">全部博主</button>
-            <button class="pill" data-lang="global">🌍 海外头部</button>
-            <button class="pill" data-lang="zh">🇨🇳 中文实战</button>
+            <button class="pill" data-lang="zh">🇨🇳 中文博主</button>
+            <button class="pill" data-lang="global">🌍 海外博主</button>
           </div>
           <div class="pill-scroll" id="ytCreatorChips"></div>
         </div>
 
-        <div class="youtube-grid" id="youtubeList"></div>
+        <div class="clean-list" id="youtubeList"></div>
       </section>
 
-      <!-- TAB 4: BOOKMARKS -->
+      <!-- TAB 4: BOOKMARKS (Saved items from all 3 tabs + personal notes) -->
       <section class="tab-panel" id="panel-bookmarks">
-        <div class="panel-intro split">
+        <div class="tab-banner split">
           <div>
-            <h2 class="section-title">⭐ 我的收藏与实战笔记</h2>
-            <p class="section-hint">重要模型、想试玩的工具、待看视频永久沉淀在这里，可加标签和备忘笔记</p>
+            <h2 class="tab-title">⭐ 我的收藏与笔记</h2>
+            <p class="tab-desc">跨三个板块手动收藏的内容永久保留在这里（不受 30 天自动清理影响）</p>
           </div>
-          <button class="btn-chip ghost" id="btnExportFromBookmarks">☁️ 同步 / 备份</button>
+          <button class="mini-btn" id="btnExportFromBookmarks">☁️ 同步 / 备份</button>
         </div>
 
-        <div class="pill-scroll mb-16" id="bookmarkTagFilterRow">
-          <button class="pill active" data-btag="all">全部收藏</button>
-          <button class="pill" data-btag="待试玩">🧪 待试玩</button>
-          <button class="pill" data-btag="工作提效">⚡ 工作提效</button>
-          <button class="pill" data-btag="稍后看">🎬 稍后看</button>
-          <button class="pill" data-btag="重要参考">📌 重要参考</button>
+        <div class="pill-scroll mb-12" id="bookmarkTagFilterRow">
+          <button class="pill sm active" data-btag="all">全部收藏</button>
+          <button class="pill sm" data-btag="待试玩">🧪 待试玩</button>
+          <button class="pill sm" data-btag="工作提效">⚡ 工作提效</button>
+          <button class="pill sm" data-btag="稍后看">🎬 稍后看</button>
+          <button class="pill sm" data-btag="重要参考">📌 重要参考</button>
         </div>
 
-        <div class="cards-grid" id="bookmarksList"></div>
+        <div class="bookmark-list" id="bookmarksList"></div>
       </section>
     </main>
 
     <!-- Mobile Bottom Tab Bar -->
     <nav class="mobile-nav" aria-label="手机底部导航">
-      <button class="mnav-btn active" data-tab="feed">
+      <button class="mnav-btn active" data-tab="news">
         <span class="mnav-icon">📰</span>
         <span class="mnav-label">资讯</span>
-        <span class="mnav-dot hidden" id="mobileDotNew"></span>
+        <span class="mnav-dot hidden" id="mobileDotNews"></span>
       </button>
-      <button class="mnav-btn" data-tab="reviews">
+      <button class="mnav-btn" data-tab="tools">
         <span class="mnav-icon">🛠️</span>
-        <span class="mnav-label">口碑</span>
+        <span class="mnav-label">工具</span>
+        <span class="mnav-dot hidden" id="mobileDotTools"></span>
       </button>
       <button class="mnav-btn" data-tab="youtube">
         <span class="mnav-icon">🎬</span>
@@ -206,15 +217,15 @@
     </nav>
   </div>
 
-  <!-- Detail Modal / Sheet -->
+  <!-- Full Chinese Article Reader Sheet -->
   <div class="modal-backdrop hidden" id="detailModal" role="dialog" aria-modal="true">
-    <div class="modal-sheet">
+    <div class="modal-sheet reader-sheet">
       <div class="modal-head">
         <div class="modal-meta" id="detailMeta"></div>
-        <button class="icon-btn" id="detailClose" aria-label="关闭详情">✕</button>
+        <button class="icon-btn" id="detailClose" aria-label="关闭阅读">✕</button>
       </div>
-      <div class="modal-body" id="detailBody"></div>
-      <div class="modal-foot" id="detailFoot"></div>
+      <div class="modal-body reader-body" id="detailBody"></div>
+      <div class="modal-foot split" id="detailFoot"></div>
     </div>
   </div>
 
@@ -235,18 +246,18 @@
             </select>
           </div>
           <div class="form-row">
-            <input type="text" id="chUrlOrId" placeholder="频道链接、@handle 或 UC... ID（如 https://youtube.com/@xxx）" required />
+            <input type="text" id="chUrlOrId" placeholder="频道链接、@handle 或 UC... ID" required />
           </div>
           <div class="form-row">
-            <input type="text" id="chFocus" placeholder="一句话特色说明（可选，如：模型评测与实战教程）" />
-            <button type="submit" class="btn-chip primary">＋ 添加博主</button>
+            <input type="text" id="chFocus" placeholder="一句话特色说明（可选）" />
+            <button type="submit" class="mini-btn primary">＋ 添加博主</button>
           </div>
         </form>
         <div class="channel-list" id="channelManagerList"></div>
       </div>
       <div class="modal-foot split">
-        <button class="btn-chip ghost" id="btnDownloadSources">📥 导出 sources.json（用于云端同步抓新）</button>
-        <button class="btn-chip primary" id="channelsDone">完成</button>
+        <button class="mini-btn" id="btnDownloadSources">📥 导出 sources.json</button>
+        <button class="mini-btn primary" id="channelsDone">完成</button>
       </div>
     </div>
   </div>
@@ -255,58 +266,50 @@
   <div class="modal-backdrop hidden" id="settingsModal" role="dialog" aria-modal="true">
     <div class="modal-sheet">
       <div class="modal-head">
-        <h3>⚙️ 同步、备份与手机安装指南</h3>
+        <h3>⚙️ 同步、备份与设置</h3>
         <button class="icon-btn" id="settingsClose" aria-label="关闭">✕</button>
       </div>
-      <div class="modal-body settings-body">
+      <div class="modal-body">
         <div class="settings-card">
-          <h4>📱 如何把看板装到手机主屏幕？</h4>
-          <p class="muted">部署到公网（如 GitHub Pages / Vercel）并用手机打开网址后：</p>
+          <h4>📱 装到手机主屏幕</h4>
           <ul class="guide-list">
-            <li><strong>iPhone (Safari)</strong>：点底部分享按钮 <code>↑</code> → 选择「添加到主屏幕」即可像原生 App 一样全屏打开。</li>
-            <li><strong>Android (Chrome / Edge)</strong>：点右上角菜单 <code>⋮</code> → 选择「添加到主屏幕 / 安装应用」。</li>
+            <li><strong>iPhone (Safari)</strong>：点底部分享按钮 <code>↑</code> →「添加到主屏幕」。</li>
+            <li><strong>Android (Chrome / Edge)</strong>：点右上角 <code>⋮</code> →「添加到主屏幕 / 安装应用」。</li>
           </ul>
         </div>
 
         <div class="settings-card">
-          <h4>☁️ GitHub Gist 跨设备云同步（可选）</h4>
-          <p class="muted">想在手机和电脑之间同步「我的收藏」「个人笔记」与「已读状态」？填入一个拥有 <code>gist</code> 权限的 GitHub Token 即可免费云同步：</p>
+          <h4>☁️ GitHub Gist 跨设备私有云同步</h4>
+          <p class="muted">同步你的收藏、个人笔记与已读记录（默认私有 Gist，仅你可见）：</p>
           <div class="form-stack">
-            <input type="password" id="syncToken" placeholder="GitHub Personal Access Token (ghp_...)" />
-            <input type="text" id="syncGistId" placeholder="Gist ID（首次留空，点上传后会自动生成）" />
+            <input type="password" id="syncToken" placeholder="GitHub Personal Access Token (gist 权限)" />
+            <input type="text" id="syncGistId" placeholder="Gist ID（首次留空，点上传自动生成）" />
             <div class="btn-row">
-              <button class="btn-chip primary" id="btnSyncPush">⬆️ 上传到云端</button>
-              <button class="btn-chip ghost" id="btnSyncPull">⬇️ 从云端拉取</button>
+              <button class="mini-btn primary" id="btnSyncPush">⬆️ 上传到云端</button>
+              <button class="mini-btn" id="btnSyncPull">⬇️ 从云端拉取</button>
             </div>
-            <div class="sync-status muted" id="syncStatus"></div>
+            <div class="muted" id="syncStatus"></div>
           </div>
         </div>
 
         <div class="settings-card">
-          <h4>💾 本地备份与恢复</h4>
+          <h4>💾 本地备份与防漏看记录</h4>
+          <p class="muted" id="visitCheckpointInfo"></p>
           <div class="btn-row">
-            <button class="btn-chip ghost" id="btnExportBackup">导出收藏与笔记 (.json)</button>
-            <label class="btn-chip ghost file-btn">
+            <button class="mini-btn" id="btnExportBackup">导出收藏备份 (.json)</button>
+            <label class="mini-btn file-btn">
               导入恢复 (.json)
               <input type="file" id="inputImportBackup" accept="application/json" hidden />
             </label>
-          </div>
-        </div>
-
-        <div class="settings-card">
-          <h4>🕒 防漏看记录测试 / 管理</h4>
-          <p class="muted" id="visitCheckpointInfo"></p>
-          <div class="btn-row">
-            <button class="btn-chip ghost" id="btnUpdateCheckpoint">将当前时间设为“上次访问点”</button>
-            <button class="btn-chip ghost" id="btnSimulate3DaysAgo">模拟 3 天前看过（体验防漏看）</button>
-            <button class="btn-chip danger-ghost" id="btnClearRead">清空已读标记</button>
+            <button class="mini-btn" id="btnUpdateCheckpoint">设为最新已看点</button>
+            <button class="mini-btn" id="btnSimulate3DaysAgo">模拟3天前看过</button>
+            <button class="mini-btn danger" id="btnClearRead">清空已读</button>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Toast Notification -->
   <div class="toast hidden" id="toast"></div>
 
   <script src="./js/storage.js"></script>
