@@ -1,14 +1,44 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T07:35:23.560Z",
+    "lastUpdated": "2026-12-23T07:53:32.143Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 30,
+    "pendingCount": 32,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "ifanr-cn-53316fcb50",
+      "rawTitle": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-23T07:43:20.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "最先进的 AI 可以只向少数人开放，但它带来的竞争压力，却正在向所有人开放。 昨天，OpenAI 通过 Voyager 计划推出 GPT-Ada，只向获邀的企业和研究机构开放。AMD 已经拿它试过复杂的芯片设计，Epic Games 也用上了它。至于我们，开了 ChatGPT Pro 也用不上。 社交媒体上 OpenAI 分享了众多由 GPT-Ada 实现的惊艳案例，这似乎就是一个无所不能的模型，芯片设计、内核优化、动画与游戏开发、机器人技术、实体工程、预测和软件工程，GPT-Ada 都能胜任，更不用说我们日常生活中各种需要 AI 的任务。 这个项目叫 Voyager，GPT-Ada 是这项计划的首个模型。航行者看着是和我们普通人关系不大，对我们没有什么影响。但假设今天我们之中就有一个人提前用上了 GPT-Ada，一个下午就能完成一篇深度报道、一条配套视频和一个交互式网页。 老板看到之后，觉得这个效率非常好，决定以后所有的报道都按照这个标准来做。但其他人并没有 GPT-Ada，这时候，我甚至不需要等到自己用上 GPT-Ada，就已经开始承受 GPT-Ada 带来的影响了。 说好的 10 倍速，谁先快了起来？ 周末的时候，硅谷投资人 Elad Gil 在 X 上发表了一篇引发广泛讨论的文章《2027 年，AI 将迎来十倍加速》，马斯克和李飞飞也参与了讨论。 具体来说，可能有 99% 的人使用 ChatGPT、Claude 提升日常效率，1% 利用智能体集群重组工作，改变行业，而只有 0.0001% 在前沿实验室工作，能提前使用未发布的模型，率先取得科研突破。 在他看来，未来 1% 的人将生活在一个指数级加速的世界里，另外 99% 的人依然以线性的速度前进。 但在更现实的生活里，这两拨人并没有生活在两个相互独立的世界里，他们会竞争同一份工作、争夺同一个客户、研究同一个科学问题。 按照 AI 发展的速度，也许用不了几个月，今天 GPT-Ada 展示的这些能力，就会出现在每个人的 ChatGPT 里。但市场并不会等到所有人都用上 GPT-Ada，再重新给一份工作定价。 那些用得上最先进 AI 的人，会开始决定整个社会的工作标准。我们可能还没有享受到 AI 带来的十倍生产力，就已经被要求交付十倍的工作成果了。 同一天，Claude Code 负责人 Boris Cherny 发表了一篇名为《我们正在进入软件奇点》（We are entering the software singularity）的长文。在文中，他宣告了一个新时代的降临：软件工程的「摩擦力」正在归零，构建软件的速度已经超过了人类规划的速度。 但就在这篇文章的评论区，除了表示同意，认为「只要你有雄心壮志，你就能实现任何你想做的事情」之外，还有更多人在说「这只是对你们这些在 Anthropic 工作，可以无限制使用模型，甚至使用所谓 Model 8 的人来说。」 越来越觉得这取决于你和 Anthropic，而不是我们其他人——除非我们改用那些不会阻碍我们抱负的模型。 就在今天，我在开发一个技术浏览器，而 Claude 拒绝为 CRISPR 之类的东西撰写面向普通人的简短定义。 随着 Opus 5.6 的发布，又是一次「震惊瘫坐」之外，网友们也开始疯狂吐槽 Opus 5.6 的限制使用政策，即便你花了"
+    },
+    {
+      "id": "qbitai-cn-0668375031",
+      "rawTitle": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "publishedAt": "2026-12-23T06:35:16.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
+    },
     {
       "id": "qbitai-cn-c6319e6400",
       "rawTitle": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
@@ -385,7 +415,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1315 赞，526 条评论）。"
+      "rawBody": "Hacker News 热议帖（1319 赞，527 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
@@ -553,40 +583,17 @@
     },
     {
       "id": "producthunt-ai-a75baf53ca",
-      "title": "MotionUIKit",
-      "originalTitle": "MotionUIKit",
-      "summary": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=produc",
-      "articleZh": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367133?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
+      "rawTitle": "MotionUIKit",
       "category": "new-tool",
       "region": "global",
       "sourceName": "Product Hunt AI",
       "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
       "url": "https://www.producthunt.com/products/motionuikit",
       "publishedAt": "2026-12-17T10:20:25.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
       "heatScore": 78,
       "tags": [
         "Product Hunt AI"
       ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Product Hunt AI"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      },
-      "rawTitle": "MotionUIKit",
       "lastAttempt": 1798010276512,
       "rawBody": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367133?app_id=339\">Link</a> </p>"
     },
