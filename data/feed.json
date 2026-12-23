@@ -1,11 +1,406 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T22:38:26.355Z",
+    "lastUpdated": "2026-12-23T03:56:48.906Z",
     "aiSummarized": true,
     "pipelineVersion": "2.0.0",
     "sourcesCount": 23
   },
   "items": [
+    {
+      "id": "ifanr-cn-928f0d31b7",
+      "title": "我用了一周ChatGPT手表版：AI让Apple Watch重获新生",
+      "originalTitle": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+      "summary": "OpenAI近日推出Apple Watch版ChatGPT及个人智能体Dot，实测表明它赋予了手腕更强的AI交互能力，但也面临国内生态接口支持受限的软肋。",
+      "articleZh": "随着watchOS不断朝着“去 App 化”演进，OpenAI于12月17日正式推出了Apple Watch版ChatGPT，将个人智能体Dot带到了方寸手腕之间。经过一周的实际佩戴体验，这款应用确实改变了用户与智能手表的交互方式，让Apple Watch真正成为了一台配置完整的AI随身终端。\n\n在功能体验上，Apple Watch天然具备麦克风、扬声器以及独立联网能力，结合Dot的语音听写和云端助手功能，用户无需摆出刻意姿势，即可通过自然对话来处理日程提醒、查阅信息或交代复杂的后续任务。得益于Gmail和Google日历等官方接口的支持，手表端和手机端基本没有落差，用户可以直接通过语音筛选邮件或安排日程。\n\n不过，这款应用在落地时也面临不少局限。由于苹果自家应用接口未完全打通，测试中手表端无法直接创建苹果“提醒事项”，且由于国区账号和本土化生态的限制，Dot在调用国内主流应用时显得有些水土不服，生态接口依然是第三方个人智能体的短板。\n\n好在官方接口并非唯一途径。通过在Mac端ChatGPT里开放本地电脑访问权限，用户可以实现手腕一句话直达本地文件与工作流。对于追求高效移动办公的用户而言，手表端Agent正在成为连接现实世界与数字终端的便捷桥梁。",
+      "keyPoints": [
+        "OpenAI推出Apple Watch版ChatGPT及个人智能体Dot，提供便捷的语音交互与待办处理体验。",
+        "Apple Watch凭借独立联网与优秀的麦克风收音，成为极其适合运行随身AI Agent的硬件终端。",
+        "手表端在Google等海外服务上表现出色，但受限于国内账号及生态接口，对本土应用支持较弱。",
+        "通过打通Mac端本地电脑访问权限，用户可以实现从手腕端直接联动本地文件与工作流。"
+      ],
+      "category": "new-tool",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-23T02:20:49.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "好评偏多",
+      "sentimentLevel": "positive",
+      "heatScore": 82,
+      "tags": [
+        "ChatGPT",
+        "Apple Watch",
+        "个人智能体",
+        "AI硬件"
+      ],
+      "feedback": {
+        "useCases": [
+          "通勤或双手忙碌时通过手表语音记录待办事项与设置提醒",
+          "在手表端通过对话快速查询并梳理Gmail邮箱的优先邮件",
+          "联动Mac端本地电脑文件处理日常拍摄或办公协作"
+        ],
+        "pros": [
+          "手表端收音效果优秀，无需刻意举起便可自然语音交互",
+          "完美衔接个人智能体Dot的上下文记忆与第三方服务调度"
+        ],
+        "cons": [
+          "国内生态与苹果原生应用（如提醒事项、日历）支持不足",
+          "第三方个人智能体在本土化应用场景下存在水土不服现象"
+        ]
+      }
+    },
+    {
+      "id": "ifanr-cn-6d496e1e18",
+      "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+      "originalTitle": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+      "summary": "前阵子，我们聊起赛豆科技 AIVA 的 ME7 时，专门提及了豆包上车给这台车带来的几个挺惊艳的小功能，其中就包括了可以帮你盯住股票，跌了就把车内氛围灯调成绿色。 这种功能除了让股民们血压升高之外，似乎算不上什么大作用。但实际上，这背后意味着豆包能够结合网络和车外信息，与车内底层",
+      "articleZh": "前阵子，我们聊起赛豆科技 AIVA 的 ME7 时，专门提及了豆包上车给这台车带来的几个挺惊艳的小功能，其中就包括了可以帮你盯住股票，跌了就把车内氛围灯调成绿色。 这种功能除了让股民们血压升高之外，似乎算不上什么大作用。但实际上，这背后意味着豆包能够结合网络和车外信息，与车内底层调用相结合，为你带来更加深度的定制化体验。 不过，前阵子露面展示的还只是冰山一角，而在 12 月 21 日的 AIVA 生命进化日技术发布会上，AVIA 为我们展示了更为详细的 ME7 信息，以及它身上的「豆包味儿」。 这款定位中大型纯电轿跑 SUV 的 AIVA ME7 也正式开启预订，预售价格区间 25 万—35 万元。首批展车将于本月底陆续抵达全国 17 座城市，2027 年 1 月展车和试驾车将覆盖全国 46 座城市。 从整场发布会的内容来看，ME7 也许是目前市面上 AI 植入最深、与整车结合最紧密的一台车。 豆包占领座舱 至少在汽车行业，打造一个产品通常来说是先有硬件，再有软件，而 AIVA 表示 ME7 采用「由内向外（Inside Out）」的设计思路——先想清楚人在车里怎么和 AI、和自己相处，再由舱内需求反推整车布局。 AIVA 总裁、产品经理李博在台上提到，日常用车里单人场景约占 70%，两人出行约占 90%，传统五座 SUV 的后排大多数时间其实空着。与其把空间全按满载五人平均分摊，ME7 选择把常年闲置的后排余量直接还给前排。 ME7 车身长宽高为 4999/1999/1616mm，轴距 3050mm。配合前排座椅 480mm 的长滑轨与后排坐垫电动翻折功能，ME7 能直接在前排腾出一个空间相当可观的自由活动区。此外，翻折后的后排区域还留出专属储物格。 既然座椅可以根据需求做移动，其他的座舱硬件是否也需要跟着匹配？于是 AIVA ME7 车内那块 17.3 英寸 120Hz 飞娱高刷屏可以支持 6 向自由调节。 实际上目前市面上也有一些屏幕支持滑移功能，但 ME7 这块屏幕的主要区别在于能够进行横向平移，以滑动到主驾或副驾上方，方便用户正向观看。 在你打游戏、看剧的同时，豆包也会跟你「一起看」，在 AIVA 的演示中，豆包可以做到为你提供游戏攻略和追剧导览，而如果你在车内睡着了，豆包也会将画面暂停，并相应调整空调温度风量等设定。 前排的交互由三块屏幕和一套灯光共同完成，而豆包是交互的核心。 圆形「豆包屏」专门负责眼神交流，用户说话停顿想词时会给出倾听表情。1.1 米长的全景天际屏承载「豆包闪念」，行车途中把 AI 提醒放在视野前方。 中控 AI 场景桌面不再固定堆放地图和音乐图标，而是根据所在城市、同行人和出行目的，由豆包生成任务卡。 体感层面的创新围着「感知」展开。ME7 搭载的 AI 微气候系统通过人体红外感知监测体表温度，夏天单边暴晒时会重点吹送暴晒一",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-23T01:31:55.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "ifanr-cn-691c4ec9a3",
+      "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
+      "originalTitle": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
+      "summary": "12 月 22 日，乐享科技旗下消费级具身智能品牌 Zeroth 元点机器人正式启动「瓦力领养计划」，推出获得《机器人总动员》官方正版授权的收藏级 IP 陪伴机器人——瓦力，这台机器人定价 12888 元，当下即发售。 瓦力宽 383mm、长 328mm、高 419mm，整机重量",
+      "articleZh": "12 月 22 日，乐享科技旗下消费级具身智能品牌 Zeroth 元点机器人正式启动「瓦力领养计划」，推出获得《机器人总动员》官方正版授权的收藏级 IP 陪伴机器人——瓦力，这台机器人定价 12888 元，当下即发售。 瓦力宽 383mm、长 328mm、高 419mm，整机重量达到 9.5kg，机身里塞进了 2D 激光雷达、广角相机、iToF 传感器和 13 个可动自由度。 元点在这个小方块里头塞入了不少配置，但瓦力并不是一个能「帮你做点什么」的机器人，甚至，瓦力连「人话」都不会直接开口讲。 2026 年具身智能行业的主流概念，仍在比赛谁能先让机器人进入实用领域，帮用户提升效率，但元点的瓦力机器人借由《机器人总动员》的 IP，想用「陪伴」来打开新的市场。 一台足够用心的「瓦力」，但不是传统家用机器人 你很难否认乐享科技的设计团队在还原度上花的心思。 乐享科技拿下了《机器人总动员》全系列角色的正版授权，不只是瓦力本人，电影里的伊娃、小强和阿莫也在版权清单之内。 瓦力机身上的做旧磨痕由合作工厂一笔一笔手工喷绘，脚下的履带没有省事做成一整条橡胶圈，而是一节一节拼装起来，胸前那块指示电量的 LED 段码屏按像素格复刻，扬声器里存着 100 多种迪士尼原版电子音效。 为了让静态形象真正活过来，团队在头、眉毛、眼睛、脖子、手臂和轮毂 6 组部位塞进了 13 个自由度，底部用轮毂电机驱动，上半身配合舵机执行细微动作。 瓦力不会做大开大合的体操表演，强项反而是歪头打量你、抬起眉毛、在房间里停下时微微晃动身体这类接近电影里的「呼吸感」。 还原度除了体现在机体上，也体现在语音交互的克制上。 市面上大多数打着「AI 陪伴」旗号的硬件，恨不得开机就能开始背百科全书，但元点选择了尊重瓦力「不说人话」的原版设定，在本体端只发原版「瓦语」，真想和它进行自然语言交流，需要把手机 App 当成「翻译器」来双向转译。 软件底座上，元点在端侧和云端自研了 Omni 多模态中枢、情感动力模型、VLA 和 VLN 四套模型。听上去复杂，但这些功能的核心目标只有一个，就是让瓦力能像一只性格稳定的宠物，或者说，更有生命感。 「情感动力模型」给它加了情绪惯性，不会像早年的电子玩具那样每次喊名字就机械转圈，元点的工程师们也表示，如果你连续逗它十几次，它反而会掉头不理人。 VLA 负责把肢体动作压在符合瓦力人设的幅度里，VLN 则让它不用死记预设坐标，能够边看边找目标，甚至带出门跟着散步。 瓦力在家里自己转悠时会以第一视角拍下「宝藏相册」「时光录像带」，再用第一人称口吻写进「瓦力手记」，把此刻的想法和心情展示在 App 里的「内心 OS」中。 配合 LV1 到 LV8 的养成阶段，元点希望瓦力可以随着时间逐渐深度融入到家庭生活中。 乐享科技创始人郭人杰曾任追觅中国区执行总裁，CTO 汤进举曾任科沃斯 CTO",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-23T01:13:19.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "hn-549904a29b",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary": "【Hacker News 工程师高赞评论】\n- Sounds like it became factually untrue when they started training their own models, not necessarily the training on ",
+      "articleZh": "【Hacker News 工程师高赞评论】\n- Sounds like it became factually untrue when they started training their own models, not necessarily the training on user data part. That said, I&#x27;d also want cloudflare to clarify that.\n- these things always are so weasel wordy. what do they do with customer data?\n- Pretty ingenious if they block crawlers but instead crawl everything themselves.\n- They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don&#x27;t train LLMs\" sentence just wasn&#x27;t true anymore. I&#x27;d be more curious about the RL fine tuning thing they launched with it that runs on AI Gateway traffic, I assume it&#x27;s only trained on your own traffic but would be nice if they actually said that.\n- https:&#x2F;&#x2F;blog.cloudflare.com&#x2F;autonomous-waf&#x2F; they just announced a new WAF powered by small models, it makes sense that network usage would feed into this.",
+      "keyPoints": [],
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "publishedAt": "2026-12-23T00:28:03Z",
+      "importance": 9,
+      "isHighlight": true,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 86,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Hacker News"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
+    },
+    {
+      "id": "ifanr-cn-0f87143cfe",
+      "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
+      "originalTitle": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
+      "summary": "星舰首次实现「一塔双捕」，两级全部被机械臂接住 Omdia：中国大陆第三季度 PC 出货量下降 9%，明年或再降 14% 黄仁勋在播客谈英伟达下一阶段：自己「百分之百回来了」 Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 韩国今年已有 70",
+      "articleZh": "星舰首次实现「一塔双捕」，两级全部被机械臂接住 Omdia：中国大陆第三季度 PC 出货量下降 9%，明年或再降 14% 黄仁勋在播客谈英伟达下一阶段：自己「百分之百回来了」 Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 小红书计划明年 1 月上线众筹功能 OpenAI 为开源维护者提供 6 个月 ChatGPT Pro 京东决定向追觅科技注资，知情人士称金额约 20 亿元 揖斐电称 AI 芯片封装基板产能已排到 2035 年 索尼撤回收购腾龙提案，腾龙将继续独立经营 领英联合创始人霍夫曼：大学生应该学会使用 AI REDMI Note 18 系列发布，国补价 1274.15 元起 小米 18T 标准版入网，不支持 n79 频段，有望首发天玑 8600 Grok Bot 接入 iMessage，可加入群聊并发起投票 小鹏 Robotaxi 向公众开放，广州天河和黄埔先行 Kimi K3.2 Flash 发布，支持百万上下文 Things 3.26 加入 MCP，ChatGPT 和 Claude 可操作待办事项 元点机器人发布 WALL·E 瓦力陪伴机器人，获迪士尼国内独家授权 IDC：第三季度全球手持智能相机出货量增长 55%，云台相机增速最高 黄龙岛推出「Token 自由岛」，登岛游客可领一年千问办公会员 《Michael》重拍第三幕后，狮门用 AI 重配前两幕 20 多个镜头对白 利亚姆·尼森：除非是外孙被绑架，否则不会拍《飓风营救 4》 星舰首次实现「一塔双捕」，两级全部被机械臂接住 据路透社报道，SpaceX 于今日凌晨完成星舰第 16 次试飞，首次在同一次轨道发射任务中，使用发射塔机械臂连续回收超重型助推器和星舰飞船两级火箭，实现轨道级运载火箭的完整回收。 此次任务中，编号为 B23 的超重型助推器在发射约 6 分半钟后，率先返回德州星舰基地，由 2 号发射塔的机械臂成功接住。约 22 个半小时后，完成约 14 圈地球飞行、部署 24 颗第三代星链卫星的星舰飞船 S43，也成功返回同一座发射塔。 这是 SpaceX 首次在同一次任务中同时接住火箭的两级，也是第三代（V3）超重型助推器首次实现塔捕。此前第 15 次试飞中，SpaceX 首次使用机械臂接住星舰飞船，但助推器因返航推进剂余量不足，最终转向墨西哥湾进行海上着陆。 马斯克随后在 X 上宣布，助推器和飞船状态良好，两者都将再次执行飞行任务。 此次任务还验证了星舰 V3 版本的在轨运行和返航能力。S43 在轨飞行约 21 小时，完成星链卫星部署后，通过一次约 10 秒的猛禽发动机点火离轨，随后穿越大气层，完成动力翻转并返回发射场。SpaceX 还在其中 3 颗星链卫星上安装了相机，用于拍摄飞船热盾，为",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-23T00:16:34.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "qbitai-cn-e161351a57",
+      "title": "Claude Code之父长文：软件奇点已至，AI让程序员只剩想象力",
+      "originalTitle": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "summary": "Anthropic团队负责人Boris Cherny发文指出软件工程正在经历“软件奇点”，AI生成代码比例逼近100%，传统软件开发正跨入提示词与智能体时代。",
+      "articleZh": "近日，Claude Code团队负责人Boris Cherny发表长文，抛出了“软件奇点”的终极预判。在各大科技巨头的代码库中，AI生成的新代码比例正在呈指数级飙升：在Google，这个数字在一年半内翻了三倍达到75%；而在Anthropic，自推出Claude Code以来，AI编写的代码比例已经逼近100%。Boris认为，奇点之后，机器不仅比人更懂代码，其将绝妙创意转化为软件的速度，也将彻底超越人类决定下一步该做什么的思考速度。\n\n回顾软件工程的发展史，Boris借用“摩擦力”概念将其划分为三个时代：从底层的机器代码和硬件交互，到高级语言大幅降低专业门槛，再到如今通过大语言模型与智能体用自然语言创造程序。在Anthropic，一名产品工程师如今的产出相当于几年前10到100名工程师的产出总和，且代码交付的速度在持续飙升的同时，缺陷率反而出现了显著下降。\n\n不过，这场变革也伴随着试错与挑战。Boris坦言，自己在3月份曾不小心推送过一个漏洞，导致Claude出现“遗忘”现象，甚至当时的Opus 4.6模型也没能及时捕获，直到十周后发布的4.7模型才将其解决。每一次失误都在推动开发团队将更多测试用例和修复流程实现自动化。\n\n随着编写代码的摩擦力不断下降，人类的武器库正迎来从“智能体管理智能体”的全新跨越。正如文章所言，AI时代的大门已经敞开，代码不再是限制人们创意的枷锁，而人类也将把更多精力投入到构思与想象力本身。",
+      "keyPoints": [
+        "Anthropic与Google等巨头的代码库中，AI生成代码比例大幅飙升，Anthropic已逼近100%。",
+        "软件工程的历史经历了高级语言、大模型与智能体等不同阶段，开发摩擦力实现历史性下降。",
+        "AI正在重塑工程师的工作流程，Anthropic内部许多工程师已不再手动编写与调试代码。",
+        "尽管AI大幅提升开发效率，但团队仍需通过不断迭代自动化方案来捕获和防范隐藏代码漏洞。"
+      ],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "publishedAt": "2026-12-23T00:07:51.000Z",
+      "importance": 9,
+      "isHighlight": true,
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
+      "heatScore": 82,
+      "tags": [
+        "Claude Code",
+        "软件奇点",
+        "AI编程",
+        "Anthropic"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "simon-willison-d9564597a0",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "originalTitle": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datase",
+      "articleZh": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p> Alex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p> <p>The video features these plugins, all created by Alex:</p> <ul> <li><a href=\"https://github.com/datasette/datasette-otel-viewer\">datasette-otel-viewer</a> for debugging traces locally</li> <li><a href=\"https://github.com/datasette/datasette-otel-otlp-exporter\">datasette-otel-otlp-exporter</a> for sending them to OTLP endpoints</li> <li><a href=\"https://github.com/datasette/datasette-otel-file-exporter\">datasette-otel-file-exporter</a> for exporting traces to JSON or Parquet, locally or in S3</li> </ul> <p><lite-youtube videoid=\"37mhB09h6E4\" js-api=\"js-api\" title=\"Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\" playlabe",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "publishedAt": "2026-12-22T23:58:27.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Simon Willison"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
+    },
+    {
+      "id": "simon-willison-c68a595181",
+      "title": "datasette-export-database 0.3a3",
+      "originalTitle": "datasette-export-database 0.3a3",
+      "summary": "Release: datasette-export-database 0.3a3 Simon Willison’s Weblog Newsletter Sponsored by: Coder &mdash; Build AI governance into your stack ",
+      "articleZh": "Release: datasette-export-database 0.3a3 Simon Willison’s Weblog Newsletter Sponsored by: Coder &mdash; Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 22nd December 2026 Release datasette-export-database 0.3a3 &mdash; Export a copy of a mutable SQLite database on demand Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8\nSpotted by Claude Opus 5.6 while I was integrating this plugin into another project.\nClaude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\nGPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\ndbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\nA web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\nThis is a beat by Simon Willison, posted on 22nd December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Simon Willison"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
+    },
+    {
+      "id": "simon-willison-113e52f7f0",
+      "title": "llm-anthropic 0.32",
+      "originalTitle": "llm-anthropic 0.32",
+      "summary": "Release: llm-anthropic 0.32 Simon Willison’s Weblog Newsletter Sponsored by: Coder &mdash; Build AI governance into your stack in 5 steps. C",
+      "articleZh": "Release: llm-anthropic 0.32 Simon Willison’s Weblog Newsletter Sponsored by: Coder &mdash; Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 22nd December 2026 Release llm-anthropic 0.32 &mdash; LLM access to models by Anthropic, including the Claude series Added models claude-opus-5.6 and claude-sonnet-5.6 #110\nClaude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\nGPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\ndbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\nA web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\nThis is a beat by Simon Willison, posted on 22nd December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Simon Willison"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
+    },
+    {
+      "id": "simon-willison-483bd3d725",
+      "title": "asgi-gzip 0.4",
+      "originalTitle": "asgi-gzip 0.4",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://git",
+      "articleZh": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p> <p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p> <p>Tags: <a href=\"https://simonwillison.net/tags/starlette\">starlette</a>, <a href=\"https://simonwillison.net/tags/gzip\">gzip</a>, <a href=\"https://simonwillison.net/tags/asgi\">asgi</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a></p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "publishedAt": "2026-12-22T23:49:26.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Simon Willison"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
+    },
+    {
+      "id": "yt-365d1a11f0",
+      "title": "OpenAI Gave Its New AI a Piano Lesson",
+      "originalTitle": "OpenAI Gave Its New AI a Piano Lesson",
+      "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future",
+      "articleZh": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+      "keyPoints": [],
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/SVLbVKZwFkc/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/SVLbVKZwFkc",
+      "publishedAt": "2026-12-22T23:08:38.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "theverge-ai-21babb00ff",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "originalTitle": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News ",
+      "articleZh": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nTech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.\nStevie Bonifield Close Stevie Bonifield News Writer Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Stevie Bonifield\nStevie Bonifield Close Stevie Bonifield Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Stevie Bonifield\nGrammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action law",
+      "keyPoints": [],
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "feedback": null
+    },
     {
       "id": "yt-ae4a347d2d",
       "title": "Anthropic Has Crossed the Line",
@@ -392,6 +787,40 @@
       "feedback": null
     },
     {
+      "id": "qbitai-cn-32f097ffb2",
+      "title": "伯克利数学系大瓜：教授用AI突袭博士生课题，引发学术圈震动",
+      "originalTitle": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "summary": "伯克利一数学博士生花一年多证明的课题，被同系教授带博士后用AI周末抢先完成并在arXiv发表，引发学术界对AI时代内卷与伦理的热议。",
+      "articleZh": "AI时代的学术内卷正在走向新极端。加州理工学院教授Lior Pachter近日曝光了一起伯克利数学系的巨大争议：一名四年级博士生Josie花费一年多时间研究的无环簇簇同调镜像对称性课题，被同系副教授Vivek Shende及其博士后利用ChatGPT Astra在大周末抢先完成，并且比博士生早19小时公开发布在arXiv上。\n\n事件起因于教授此前已知晓该学生的独立研究进展，但在10月中旬突然发邮件告知，称其博士后让AI证明了这一问题，并要求Josie证明自己取得了“非零进展”才能参与。面对学生的争取，教授不仅坦言如今任何人都能通过AI得到类似答案，甚至搬出了来自中国的科研竞争压力（如丘成桐在清华推动的大规模AI数学研究团队），直言在AI时代保留传统研究空间如同“为了省水而不洗澡”。\n\n尽管双方曾进行邮件交锋，最终该教授团队与博士生仍在两天内先后将论文挂上arXiv。颇具讽刺意味的是，为了赶上提交时间，原本坚持独立数学证明的Josie在后期也不得不借助AI来检查证明和编辑文本。\n\n这起事件迅速在学术圈引发群情激愤。它赤裸裸地暴露了生成式AI赋能科研所带来的公平性、署名权与师生伦理挑战，也让外界深切感受到AI正在重构传统科研的竞争法则。",
+      "keyPoints": [
+        "伯克利数学系博士生历时一年多研究的成果，遭同系教授团队利用AI在一周末内抢先完成并抢发。",
+        "涉事教授在邮件中直言AI时代研究加速，并拿中国科研团队的AI数学进展作为内卷理由。",
+        "事件引发学术圈广泛热议，凸显了AI时代科研伦理、成果归属及导师权力的巨大冲突。",
+        "原本坚持独立演算的当事博士生在后期也不得不借助AI辅助检查来应对激烈的竞争压力。"
+      ],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518871.html",
+      "publishedAt": "2026-12-22T14:06:26.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "褒贬不一",
+      "sentimentLevel": "neutral",
+      "heatScore": 82,
+      "tags": [
+        "学术内卷",
+        "数学研究",
+        "ChatGPT Astra",
+        "科研伦理"
+      ],
+      "feedback": null
+    },
+    {
       "id": "theverge-ai-4f1781f0cc",
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "originalTitle": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -414,6 +843,40 @@
       "heatScore": 78,
       "tags": [
         "The Verge AI"
+      ],
+      "feedback": null
+    },
+    {
+      "id": "qbitai-cn-85451de35d",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "originalTitle": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "summary": "Physical AI基础设施平台厘清智能发布Litchi World白皮书，推出面向机器人训练的多尺度物理仿真平台及编程智能体方案。",
+      "articleZh": "12月22日，Physical AI基础设施平台公司厘清智能正式发布Litchi World白皮书，推出面向机器人训练与评估的多尺度物理仿真平台。该平台引入编程智能体（Coding Agent）参与构建训练环境与扩展物理机制，结合人类观察反馈、真实测量校准以及真机试验检验，旨在解决机器人学习真实操作时面临的物理机制缺失与真机训练成本高昂等痛点。\n\n机器人学习复杂操作（如剥荔枝或拿稳物体）需要训练环境精准模拟果壳开裂、摩擦、滑移等物理变化。Litchi World通过沉淀不同任务背后的共用物理关系（如薄膜受力、软固体屈服），减少后续开发的重复工作。平台支持声、光、热、力的物理仿真，并分别构建了Pangea、Agora和Forge三类环境，覆盖城市导航、空间协作与精细操作等不同场景范围与精度需求。\n\n白皮书披露的75项任务测试显示，随着任务接入，需要新增物理机制的比例呈现下降趋势，验证了机制积累与复用的有效性。在匹配条件下，仿真训练后冻结的策略在真机测试中完成了多项高难度精细操作。\n\n按照规划，厘清智能未来将逐步发布并开源Litchi-Forge、Litchi-Agora和Litchi-Pangea等模块，持续推动物理模型与机器人本体的适配，将真实研发经验转化为可复用的行业基础。",
+      "keyPoints": [
+        "厘清智能发布Litchi World白皮书，打造面向机器人训练与评估的多尺度物理仿真平台。",
+        "引入编程智能体参与构建训练环境与扩展物理机制，有效降低真机反复试验的高昂成本。",
+        "平台涵盖Pangea、Agora和Forge三类环境，支持声光热力仿真并实现物理机制的跨任务复用。",
+        "多项真机测试验证了仿真策略的有效性，未来计划逐步开源相关模块适配更多机器人本体。"
+      ],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "publishedAt": "2026-12-22T12:54:47.000Z",
+      "importance": 7,
+      "isHighlight": false,
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
+      "heatScore": 82,
+      "tags": [
+        "具身智能",
+        "机器人仿真",
+        "厘清智能",
+        "物理AI"
       ],
       "feedback": null
     },
@@ -1737,6 +2200,42 @@
       "feedback": null
     },
     {
+      "id": "producthunt-ai-34fe779a1c",
+      "title": "Muse Network by Meta",
+      "originalTitle": "Muse Network by Meta",
+      "summary": "<p> Let your AI agent make plans with your friends' agents </p> <p> <a href=\"https://www.producthunt.com/products/muse-by-meta?utm_campaign=",
+      "articleZh": "<p> Let your AI agent make plans with your friends' agents </p> <p> <a href=\"https://www.producthunt.com/products/muse-by-meta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375483?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "publishedAt": "2026-12-21T21:04:54.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
+    },
+    {
       "id": "yt-290b4a4820",
       "title": "博主抢先体验 Claude Opus 5.6 感到困惑",
       "originalTitle": "I Got Early Access to Opus 5.6… and I’m Confused",
@@ -2347,6 +2846,42 @@
         "科技伦理"
       ],
       "feedback": null
+    },
+    {
+      "id": "producthunt-ai-f6f0b21aa3",
+      "title": "GPT-Ada",
+      "originalTitle": "GPT-Ada",
+      "summary": "<p> OpenAI's new frontier model for chips, code and robots </p> <p> <a href=\"https://www.producthunt.com/products/openai?utm_campaign=produc",
+      "articleZh": "<p> OpenAI's new frontier model for chips, code and robots </p> <p> <a href=\"https://www.producthunt.com/products/openai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374917?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/openai",
+      "publishedAt": "2026-12-21T14:55:25.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      }
     },
     {
       "id": "producthunt-ai-69d276b38b",
@@ -3533,6 +4068,43 @@
         "cons": [
           "超长上下文跑满时 KV Cache 仍吃内存，需要合理控制并发数",
           "极复杂数学与硬核算法推理仍需调用云端 Qwen4-Max 或闭源旗舰"
+        ]
+      }
+    },
+    {
+      "id": "hn-3f686ec94b",
+      "title": "Muse Glimmer 1.5",
+      "originalTitle": "Muse Glimmer 1.5",
+      "summary": "【原文内容】\nMuse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, b",
+      "articleZh": "【原文内容】\nMuse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, built to run on supported GPUs and compatible Macs.\nBuilt for always-on agents Reliable tool calling, persistent state across restarts and self-managed memory keep your agents working reliably through hours-long sessions.\nMuse Glimmer 1.5 can analyze what&#x27;s on screen and use connected tools to take action. It can use apps, read documents and pull out what matters, all on your own machine.\nDownload the weights under Apache 2.0, then fine-tune, quantize and deploy anywhere, from a supported GPU to a compatible Mac.\nIntroducing Muse Glimmer 1.5\nIntroducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that delivers best-in-class, agentic and coding performance on a Mac or PC with a single consumer GPU\nMuse Glimmer 1.5 benchmarks\nCookbooks and quickstarts\nGet the most out of Muse Glimmer by using the correct chat template and following these prompting best practices.\nRun on smaller hardware by reducing the precision of model weights.\nSpeed up inference by using a smaller, faster draft model to propose candidate tokens",
+      "keyPoints": [],
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://news.ycombinator.com/item?id=50957517",
+      "publishedAt": "2026-12-18T21:24:54Z",
+      "importance": 10,
+      "isHighlight": true,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Hacker News"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
         ]
       }
     },
