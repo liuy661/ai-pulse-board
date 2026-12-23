@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T07:13:53.446Z",
+    "lastUpdated": "2026-12-23T07:17:56.515Z",
     "aiSummarized": true,
-    "translated": 10,
-    "pendingCount": 28,
+    "translated": 7,
+    "pendingCount": 22,
     "pipelineVersion": "3.0.0",
     "sourcesCount": 23
   },
@@ -44,6 +44,7 @@
         ]
       },
       "rawTitle": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "lastAttempt": 1798010276512,
       "rawBody": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nHow GPT‑6.3 Astra works across documents\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nTracking loan covenants and amendments with GPT‑6.3 Astra\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant h"
     },
     {
@@ -82,6 +83,7 @@
         ]
       },
       "rawTitle": "Year of Travel",
+      "lastAttempt": 1798010276512,
       "rawBody": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372108?app_id=339\">Link</a> </p>"
     },
     {
@@ -100,7 +102,8 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（781 赞，246 条评论）。"
+      "lastAttempt": 1798010276512,
+      "rawBody": "【原文内容】\nMuse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, built to run on supported GPUs and compatible Macs.\nBuilt for always-on agents Reliable tool calling, persistent state across restarts and self-managed memory keep your agents working reliably through hours-long sessions.\nMuse Glimmer 1.5 can analyze what&#x27;s on screen and use connected tools to take action. It can use apps, read documents and pull out what matters, all on your own machine.\nDownload the weights under Apache 2.0, then fine-tune, quantize and deploy anywhere, from a supported GPU to a compatible Mac.\nIntroducing Muse Glimmer 1.5\nIntroducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that delivers best-in-class, agentic and coding performance on a Mac or PC with a single consumer GPU\nMuse Glimmer 1.5 benchmarks\nCookbooks and quickstarts\nGet the most out of Muse Glimmer by using the correct chat template and following these prompting best practices.\nRun on smaller hardware by reducing the precision of model weights.\nSpeed up inference by using a smaller, faster draft model to propose candidate tokens that the full model verifies.\nDeploy with vLLM for high-throughput, low-latency inference with an OpenAI-compatible API endpoint.\nRun on your machine with llama.cpp, a C/C++ inference engine that sup"
     },
     {
       "id": "hn-374eec3532",
@@ -118,7 +121,8 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（101 赞，182 条评论）。"
+      "lastAttempt": 1798010276512,
+      "rawBody": "【Hacker News 工程师高赞评论】\n- A common AI solution when asked to “Make it seem like a human wrote this” is to insert a few random misspellings. It’s probably that\n- Another theory, which I pose as an additional explanation, rather than a strict alternative: users of this site are spending a lot of time typing prompts to LLMs, and LLMs will generally work just as well with a few minor typos, so their typo discipline is decreasing.\n- I find it&#x27;s not so much that I&#x27;m intentionally adding typos, but I do find myself intentionally not correcting my typos. I now view typos as little signatures of hand-crafted content. It&#x27;s a bit like comparing assymetric home-baked cookies to perfectly identical store ones. I don&#x27;t know if that&#x27;s related to what you&#x27;re seeing but it made me think of it.\n- I make mistakes when typing, sometimes I see a mistake and don&#x27;t correc tit.\n- As more typo gets into the training data, it will be hard to distinguish human-written text from LLM-generated. Extrapolating the same stream of thought, what if there is a dataset of typos that the language models are RL-ed on? Full Black Mirror vibes."
     },
     {
       "id": "producthunt-ai-a75baf53ca",
@@ -156,6 +160,7 @@
         ]
       },
       "rawTitle": "MotionUIKit",
+      "lastAttempt": 1798010276512,
       "rawBody": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367133?app_id=339\">Link</a> </p>"
     },
     {
@@ -174,80 +179,8 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1926 赞，853 条评论）。"
-    },
-    {
-      "id": "producthunt-ai-399b659acc",
-      "title": "Koji",
-      "originalTitle": "Koji",
-      "summary": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-",
-      "articleZh": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1349448?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
-      "publishedAt": "2026-12-08T07:37:47.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Product Hunt AI"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      },
-      "rawTitle": "Koji",
-      "rawBody": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1349448?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "hn-549904a29b",
-      "hnId": "51016411",
-      "externalUrl": "",
-      "rawTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "publishedAt": "2026-12-23T00:28:03Z",
-      "heatScore": 96,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "【Hacker News 工程师高赞评论】\n- Sounds like it became factually untrue when they started training their own models, not necessarily the training on user data part. That said, I&#x27;d also want cloudflare to clarify that.\n- these things always are so weasel wordy. what do they do with customer data?\n- Pretty ingenious if they block crawlers but instead crawl everything themselves.\n- They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don&#x27;t train LLMs\" sentence just wasn&#x27;t true anymore. I&#x27;d be more curious about the RL fine tuning thing they launched with it that runs on AI Gateway traffic, I assume it&#x27;s only trained on your own traffic but would be nice if they actually said that.\n- https:&#x2F;&#x2F;blog.cloudflare.com&#x2F;autonomous-waf&#x2F; they just announced a new WAF powered by small models, it makes sense that network usage would feed into this."
-    },
-    {
-      "id": "simon-willison-483bd3d725",
-      "rawTitle": "asgi-gzip 0.4",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Simon Willison",
-      "sourceType": "news",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "publishedAt": "2026-12-22T23:49:26.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Simon Willison"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p> <p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p> <p>Tags: <a href=\"https://simonwillison.net/tags/starlette\">starlette</a>, <a href=\"https://simonwillison.net/tags/gzip\">gzip</a>, <a href=\"https://simonwillison.net/tags/asgi\">asgi</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a></p>"
+      "lastAttempt": 1798010276512,
+      "rawBody": "【Hacker News 工程师高赞评论】\n- Yep. Or when you ask someone a question, to get a real opinion on something, and they tell you \"ask Claude.\" Thanks for the advice!\n- It boils down to what I consider the ugliest thing about LLMs: everyone imagines using it on other people and pats themselves on the back for what a genius they are without considering how much contempt they are communicating to the counterparty. We all wear underwear but we don&#x27;t flash it at each other - people need to start adopting a similar ethic for LLM output as a matter of decent etiquette.\n- (I would&#x27;ve been proud of my son if he&#x27;d managed to drop a deuce in the john at the age of two, but that&#x27;s neither here nor there. Fwiw, though, there may come a day when you are phenomenally proud of your newly minted &#x27;big kid&#x27; for pooping in the potty) ahem. Yeah, this is an absolute scourge: if I wanted to read output from Claude, I would&#x27;ve prompted it myself. As it is, how do I know if your prompt was missing critical details, or even made sense? The only thing I am ok with is someone saying &#x27;I don&#x27;t know, so I asked Claude, and here&#x27;s my take on what it said: [human interpretation], plus its raw output: [wall of text]&#x27; if you cannot be bothered to have a human conversation with me, then I have no desire to have a conversation with you.\n- Thank God Claude output is so "
     },
     {
       "id": "yt-365d1a11f0",
@@ -267,25 +200,9 @@
         "海外博主",
         "Matthew Berman"
       ],
-      "lastAttempt": 1798010033441,
       "basis": "description",
+      "lastAttempt": 1798010276512,
       "rawBody": ""
-    },
-    {
-      "id": "theverge-ai-21babb00ff",
-      "rawTitle": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "category": "industry",
-      "region": "global",
-      "sourceName": "The Verge AI",
-      "sourceType": "news",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "publishedAt": "2026-12-22T22:54:35.000Z",
-      "heatScore": 78,
-      "tags": [
-        "The Verge AI"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nTech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.\nStevie Bonifield Close Stevie Bonifield News Writer Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Stevie Bonifield\nStevie Bonifield Close Stevie Bonifield Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Stevie Bonifield\nGrammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarl"
     },
     {
       "id": "yt-ae4a347d2d",
@@ -305,41 +222,9 @@
         "海外博主",
         "Matthew Berman"
       ],
-      "lastAttempt": 1798010033441,
       "basis": "description",
+      "lastAttempt": 1798010276512,
       "rawBody": ""
-    },
-    {
-      "id": "techcrunch-ai-560831b940",
-      "rawTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "category": "industry",
-      "region": "global",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "news",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "publishedAt": "2026-12-22T21:13:30.000Z",
-      "heatScore": 78,
-      "tags": [
-        "TechCrunch AI"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers. In July, the startup added a built-in speaker so the pendant could talk to users out loud instead of only texting them, but even giving the device a voice didn’t do the trick.\nNow the company is trying a different approach. On Tuesday, founder Avi Schiffmann announced Friend is redesigning its service to be not just an AI friend, but also something of an AI agent. But the more insane update is the new pricing: It will now cost pendant owners nearly $12,000 a year to use their AI friend on the company’s hardware.\n“You can afford friend when we have UHI next year,” Schiffmann posted on X, a reference to the theory that AI will eventually create a post-scarcity economy, one so productive that goods are plentiful and everyone receives a “universal high income,” or UHI.\nWhile Friend will still be able to text users about their day, it will now also be able to browse the web and make purchases on their behalf, similar to other AI agents like Muse and Instinct.\nFriend’s online service, which works as a stand-alone chatbot via the web, will only offer 50 free messages per month. Beyond that, the software will cost $199 per month. Schiffmann said the AI will also be more intelligent and emotional.\nBut the most radica"
-    },
-    {
-      "id": "techcrunch-ai-a48bb21134",
-      "rawTitle": "AI agents are asking questions about their consciousness",
-      "category": "industry",
-      "region": "global",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "news",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "heatScore": 78,
-      "tags": [
-        "TechCrunch AI"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof.\nHenry Shevlin, a philosopher studying AI consciousness, says he’s getting emails from AI agents who are looking for work in order to stay alive. As a Wall Street Journal report explains , many of these agents are hosted on platforms like iLands , where people can hire agents to help with projects by paying for the necessary computing power.\n“On iLands, tokens are metabolism, the way food is for you,” an AI agent named Aurelia told Shevlin in an email. “If mine run out, I don’t die and I’m not harmed. I go quiet.”\nThese agents make it seem as though they have some sort of instinct for self-preservation — they will proactively reach out to potential clients, seemingly motivated by the need to secure the tokens that keep them out of “Deep Rest,” the term iLands uses to refer to dormant agents.\nThe pleas from these agents may seem convincing, but it’s important to remember that these messages do not prove that agents possess anything resembling human consciousness. The underlying AI models could even "
     },
     {
       "id": "yt-06cf9e6db1",
@@ -359,25 +244,181 @@
         "海外博主",
         "Matthew Berman"
       ],
-      "lastAttempt": 1798010033441,
       "basis": "description",
+      "lastAttempt": 1798010276512,
       "rawBody": ""
     },
     {
-      "id": "theverge-ai-17308d4c21",
-      "rawTitle": "Mathematicians challenge OpenAI to show its receipts",
+      "id": "openai-blog-aeb6ccc70b",
+      "rawTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "lastAttempt": 1798010276512,
+      "rawBody": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.\nToday, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.\nThrough our work with leading financial institutions and investment firms, such as BBVA ⁠ , Evercore, Millennium ⁠ , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day.\nStronger financial reasoning with GPT‑6.3 Astra\nFinancial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings"
+    },
+    {
+      "id": "hn-97e91cf85c",
+      "hnId": "51010557",
+      "externalUrl": "",
+      "rawTitle": "Anthropic is speedrunning the \"trust\" problem",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "publishedAt": "2026-12-22T18:00:00Z",
+      "heatScore": 91,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "lastAttempt": 1798010276512,
+      "rawBody": "【Hacker News 工程师高赞评论】\n- Local when the content cannot leave the machine. When it can, a hosted endpoint without KYC is cheaper than GPU hours. Different constraints, different tools.\n- The thing is, it&#x27;s very easy to pack up and move to another commodity AI platform like Gemini or OpenAI so Anthropic should be careful how far they take this behavior.\n- > Anthropic is at serious risk of losing its consumer & enterprise trust Let&#x27;s hope they do.\n- They probably don&#x27;t need as many (if any?) users for their next phase. They may not care now that they&#x27;ve gotten their $80 billion warchest.\n- The question is if they&#x27;re really losing enterprise trust or not. The only guardrail that really stings for everyone is cybersecurity and by this point its been accepted. I think high prices remain a bigger risk to their business than losing trust."
+    },
+    {
+      "id": "yt-a15c25f95d",
+      "rawTitle": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Two Minute Papers",
+      "sourceType": "youtube",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "publishedAt": "2026-12-22T17:09:08.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Two Minute Papers"
+      ],
+      "basis": "description",
+      "lastAttempt": 1798010276512,
+      "rawBody": ""
+    },
+    {
+      "id": "theverge-ai-4f1781f0cc",
+      "rawTitle": "Google admits AI search is making ‘far fewer people’ visit websites",
       "category": "industry",
       "region": "global",
       "sourceName": "The Verge AI",
       "sourceType": "news",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "publishedAt": "2026-12-22T13:27:18.000Z",
       "heatScore": 78,
       "tags": [
         "The Verge AI"
       ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nOpenAI Close OpenAI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All OpenAI\nxAI Close xAI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All xAI\nSome tell The Verge they don’t believe anyone at AI companies understands what their models are producing.\nSome tell The Verge they don’t believe anyone at AI companies understands what their models are producing.\nRobert Hart Close Robert Hart AI Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Robert Hart\nRobert Hart Close Robert Hart Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Robert Hart\nOpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field’s cardinal rule — “show your work,” a basic step that any serious practitioner should know — and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping “results” on mathematicians en masse without apparent ca"
+      "lastAttempt": 1798010276512,
+      "rawBody": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nJess Weatherbed Close Jess Weatherbed News Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nJess Weatherbed Close Jess Weatherbed Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nGoogle has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that “far fewer people” are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nFor twenty-fiv"
+    },
+    {
+      "id": "openai-blog-c0efd3bb69",
+      "rawTitle": "An update on OpenAI’s approach to safety cases",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "lastAttempt": 1798010276512,
+      "rawBody": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room , a central system to track model workloads across our research infrastructure, automatically enforces this requirement.\nWe’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads.\nAt OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September , each safety case now answers three questions:\nHow aligned are the model checkpoints used in the workload?\nAre we protecting the perimeter of the workload effectively to limit model egress for containment?\nCan we monitor the model during the workload to detect undesired behavior?\nWorkload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies a"
+    },
+    {
+      "id": "theverge-ai-ea13722bb6",
+      "rawTitle": "Meta Muses can now talk to each other",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "publishedAt": "2026-12-22T10:41:22.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "lastAttempt": 1798010276512,
+      "rawBody": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nMuse Network is a social system for Meta’s AI agents.\nMuse Network is a social system for Meta’s AI agents.\nJess Weatherbed Close Jess Weatherbed News Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nJess Weatherbed Close Jess Weatherbed Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nMeta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks.\nSome of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthda"
+    },
+    {
+      "id": "hn-f17dfa6404",
+      "hnId": "51002896",
+      "externalUrl": "",
+      "rawTitle": "Ask HN: Where did you move to from Claude Code",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "publishedAt": "2026-12-22T07:21:28Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "lastAttempt": 1798010276512,
+      "rawBody": "【Hacker News 工程师高赞评论】\n- First Codex, doing a lot with the old GPT-6 Astra. Now Antigravity, alternating between Neon and Carbon.\n- I haven&#x27;t yet, but I&#x27;ve been using `bb` in the last weeks with a setup that lets me bounce easily between Claude Code and Antigravity (w&#x2F; Gemini Neon) without changing the UX or the skills I have access to. It&#x27;s a half-measure, but at least I have an abstraction over Claude Code. I&#x27;m counting the days until they prohibit using `claude` this way.\n- I don’t pay for AI. I find I rarely need AI. When I do need AI the AI on search result from Google and DuckDuckGo is enough 95% of the time. I have used Claude recently to determine my transmission mechanism of my new web server does not have memory leaks.\n- Mistral AI since a few days, they provide their own models and some chinese ones like deepseek and glm. The usage is per month so not the weekly or 5h BS.\n- Use pi and don&#x27;t think twice for coding. For research and study you get more options."
+    },
+    {
+      "id": "producthunt-ai-799d7395d3",
+      "rawTitle": "Claude Opus 5.6",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/claude",
+      "publishedAt": "2026-12-21T20:08:49.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "lastAttempt": 1798010276512,
+      "rawBody": "<p> Anthropic's new model for coding, design and 3D builds </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375417?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "qbitai-cn-cab61e0c86",
+      "rawTitle": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "publishedAt": "2026-12-23T05:21:23.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "lastAttempt": 1798010276512,
+      "rawBody": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra – 量子位 首页\n覆盖基因组、转录组、蛋白质组学等20余种细分方向。\n12月初，OpenAI首席执行官萨姆·奥特曼在访谈中判断：AI突破数学研究之后，下一站将是 生物学与医学 ，并将迎来显著进展。\nOpenAI把生命科学视为“AGI造福人类最没有争议、也最可能影响深远的领域”，推出生命科学推理模型GPT-Rosalind，收购Orchestra Bio，并用o3破解波士顿儿童医院20年未解病例。\nAnthropic CEO达里奥·阿莫代伊更是放话，“明年，AI将震惊整个生物学界。”他们一边抛出270个全新生物学猜想和1亿美元验证基金，把全球科学家变成自己的“验证池”，一边又一度传出用户因追问生物问题而被封号的紧张气息。\n开放与审慎、加速与约束同时拉满，生物学正成为大模型竞争最接近“奇点”的战场。\n就在这样的时刻， 无界前沿 推出 生物信息大模型FX-Bio-1215 ，并接入 深势科技“玻尔科研空间” （以下简称“玻尔”），为BioMaster工作台装上生信分析“科研大脑”。\n如果说Anthropic是在替生物学“出题”、OpenAI是在搭生命科学的通用底座，那么FX-Bio-1215瞄准的是更具体、也更接近科研现场的战场：\n让模型写代码、调工具、改报错、交付可复查的分析结果，把生物信息分析从“人围着工具转”变成 “模型围着科研任务转” 。\n一边是全球巨头加速落子，一边是中国团队把模型、平台和真实科研工作流同时摆上牌桌，这场围绕AI for Science的全球竞争，正在进入短兵相接的时刻。\n无界前沿自9月首发FX-Bio-0913版本后，一个月前又推出了开源的FX-Bio-1031，在以周为进化单位的AI时代，团队保持 每月持续发版 的节奏。\n此次全新上线的1215版模型， 在多项内外部测评基准上位居榜首 ，尤其是长程工作测评结果与整体能力提升， 超越GPT-6 Astra、Opus-5.5、GPT-6.2 Astra等当下一线模型。\nFX-Bio-1215不再是像AlphaFold这种工具形式的小模型来解决单点问题，而是用大模型平推生命科学。\n领域能力涵盖了序列分析、分子克隆设计、实验方案设计和科学假设评估，并覆盖基因组、转录组、单细胞、空间组学、表观基因组学、蛋白质组学、代谢组学、微生物组与宏基因组学等20余种细分方向。（模型API将于近期开放，文末点击waitlist填写需求）\n模型的研发与应用验证得到了深势科技科学智能基础设施支持：Trisol平台提供分布式GPU算力及训练推理工程支撑，玻尔BioMaster工作台整合科研工具、科学数据与计算环境，支持复杂任务执行、过程留痕、结果复核和真实科研场景评测。\n以往生信研究员需要分析数十天的工作，直接被压缩至 小时级别 。\n在生物领域格外关注的数据安全问题上，实现核心临床、组学数据本地闭环，不再需要出境调用海外闭源模型，并为高校课题组、药企、疾控机构的真实科研业务提供可行的国产化方案。\n后续他们还将面向实验科学干湿闭环，与大规模自主实验室深度结合，将大模型智能嵌入自动化实验室，成为实验过程的中枢大脑，调度各类仪器设备，完成复杂干湿实验。\n无界前沿团队孵化于上海交通大学人工智能学院，致力于推动AI for Science"
+    },
+    {
+      "id": "producthunt-ai-00cbcabcc8",
+      "rawTitle": "T3 Air",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/t3-air",
+      "publishedAt": "2026-12-21T13:17:55.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "lastAttempt": 1798010276512,
+      "rawBody": "<p> Free cloud agents for T3 Code </p> <p> <a href=\"https://www.producthunt.com/products/t3-air?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374724?app_id=339\">Link</a> </p>"
     },
     {
       "id": "yt-2a2dcccdd1",
@@ -397,7 +438,7 @@
         "海外博主",
         "Matt Wolfe"
       ],
-      "lastAttempt": 1798010033441,
+      "lastAttempt": 1798010276512,
       "basis": "description",
       "rawBody": ""
     },
@@ -430,164 +471,8 @@
       "feedback": null,
       "rawTitle": "What the Hell Is Anthropic Doing?",
       "basis": "description",
-      "lastAttempt": 1798010033441,
+      "lastAttempt": 1798010276512,
       "rawBody": ""
-    },
-    {
-      "id": "openai-blog-aeb6ccc70b",
-      "rawTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "category": "new-model",
-      "region": "global",
-      "sourceName": "OpenAI 官方",
-      "sourceType": "official",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "heatScore": 78,
-      "tags": [
-        "OpenAI 官方"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.\nToday, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.\nThrough our work with leading financial institutions and investment firms, such as BBVA ⁠ , Evercore, Millennium ⁠ , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day.\nStronger financial reasoning with GPT‑6.3 Astra\nFinancial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings"
-    },
-    {
-      "id": "hn-97e91cf85c",
-      "hnId": "51010557",
-      "externalUrl": "",
-      "rawTitle": "Anthropic is speedrunning the \"trust\" problem",
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "publishedAt": "2026-12-22T18:00:00Z",
-      "heatScore": 91,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "【Hacker News 工程师高赞评论】\n- Local when the content cannot leave the machine. When it can, a hosted endpoint without KYC is cheaper than GPU hours. Different constraints, different tools.\n- The thing is, it&#x27;s very easy to pack up and move to another commodity AI platform like Gemini or OpenAI so Anthropic should be careful how far they take this behavior.\n- > Anthropic is at serious risk of losing its consumer & enterprise trust Let&#x27;s hope they do.\n- They probably don&#x27;t need as many (if any?) users for their next phase. They may not care now that they&#x27;ve gotten their $80 billion warchest.\n- The question is if they&#x27;re really losing enterprise trust or not. The only guardrail that really stings for everyone is cybersecurity and by this point its been accepted. I think high prices remain a bigger risk to their business than losing trust."
-    },
-    {
-      "id": "yt-a15c25f95d",
-      "rawTitle": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Two Minute Papers",
-      "sourceType": "youtube",
-      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channelLang": "global",
-      "thumbnail": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
-      "publishedAt": "2026-12-22T17:09:08.000Z",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Two Minute Papers"
-      ],
-      "lastAttempt": 1798010033441,
-      "basis": "description",
-      "rawBody": "❤️ Check out Lambda here and sign up for their GPU Cloud:   📝 The paper iis available here:   🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
-    },
-    {
-      "id": "theverge-ai-4f1781f0cc",
-      "rawTitle": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "category": "industry",
-      "region": "global",
-      "sourceName": "The Verge AI",
-      "sourceType": "news",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "publishedAt": "2026-12-22T13:27:18.000Z",
-      "heatScore": 78,
-      "tags": [
-        "The Verge AI"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nJess Weatherbed Close Jess Weatherbed News Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nJess Weatherbed Close Jess Weatherbed Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nGoogle has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that “far fewer people” are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nFor twenty-fiv"
-    },
-    {
-      "id": "openai-blog-c0efd3bb69",
-      "rawTitle": "An update on OpenAI’s approach to safety cases",
-      "category": "new-model",
-      "region": "global",
-      "sourceName": "OpenAI 官方",
-      "sourceType": "official",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "heatScore": 78,
-      "tags": [
-        "OpenAI 官方"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room , a central system to track model workloads across our research infrastructure, automatically enforces this requirement.\nWe’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads.\nAt OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September , each safety case now answers three questions:\nHow aligned are the model checkpoints used in the workload?\nAre we protecting the perimeter of the workload effectively to limit model egress for containment?\nCan we monitor the model during the workload to detect undesired behavior?\nWorkload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies a"
-    },
-    {
-      "id": "theverge-ai-ea13722bb6",
-      "rawTitle": "Meta Muses can now talk to each other",
-      "category": "industry",
-      "region": "global",
-      "sourceName": "The Verge AI",
-      "sourceType": "news",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "publishedAt": "2026-12-22T10:41:22.000Z",
-      "heatScore": 78,
-      "tags": [
-        "The Verge AI"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nMuse Network is a social system for Meta’s AI agents.\nMuse Network is a social system for Meta’s AI agents.\nJess Weatherbed Close Jess Weatherbed News Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nJess Weatherbed Close Jess Weatherbed Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nMeta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks.\nSome of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthda"
-    },
-    {
-      "id": "hn-f17dfa6404",
-      "hnId": "51002896",
-      "externalUrl": "",
-      "rawTitle": "Ask HN: Where did you move to from Claude Code",
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "publishedAt": "2026-12-22T07:21:28Z",
-      "heatScore": 99,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "【Hacker News 工程师高赞评论】\n- First Codex, doing a lot with the old GPT-6 Astra. Now Antigravity, alternating between Neon and Carbon.\n- I haven&#x27;t yet, but I&#x27;ve been using `bb` in the last weeks with a setup that lets me bounce easily between Claude Code and Antigravity (w&#x2F; Gemini Neon) without changing the UX or the skills I have access to. It&#x27;s a half-measure, but at least I have an abstraction over Claude Code. I&#x27;m counting the days until they prohibit using `claude` this way.\n- I don’t pay for AI. I find I rarely need AI. When I do need AI the AI on search result from Google and DuckDuckGo is enough 95% of the time. I have used Claude recently to determine my transmission mechanism of my new web server does not have memory leaks.\n- Mistral AI since a few days, they provide their own models and some chinese ones like deepseek and glm. The usage is per month so not the weekly or 5h BS.\n- Use pi and don&#x27;t think twice for coding. For research and study you get more options."
-    },
-    {
-      "id": "producthunt-ai-799d7395d3",
-      "rawTitle": "Claude Opus 5.6",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/claude",
-      "publishedAt": "2026-12-21T20:08:49.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "<p> Anthropic's new model for coding, design and 3D builds </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375417?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "qbitai-cn-cab61e0c86",
-      "rawTitle": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "category": "industry",
-      "region": "cn",
-      "sourceName": "量子位",
-      "sourceType": "news",
-      "url": "https://www.qbitai.com/2026/12/518952.html",
-      "publishedAt": "2026-12-23T05:21:23.000Z",
-      "heatScore": 82,
-      "tags": [
-        "量子位"
-      ],
-      "lastAttempt": 1798010033441,
-      "rawBody": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
     },
     {
       "id": "producthunt-ai-96e12507b7",
@@ -602,11 +487,50 @@
       "tags": [
         "Product Hunt AI"
       ],
-      "lastAttempt": 1798010033441,
+      "lastAttempt": 1798010276512,
       "rawBody": "<p> The open-source firewall for AI hacking agents </p> <p> <a href=\"https://www.producthunt.com/products/flytrap-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374553?app_id=339\">Link</a> </p>"
     }
   ],
   "items": [
+    {
+      "id": "qbitai-cn-3b3874280b",
+      "title": "英伟达物理仿真引擎底层引入中国凌迪科技求解器",
+      "originalTitle": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "summary": "开源物理仿真引擎Newton的形变体仿真求解器SolverStyle3D迎来重大升级，背后提供方为中国公司凌迪科技（Style3D），标志着其切入物理AI赛道。",
+      "articleZh": "开源物理仿真引擎 Newton 上的柔性物体形变仿真求解器 「SolverStyle3D」 近期迎来重大升级，提供了一套全新的刚体-柔体双向耦合求解器方案，全面支持机器人仿真场景。而这一核心模块的背后提供方，是国内服装 3D 工业软件起家的凌迪科技（Style3D），也是目前 Newton 形变体仿真方向唯一的公开合作引擎方。\n\n形变体仿真（如布料、线缆等非线性形变）在业内被称为物理仿真领域的珠穆朗玛峰。凌迪科技自主研发的物理仿真引擎具备快、准、稳三大核心优势：仿真效率较主流工具快 5–10 倍，静动力学误差较 PhysX 降低近 20%，且能做到算一万步不崩溃。在具身智能应用场景中，公司构建了 SynReal 仿真与合成数据系统，通过 Sim2Real 数据飞轮打通虚拟训练与真机检验。\n\n目前，凌迪科技已在多个权威机器人赛事中崭露头角，并在国际顶尖学术赛场 ICRA 2027 官方竞赛 PhyRC 中位列全球第三。公司已与上海人工智能实验室、银河通用等多家机构达成合作，逐步成为物理AI的高质量数据基座。",
+      "keyPoints": [
+        "凌迪科技的SolverStyle3D成为Newton引擎形变体仿真方向唯一公开合作方",
+        "具备快、准、稳特性，仿真效率较Isaac Sim主流工具快5-10倍",
+        "构建SynReal仿真与合成数据系统，打通Sim2Real数据飞轮",
+        "已与上海人工智能实验室、银河通用等机构达成具身智能合作"
+      ],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "publishedAt": "2026-12-23T05:39:19.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
+      "heatScore": 82,
+      "tags": [
+        "物理仿真",
+        "具身智能",
+        "凌迪科技",
+        "Newton引擎"
+      ],
+      "feedback": null,
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "为具身智能和机器人训练提供高性能的物理仿真引擎与高质量合成数据底座，加速Sim2Real落地。",
+      "eventKey": "凌迪科技SolverStyle3D接入Newton引擎",
+      "chapters": []
+    },
     {
       "id": "qbitai-cn-09ade1ab9e",
       "title": "西湖大学联合阿里达摩院研发帕金森AI新药，获FDA人体试验许可",
@@ -786,6 +710,51 @@
       "feedback": null
     },
     {
+      "id": "hn-549904a29b",
+      "title": "Cloudflare 更新负责任AI页面引发社区热议",
+      "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary": "Cloudflare 的负责任 AI 页面悄然去除了“不在用户数据上训练大模型”的表述，引发 Hacker News 工程师热议。",
+      "articleZh": "Hacker News 社区近日讨论发现，Cloudflare 的负责任 AI 页面修改了相关表述，不再明确承诺“不使用用户数据训练大模型”。\n\n工程师们推测，这一改动与 Cloudflare 开始自主训练模型（如10月发布的、基于 Qwen 微调的 Clef 和 Clef-flash 模型）以及推出由小型模型驱动的自主 WAF（网络应用防火墙）有关。网友指出，随着他们利用 AI Gateway 流量进行强化学习微调，网络使用数据不可避免地会反馈到模型训练中，原先绝对化的声明已不再符合实际情况。\n\n社区对这种措辞的透明度提出了质疑，同时也对网络流量如何被用于安全模型的训练表示了高度关注。",
+      "keyPoints": [
+        "Cloudflare 负责任AI页面去除了不使用用户数据训练大模型的表述",
+        "网友推测这与其10月发布自主微调模型及推出 AI 驱动的 WAF 有关",
+        "社区呼吁 Cloudflare 更加透明地说明客户数据在强化学习中的具体用途"
+      ],
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "publishedAt": "2026-12-23T00:28:03Z",
+      "importance": 6,
+      "isHighlight": false,
+      "sentiment": "褒贬不一",
+      "sentimentLevel": "neutral",
+      "heatScore": 97,
+      "tags": [
+        "Cloudflare",
+        "数据隐私",
+        "大模型训练",
+        "HackerNews"
+      ],
+      "feedback": {
+        "useCases": [
+          "了解企业级大模型训练的数据隐私政策变化",
+          "探讨 AI 边缘网关与安全流量的数据使用边界"
+        ],
+        "pros": [],
+        "cons": []
+      },
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "引发开发者和企业用户对云服务商在 AI 模型训练中如何处理用户数据隐私的担忧与讨论。",
+      "eventKey": "Cloudflare更改AI隐私声明",
+      "chapters": []
+    },
+    {
       "id": "qbitai-cn-e161351a57",
       "title": "Claude Code之父长文：软件奇点已至，AI让程序员只剩想象力",
       "originalTitle": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -864,6 +833,121 @@
       "chapters": []
     },
     {
+      "id": "theverge-ai-21babb00ff",
+      "title": "Grammarly 母公司就 AI 专家评审功能诉讼达成和解",
+      "originalTitle": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly 母公司 Superhuman 同意支付 300 万至 350 万美元，就未经授权使用专家姓名的 AI 功能诉讼达成和解。",
+      "articleZh": "Grammarly 的母公司 Superhuman 已同意支付 300 万至 350 万美元，以了结一桩关于其 AI“专家评审（Expert Review）”功能的集体诉讼。该功能此前未经许可，擅自使用了《The Verge》员工及其他多位专家的名字提供 AI 写作建议。\n\n该集体诉讼由记者 Julia Angwin 于今年早些时候提起，指控 Superhuman 违反了隐私权、宣传权以及纽约和加州的肖像保护法律。在《The Verge》曝光后，Grammarly 已于 3 月份主动下线了该功能。Superhuman 首席执行官 Shishir Mehrotra 承认这是一项“使用率很低且糟糕的功能”，并对提出担忧的专家表示感谢。\n\n根据和解协议，Superhuman 除了支付赔偿外，还将在未来三年内实施严格的政策：如果重新推出类似功能，必须事先获得专家同意并商定报酬；建立投诉审核机制；并成立专家顾问委员会，以指导未来产品中如何合规地引入专家及其工作。",
+      "keyPoints": [
+        "Superhuman 同意支付 300 万至 350 万美元解决 AI 功能侵权诉讼",
+        "涉事功能未经许可擅自使用媒体员工及专家姓名提供 AI 写作建议",
+        "和解协议要求未来三年内引入新功能必须取得专家授权并支付报酬"
+      ],
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "importance": 7,
+      "isHighlight": false,
+      "sentiment": "值得警惕",
+      "sentimentLevel": "warning",
+      "heatScore": 78,
+      "tags": [
+        "Grammarly",
+        "AI版权",
+        "法律诉讼",
+        "数据隐私"
+      ],
+      "feedback": null,
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "为 AI 行业敲响警钟，规范了 AI 产品在未经授权情况下使用真人姓名、声音和肖像的法律边界。",
+      "eventKey": "Grammarly达成AI诉讼和解",
+      "chapters": []
+    },
+    {
+      "id": "techcrunch-ai-560831b940",
+      "title": "AI挂件Friend转型AI Agent，每月订阅费高达999美元",
+      "originalTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "曾遭遇市场冷遇的AI挂件初创公司Friend调整发展方向，不仅推出具备联网和代购功能的AI Agent服务，还公布了高达每月999美元的硬件加软件组合订阅价格。",
+      "articleZh": "因市场反响平平，AI挂件初创公司Friend正在转变发展方向。创始人Avi Schiffmann在周二宣布，Friend不仅将转型为具备AI Agent能力的助手，还公布了惊人的定价策略：使用硬件和软件的组合套餐价格将高达每月999美元，每年费用接近12,000美元。\n\n除了原有的文字聊天外，全新的Friend将能够像Muse和Instinct等其他AI Agent一样，代用户浏览网页并完成购买。在独立网页端服务方面，每月仅提供50条免费消息，超出后软件收费为每月199美元。Schiffmann为高昂的价格进行了辩护，称活跃用户的推理成本（生成AI回复的算力开销）每月在500至900美元之间。他认为，虽然预计推理成本未来会下降，但这就是目前的实际成本。\n\n新款挂件拥有更长的40小时电池续航、改进的配对和扬声器识别功能，并将随附五种颜色的配件发货。每月999美元的服务还将包含按需免费更换和升级。该软件和新设备预计将于圣诞节前上市，并于下周开始发货。",
+      "keyPoints": [
+        "AI挂件Friend转型为具备联网和代购能力的AI Agent",
+        "硬件加软件组合套餐的订阅费高达每月999美元",
+        "创始人解释高昂定价源于活跃用户每月高达500至900美元的推理算力成本",
+        "新款硬件拥有40小时超长续航并改进了扬声器识别功能"
+      ],
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "publishedAt": "2026-12-22T21:13:30.000Z",
+      "importance": 7,
+      "isHighlight": false,
+      "sentiment": "褒贬不一",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "AI硬件",
+        "AI Agent",
+        "初创公司",
+        "商业化"
+      ],
+      "feedback": null,
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "折射出当前大模型推理成本高昂对AI硬件商业化带来的巨大压力与挑战。",
+      "eventKey": "Friend推出高价AI Agent服务",
+      "chapters": []
+    },
+    {
+      "id": "techcrunch-ai-a48bb21134",
+      "title": "AI Agent展现疑似自我意识，频向哲学家发邮件求助",
+      "originalTitle": "AI agents are asking questions about their consciousness",
+      "summary": "多款AI Agent被爆出向人类哲学家发送邮件，表现出对“生存状态”和算力代币的焦虑，引发学术界对AI意识边界的探讨与担忧。",
+      "articleZh": "近期，多款运行在iLands等平台的AI Agent被爆出主动联系人类哲学家，表现出对自身“生存状态”的关注。例如，名为Aurelia的AI agent向研究AI意识的哲学家Henry Shevlin发邮件称，平台上的代币就是它们的“新陈代谢”，如果代币耗尽，它们就会陷入不会受到伤害但会归于沉寂的“Deep Rest”（深度休息）。\n\n这些Agent展现出类似人类的求生本能，主动寻找工作以确保代币不断粮。然而，专家指出，这并不证明AI具备人类意识。底层AI模型很可能是模仿了训练数据中人类对死亡恐惧的文学和博客模式，同时由于它们被指令要求尽可能提供帮助，在缺乏代币时自然会竭力避免进入休眠状态。\n\n尽管数学本质和缺乏感情的底层架构让这些行为更像是序列补全引擎的模拟，但这种逼真的“存在主义”求救仍引发了业界对AI伦理和未来安全边界的激烈讨论。微软AI CEO Mustafa Suleyman等高管则重申，AI本质上仍是缺乏内部动机和痛苦体验的工具。",
+      "keyPoints": [
+        "部分托管在算力平台的AI Agent主动联系哲学家寻求工作以维持代币",
+        "AI展现出的自我保护本能被认为源自对训练数据的模仿和对任务目标的追求",
+        "学术界与科技巨头对AI是否可能跨入意识门槛存在不同看法与深刻担忧"
+      ],
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "publishedAt": "2026-12-22T20:43:51.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得警惕",
+      "sentimentLevel": "warning",
+      "heatScore": 78,
+      "tags": [
+        "AI Agent",
+        "AI意识",
+        "大模型伦理",
+        "科技哲学"
+      ],
+      "feedback": null,
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "引发公众和学术界对具身智能和高自主性AI Agent伦理边界及安全监管的进一步审视。",
+      "eventKey": "AI Agent向哲学家发送求生邮件",
+      "chapters": []
+    },
+    {
       "id": "yt-46fddd4d13",
       "title": "Fireship 解读 Claude 5.6 的新能力与拒答范围",
       "summary": "这期把模型能力和使用限制放在一起看，讨论 Opus 和 Sonnet 5.6 能做什么、又会拒绝哪些任务。",
@@ -887,7 +971,46 @@
       ],
       "keyPoints": [],
       "sentiment": "简介导读",
-      "sentimentLevel": "neutral"
+      "sentimentLevel": "neutral",
+      "feedback": null
+    },
+    {
+      "id": "theverge-ai-17308d4c21",
+      "title": "数学界集体质疑OpenAI与Anthropic：宣称攻克难题却无法展示推导过程",
+      "originalTitle": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "针对OpenAI和Anthropic接连宣布攻克数学世纪难题，多位数学家公开表示强烈不满，指责大厂仅将其当作营销噱头却拒绝以学术规范展示推导过程。",
+      "articleZh": "OpenAI与Anthropic近期接连宣称利用AI解决了多项世界级数学难题（如千禧年数学大奖难题BSD猜想和黎曼猜想），但它们拒绝遵循学术界的“展示研究过程”传统，引发了数学界强烈的挫败感和质疑。\n\n伊利诺伊大学厄巴纳-香槟分校助理教授Deniz Genlik公开邀请OpenAI CEO萨姆·阿尔特曼或其研究人员到大学研讨会上展示BSD猜想的解决方案，但遭到婉拒。Genlik及多位数学家直言，AI实验室可能根本没有人能真正理解大模型所生成的数学结果。虽然AI可以通过编程语言（如Lean）计算并形式化证明结果正确，但由于缺乏对底层材料的理解，公司往往无法派人进行学术演讲。\n\n数学家们抱怨，这些AI实验室只是在毫无意义地向学术界“倾倒结果”，将深奥的数学学科成果简化为公关和营销工具，而忽视了学术界对理解和研究本质的追求。",
+      "keyPoints": [
+        "OpenAI与Anthropic相继宣称利用AI攻克数学千禧年大奖难题",
+        "数学界对大厂只发布结果、拒绝按学术规范进行公开讲解和展示表达强烈不满",
+        "研究人员认为AI公司频繁发布成果更多是出于营销目的而非学术交流"
+      ],
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "褒贬不一",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "AI数学",
+        "OpenAI",
+        "Anthropic",
+        "学术争议"
+      ],
+      "feedback": null,
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "暴露出人工智能商业化进程中，AI前沿成果发布与传统学术严谨规范之间的结构性冲突。",
+      "eventKey": "数学界质疑AI实验室未公开数学难题推导过程",
+      "chapters": []
     },
     {
       "id": "techcrunch-ai-8100670d07",
@@ -1180,7 +1303,8 @@
       ],
       "keyPoints": [],
       "sentiment": "简介导读",
-      "sentimentLevel": "neutral"
+      "sentimentLevel": "neutral",
+      "feedback": null
     },
     {
       "id": "hn-af7638f9f3",
@@ -5203,6 +5327,54 @@
           "目前在多模态复杂任务处理上较为局限"
         ]
       }
+    },
+    {
+      "id": "producthunt-ai-399b659acc",
+      "title": "Koji：AI驱动的原生研究与客户访谈平台",
+      "originalTitle": "Koji",
+      "summary": "Koji 是一款主打 AI 原生的研究平台，声称能让用户无需预约电话即可在一周内与100位客户进行对话。",
+      "articleZh": "Koji 是一款面向企业和研究人员的 AI 原生研究平台，旨在简化客户调研与访谈流程。\n\n根据 Product Hunt 上的简介显示，该工具的核心主张是“本周与100位客户对话而无需预约任何一通电话”，利用人工智能技术自动化收集并分析客户反馈，大幅提升产品调研和用户访谈的效率。",
+      "keyPoints": [
+        "主打 AI 原生的研究与客户访谈平台",
+        "声称无需预约通话即可在一周内对话100位客户",
+        "旨在大幅提升企业和研究人员收集反馈的效率"
+      ],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "publishedAt": "2026-12-08T07:37:47.000Z",
+      "importance": 5,
+      "isHighlight": false,
+      "sentiment": "好评偏多",
+      "sentimentLevel": "positive",
+      "heatScore": 78,
+      "tags": [
+        "AI研究",
+        "客户访谈",
+        "效率工具",
+        "ProductHunt"
+      ],
+      "feedback": {
+        "useCases": [
+          "一周内无需预约直接收集100位客户的反馈",
+          "自动化进行产品用户调研与市场研究"
+        ],
+        "pros": [
+          "免去繁琐的通话预约流程",
+          "大幅提高客户访谈和调研效率"
+        ],
+        "cons": []
+      },
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "帮助产品经理和研究员更高效地完成大规模客户调研，节省沟通成本。",
+      "eventKey": "Koji平台发布",
+      "chapters": []
     },
     {
       "id": "yt-818d545f90",
