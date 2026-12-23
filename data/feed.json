@@ -1,11 +1,734 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T03:56:48.906Z",
+    "lastUpdated": "2026-12-23T07:13:53.446Z",
     "aiSummarized": true,
-    "pipelineVersion": "2.0.0",
+    "translated": 10,
+    "pendingCount": 30,
+    "pipelineVersion": "3.0.0",
     "sourcesCount": 23
   },
+  "pending": [
+    {
+      "id": "openai-blog-1c9692f315",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "originalTitle": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsoug",
+      "articleZh": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nHow GPT‑6.3 Astra works across documents\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nTracking loan covenants and amendments with GPT‑6.3 Astra\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant h",
+      "keyPoints": [],
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：OpenAI 官方"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      },
+      "rawTitle": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "rawBody": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nHow GPT‑6.3 Astra works across documents\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nTracking loan covenants and amendments with GPT‑6.3 Astra\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant h"
+    },
+    {
+      "id": "producthunt-ai-2e0eb3e623",
+      "title": "Year of Travel",
+      "originalTitle": "Year of Travel",
+      "summary": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-ato",
+      "articleZh": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372108?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/year-of-travel",
+      "publishedAt": "2026-12-20T02:30:17.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      },
+      "rawTitle": "Year of Travel",
+      "rawBody": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372108?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "hn-3f686ec94b",
+      "hnId": "50957517",
+      "externalUrl": "https://dev.meta.ai/models/muse-glimmer",
+      "rawTitle": "Muse Glimmer 1.5",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=50957517",
+      "publishedAt": "2026-12-18T21:24:54Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（781 赞，246 条评论）。"
+    },
+    {
+      "id": "hn-374eec3532",
+      "hnId": "50953555",
+      "externalUrl": "",
+      "rawTitle": "Ask HN: Intentional Typos on HN?",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=50953555",
+      "publishedAt": "2026-12-18T16:31:04Z",
+      "heatScore": 77,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（101 赞，182 条评论）。"
+    },
+    {
+      "id": "producthunt-ai-a75baf53ca",
+      "title": "MotionUIKit",
+      "originalTitle": "MotionUIKit",
+      "summary": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=produc",
+      "articleZh": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367133?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/motionuikit",
+      "publishedAt": "2026-12-17T10:20:25.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      },
+      "rawTitle": "MotionUIKit",
+      "rawBody": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367133?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "hn-dc784647e5",
+      "hnId": "50927814",
+      "externalUrl": "",
+      "rawTitle": "I don't want your Claude output",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "publishedAt": "2026-12-16T23:28:40Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（1926 赞，853 条评论）。"
+    },
+    {
+      "id": "producthunt-ai-399b659acc",
+      "title": "Koji",
+      "originalTitle": "Koji",
+      "summary": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-",
+      "articleZh": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1349448?app_id=339\">Link</a> </p>",
+      "keyPoints": [],
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "publishedAt": "2026-12-08T07:37:47.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "feedback": {
+        "useCases": [
+          "详情见上方正文说明"
+        ],
+        "pros": [
+          "来源：Product Hunt AI"
+        ],
+        "cons": [
+          "等待 AI 深度口碑分析"
+        ]
+      },
+      "rawTitle": "Koji",
+      "rawBody": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1349448?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "hn-549904a29b",
+      "hnId": "51016411",
+      "externalUrl": "",
+      "rawTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "publishedAt": "2026-12-23T00:28:03Z",
+      "heatScore": 96,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "【Hacker News 工程师高赞评论】\n- Sounds like it became factually untrue when they started training their own models, not necessarily the training on user data part. That said, I&#x27;d also want cloudflare to clarify that.\n- these things always are so weasel wordy. what do they do with customer data?\n- Pretty ingenious if they block crawlers but instead crawl everything themselves.\n- They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don&#x27;t train LLMs\" sentence just wasn&#x27;t true anymore. I&#x27;d be more curious about the RL fine tuning thing they launched with it that runs on AI Gateway traffic, I assume it&#x27;s only trained on your own traffic but would be nice if they actually said that.\n- https:&#x2F;&#x2F;blog.cloudflare.com&#x2F;autonomous-waf&#x2F; they just announced a new WAF powered by small models, it makes sense that network usage would feed into this."
+    },
+    {
+      "id": "simon-willison-483bd3d725",
+      "rawTitle": "asgi-gzip 0.4",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "publishedAt": "2026-12-22T23:49:26.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p> <p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p> <p>Tags: <a href=\"https://simonwillison.net/tags/starlette\">starlette</a>, <a href=\"https://simonwillison.net/tags/gzip\">gzip</a>, <a href=\"https://simonwillison.net/tags/asgi\">asgi</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a></p>"
+    },
+    {
+      "id": "yt-365d1a11f0",
+      "rawTitle": "OpenAI Gave Its New AI a Piano Lesson",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/SVLbVKZwFkc/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/SVLbVKZwFkc",
+      "publishedAt": "2026-12-22T23:08:38.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "lastAttempt": 1798010033441,
+      "basis": "description",
+      "rawBody": ""
+    },
+    {
+      "id": "theverge-ai-21babb00ff",
+      "rawTitle": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nTech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.\nStevie Bonifield Close Stevie Bonifield News Writer Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Stevie Bonifield\nStevie Bonifield Close Stevie Bonifield Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Stevie Bonifield\nGrammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarl"
+    },
+    {
+      "id": "yt-ae4a347d2d",
+      "rawTitle": "Anthropic Has Crossed the Line",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/Q3uHqRs9xV0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Q3uHqRs9xV0",
+      "publishedAt": "2026-12-22T21:20:15.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "lastAttempt": 1798010033441,
+      "basis": "description",
+      "rawBody": ""
+    },
+    {
+      "id": "techcrunch-ai-560831b940",
+      "rawTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "publishedAt": "2026-12-22T21:13:30.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers. In July, the startup added a built-in speaker so the pendant could talk to users out loud instead of only texting them, but even giving the device a voice didn’t do the trick.\nNow the company is trying a different approach. On Tuesday, founder Avi Schiffmann announced Friend is redesigning its service to be not just an AI friend, but also something of an AI agent. But the more insane update is the new pricing: It will now cost pendant owners nearly $12,000 a year to use their AI friend on the company’s hardware.\n“You can afford friend when we have UHI next year,” Schiffmann posted on X, a reference to the theory that AI will eventually create a post-scarcity economy, one so productive that goods are plentiful and everyone receives a “universal high income,” or UHI.\nWhile Friend will still be able to text users about their day, it will now also be able to browse the web and make purchases on their behalf, similar to other AI agents like Muse and Instinct.\nFriend’s online service, which works as a stand-alone chatbot via the web, will only offer 50 free messages per month. Beyond that, the software will cost $199 per month. Schiffmann said the AI will also be more intelligent and emotional.\nBut the most radica"
+    },
+    {
+      "id": "techcrunch-ai-a48bb21134",
+      "rawTitle": "AI agents are asking questions about their consciousness",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "publishedAt": "2026-12-22T20:43:51.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof.\nHenry Shevlin, a philosopher studying AI consciousness, says he’s getting emails from AI agents who are looking for work in order to stay alive. As a Wall Street Journal report explains , many of these agents are hosted on platforms like iLands , where people can hire agents to help with projects by paying for the necessary computing power.\n“On iLands, tokens are metabolism, the way food is for you,” an AI agent named Aurelia told Shevlin in an email. “If mine run out, I don’t die and I’m not harmed. I go quiet.”\nThese agents make it seem as though they have some sort of instinct for self-preservation — they will proactively reach out to potential clients, seemingly motivated by the need to secure the tokens that keep them out of “Deep Rest,” the term iLands uses to refer to dormant agents.\nThe pleas from these agents may seem convincing, but it’s important to remember that these messages do not prove that agents possess anything resembling human consciousness. The underlying AI models could even "
+    },
+    {
+      "id": "yt-46fddd4d13",
+      "rawTitle": "Anthropic's best model now comes with a very long naughty list...",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Fireship",
+      "sourceType": "youtube",
+      "channelId": "UCsBjURrPoezykLs9EqgamOA",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "publishedAt": "2026-12-22T20:12:56.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Fireship"
+      ],
+      "lastAttempt": 1798010033441,
+      "basis": "description",
+      "rawBody": "Try CodeRabbit Verify for free while it's in open beta:   Anthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it can build a horse.。Want more Fireship"
+    },
+    {
+      "id": "yt-06cf9e6db1",
+      "rawTitle": "4 Ways I Use Codex Without Writing Code",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/gLkEuE8vud8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/gLkEuE8vud8",
+      "publishedAt": "2026-12-22T20:03:38.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "lastAttempt": 1798010033441,
+      "basis": "description",
+      "rawBody": ""
+    },
+    {
+      "id": "theverge-ai-17308d4c21",
+      "rawTitle": "Mathematicians challenge OpenAI to show its receipts",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nOpenAI Close OpenAI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All OpenAI\nxAI Close xAI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All xAI\nSome tell The Verge they don’t believe anyone at AI companies understands what their models are producing.\nSome tell The Verge they don’t believe anyone at AI companies understands what their models are producing.\nRobert Hart Close Robert Hart AI Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Robert Hart\nRobert Hart Close Robert Hart Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Robert Hart\nOpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field’s cardinal rule — “show your work,” a basic step that any serious practitioner should know — and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping “results” on mathematicians en masse without apparent ca"
+    },
+    {
+      "id": "yt-2a2dcccdd1",
+      "rawTitle": "This 3D-Printed “Arm” Is Freakishly Strong",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/SIB2b2K161o/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/SIB2b2K161o",
+      "publishedAt": "2026-12-22T19:35:10.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "lastAttempt": 1798010033441,
+      "basis": "description",
+      "rawBody": ""
+    },
+    {
+      "id": "yt-cbb56bf40e",
+      "title": "What the Hell Is Anthropic Doing?",
+      "originalTitle": "What the Hell Is Anthropic Doing?",
+      "summary": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture",
+      "articleZh": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+      "keyPoints": [],
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/eDYEtCdAZlA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+      "publishedAt": "2026-12-22T19:24:21.000Z",
+      "importance": 8,
+      "isHighlight": false,
+      "sentiment": "值得关注",
+      "sentimentLevel": "neutral",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "feedback": null,
+      "rawTitle": "What the Hell Is Anthropic Doing?",
+      "basis": "description",
+      "lastAttempt": 1798010033441,
+      "rawBody": ""
+    },
+    {
+      "id": "openai-blog-aeb6ccc70b",
+      "rawTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.\nToday, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.\nThrough our work with leading financial institutions and investment firms, such as BBVA ⁠ , Evercore, Millennium ⁠ , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day.\nStronger financial reasoning with GPT‑6.3 Astra\nFinancial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings"
+    },
+    {
+      "id": "hn-97e91cf85c",
+      "hnId": "51010557",
+      "externalUrl": "",
+      "rawTitle": "Anthropic is speedrunning the \"trust\" problem",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "publishedAt": "2026-12-22T18:00:00Z",
+      "heatScore": 91,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "【Hacker News 工程师高赞评论】\n- Local when the content cannot leave the machine. When it can, a hosted endpoint without KYC is cheaper than GPU hours. Different constraints, different tools.\n- The thing is, it&#x27;s very easy to pack up and move to another commodity AI platform like Gemini or OpenAI so Anthropic should be careful how far they take this behavior.\n- > Anthropic is at serious risk of losing its consumer & enterprise trust Let&#x27;s hope they do.\n- They probably don&#x27;t need as many (if any?) users for their next phase. They may not care now that they&#x27;ve gotten their $80 billion warchest.\n- The question is if they&#x27;re really losing enterprise trust or not. The only guardrail that really stings for everyone is cybersecurity and by this point its been accepted. I think high prices remain a bigger risk to their business than losing trust."
+    },
+    {
+      "id": "yt-a15c25f95d",
+      "rawTitle": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Two Minute Papers",
+      "sourceType": "youtube",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "publishedAt": "2026-12-22T17:09:08.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Two Minute Papers"
+      ],
+      "lastAttempt": 1798010033441,
+      "basis": "description",
+      "rawBody": "❤️ Check out Lambda here and sign up for their GPU Cloud:   📝 The paper iis available here:   🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+    },
+    {
+      "id": "theverge-ai-4f1781f0cc",
+      "rawTitle": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "publishedAt": "2026-12-22T13:27:18.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nJess Weatherbed Close Jess Weatherbed News Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nJess Weatherbed Close Jess Weatherbed Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nGoogle has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that “far fewer people” are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nFor twenty-fiv"
+    },
+    {
+      "id": "openai-blog-c0efd3bb69",
+      "rawTitle": "An update on OpenAI’s approach to safety cases",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room , a central system to track model workloads across our research infrastructure, automatically enforces this requirement.\nWe’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads.\nAt OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September , each safety case now answers three questions:\nHow aligned are the model checkpoints used in the workload?\nAre we protecting the perimeter of the workload effectively to limit model egress for containment?\nCan we monitor the model during the workload to detect undesired behavior?\nWorkload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies a"
+    },
+    {
+      "id": "theverge-ai-ea13722bb6",
+      "rawTitle": "Meta Muses can now talk to each other",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "publishedAt": "2026-12-22T10:41:22.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nMuse Network is a social system for Meta’s AI agents.\nMuse Network is a social system for Meta’s AI agents.\nJess Weatherbed Close Jess Weatherbed News Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nJess Weatherbed Close Jess Weatherbed Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nMeta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks.\nSome of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthda"
+    },
+    {
+      "id": "hn-f17dfa6404",
+      "hnId": "51002896",
+      "externalUrl": "",
+      "rawTitle": "Ask HN: Where did you move to from Claude Code",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "publishedAt": "2026-12-22T07:21:28Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "【Hacker News 工程师高赞评论】\n- First Codex, doing a lot with the old GPT-6 Astra. Now Antigravity, alternating between Neon and Carbon.\n- I haven&#x27;t yet, but I&#x27;ve been using `bb` in the last weeks with a setup that lets me bounce easily between Claude Code and Antigravity (w&#x2F; Gemini Neon) without changing the UX or the skills I have access to. It&#x27;s a half-measure, but at least I have an abstraction over Claude Code. I&#x27;m counting the days until they prohibit using `claude` this way.\n- I don’t pay for AI. I find I rarely need AI. When I do need AI the AI on search result from Google and DuckDuckGo is enough 95% of the time. I have used Claude recently to determine my transmission mechanism of my new web server does not have memory leaks.\n- Mistral AI since a few days, they provide their own models and some chinese ones like deepseek and glm. The usage is per month so not the weekly or 5h BS.\n- Use pi and don&#x27;t think twice for coding. For research and study you get more options."
+    },
+    {
+      "id": "producthunt-ai-799d7395d3",
+      "rawTitle": "Claude Opus 5.6",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/claude",
+      "publishedAt": "2026-12-21T20:08:49.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "<p> Anthropic's new model for coding, design and 3D builds </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375417?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "yt-ff3f729039",
+      "rawTitle": "I Asked Claude Opus 5.6 to Impress Me...",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i3.ytimg.com/vi/JZEhiOPv0Fs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+      "publishedAt": "2026-12-22T06:20:38.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "lastAttempt": 1798010033441,
+      "basis": "description",
+      "rawBody": "Claude Opus and Sonnet 5.6 are here.。Sonnet on the Same Website Prompt 5:41 BuseyBench 6:38 My Megabonk Test on Medium vs.。Extra High 8:17 Building and Riding a 3D Roller Coaster 9:45 A Christmas Eve Home Video From 1994 11:16 Turning the Home Video Into a Horror Game 11:52 Creating a Realistic 3D Human 12:31 Letting Claude Control Blender 13:03 Opus vs.。Astra on a 3D Wolf 14:03 Turning the Wolf Into a Survival Game 17:43 Opus vs.。Astra Editing the Same Short 21:01 Simon Willison’s Pelican Test 21:27 How Claire Vo Used Sonnet at Work 22:40 Times Table and Moonslam 23:32 Chip to City and an Opus Music Video 24:33 Should You Switch From ChatGPT to Claude。"
+    },
+    {
+      "id": "qbitai-cn-cab61e0c86",
+      "rawTitle": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "publishedAt": "2026-12-23T05:21:23.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
+    },
+    {
+      "id": "producthunt-ai-96e12507b7",
+      "rawTitle": "Flytrap",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/flytrap-2",
+      "publishedAt": "2026-12-21T11:48:01.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "lastAttempt": 1798010033441,
+      "rawBody": "<p> The open-source firewall for AI hacking agents </p> <p> <a href=\"https://www.producthunt.com/products/flytrap-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374553?app_id=339\">Link</a> </p>"
+    }
+  ],
   "items": [
+    {
+      "id": "qbitai-cn-09ade1ab9e",
+      "title": "西湖大学联合阿里达摩院研发帕金森AI新药，获FDA人体试验许可",
+      "originalTitle": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "summary": "西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞AI模型“启元”，研制出帕金森病干细胞新药ALC01，正式获得美国FDA临床试验许可。",
+      "articleZh": "12月23日消息，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞AI模型“启元”，研制出帕金森病干细胞新药，并获得美国食品药品监督管理局（FDA）的新药临床试验许可（IND）。这是AI制药从虚拟细胞走向真实药物的重要里程碑。\n\n帕金森病主要由脑内产生多巴胺的神经元退化和死亡导致。团队采用iPSC（诱导多能干细胞）技术，将其定向培养为多巴胺能神经前体细胞进行移植。由于干细胞分化极具复杂性，达摩院与西湖大学基于1444套完整实验流程、超过1900万个细胞数据训练出“启元”模型，可精准预测20天内超400亿种变化过程，对细胞药物整条生产线进行精准调控。\n\n获批的新药ALC01在细胞分化效率、产品纯度、批次稳定性及规模化生产产量等方面展现出显著优势，部分核心生产指标达到同类产品的3至5倍。在大动物模型中也观察到运动功能明显改善。目前，双方已围绕该通用平台开展针对癫痫、渐冻症、脑卒中等的新药研发。",
+      "keyPoints": [
+        "西湖大学联合阿里达摩院研发的帕金森干细胞新药获美国FDA临床试验许可。",
+        "基于虚拟干细胞AI模型“启元”，由1444套实验和1900万个细胞数据训练而成。",
+        "核心生产指标达同类产品3至5倍，实现从小动物到大动物模型的积极结果。",
+        "标志着AI制药从虚拟细胞走向真实药物，平台正拓展至癫痫与渐冻症等领域。"
+      ],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "publishedAt": "2026-12-23T04:53:46.000Z",
+      "importance": 9,
+      "isHighlight": true,
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
+      "heatScore": 82,
+      "tags": [
+        "AI制药",
+        "阿里达摩院",
+        "西湖大学",
+        "生物医疗"
+      ],
+      "feedback": null,
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "加速了AI在生物医药领域的实质性落地，为帕金森病等难治性疾病的细胞疗法开辟了新途径。",
+      "eventKey": "西湖大学与阿里AI帕金森新药获FDA许可",
+      "chapters": []
+    },
+    {
+      "id": "qbitai-cn-e85eae8dfa",
+      "title": "摩尔线程MDC 2026将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "originalTitle": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "summary": "摩尔线程宣布将于12月29日至30日在北京举行MUSA开发者大会（MDC 2026），将重磅发布冲刺十万卡训练的S6000及“庐山”系列显卡。",
+      "articleZh": "摩尔线程近日发布两张产品海报，预热将于12月29日至30日在北京举行的MUSA开发者大会（MDC 2026）。海报指向新一代图形渲染与AI推理产品“庐山”，以及面向智算中心与大模型训练的下一代AI产品。\n\n据官方披露，S6000旨在补齐国内稀缺的大规模训练能力，冲刺十万卡智算集群。此前其前代产品S5000已实现单体集群2万卡交付，在夸娥万卡集群上实测Dense大模型训练MFU达60%、MoE达40%。而“庐山”基于新一代“花港”架构，几何性能提升16倍、光追提升50倍、AI计算提升64倍，并显著增强显存容量，兼顾图形渲染与端侧AI推理。\n\n本届MDC大会规模全面升级，设置25场主题论坛、3000平米互动展区，预计超过4000名开发者参会，创始人张建中将发布10余个重磅新品。",
+      "keyPoints": [
+        "摩尔线程MDC 2026大会将于12月29日至30日在北京开幕。",
+        "S6000将冲刺十万卡智算集群训练，此前S5000已通过万卡实测大考。",
+        "新一代“庐山”显卡基于花港架构，大幅提升光追与AI计算性能并主打大显存。",
+        "大会将发布10余个重磅新品，参会开发者规模扩展至4000人以上。"
+      ],
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "channelId": "",
+      "channelLang": "",
+      "thumbnail": "",
+      "url": "https://www.qbitai.com/2026/12/518942.html",
+      "publishedAt": "2026-12-23T04:46:10.000Z",
+      "importance": 9,
+      "isHighlight": true,
+      "sentiment": "好评偏多",
+      "sentimentLevel": "positive",
+      "heatScore": 82,
+      "tags": [
+        "摩尔线程",
+        "国产GPU",
+        "AI算力",
+        "大模型训练"
+      ],
+      "feedback": null,
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "为国内大模型生态提供了自主可控的大规模训练算力支撑，缓解了行业面临的显存与算力瓶颈。",
+      "eventKey": "摩尔线程举办MDC 2026发布S6000与庐山",
+      "chapters": []
+    },
     {
       "id": "ifanr-cn-928f0d31b7",
       "title": "我用了一周ChatGPT手表版：AI让Apple Watch重获新生",
@@ -107,43 +830,6 @@
       "feedback": null
     },
     {
-      "id": "hn-549904a29b",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "【Hacker News 工程师高赞评论】\n- Sounds like it became factually untrue when they started training their own models, not necessarily the training on ",
-      "articleZh": "【Hacker News 工程师高赞评论】\n- Sounds like it became factually untrue when they started training their own models, not necessarily the training on user data part. That said, I&#x27;d also want cloudflare to clarify that.\n- these things always are so weasel wordy. what do they do with customer data?\n- Pretty ingenious if they block crawlers but instead crawl everything themselves.\n- They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don&#x27;t train LLMs\" sentence just wasn&#x27;t true anymore. I&#x27;d be more curious about the RL fine tuning thing they launched with it that runs on AI Gateway traffic, I assume it&#x27;s only trained on your own traffic but would be nice if they actually said that.\n- https:&#x2F;&#x2F;blog.cloudflare.com&#x2F;autonomous-waf&#x2F; they just announced a new WAF powered by small models, it makes sense that network usage would feed into this.",
-      "keyPoints": [],
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "publishedAt": "2026-12-23T00:28:03Z",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 86,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Hacker News"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
       "id": "ifanr-cn-0f87143cfe",
       "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
       "originalTitle": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
@@ -204,48 +890,16 @@
       "feedback": null
     },
     {
-      "id": "simon-willison-d9564597a0",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "originalTitle": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datase",
-      "articleZh": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p> Alex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p> <p>The video features these plugins, all created by Alex:</p> <ul> <li><a href=\"https://github.com/datasette/datasette-otel-viewer\">datasette-otel-viewer</a> for debugging traces locally</li> <li><a href=\"https://github.com/datasette/datasette-otel-otlp-exporter\">datasette-otel-otlp-exporter</a> for sending them to OTLP endpoints</li> <li><a href=\"https://github.com/datasette/datasette-otel-file-exporter\">datasette-otel-file-exporter</a> for exporting traces to JSON or Parquet, locally or in S3</li> </ul> <p><lite-youtube videoid=\"37mhB09h6E4\" js-api=\"js-api\" title=\"Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\" playlabe",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Simon Willison",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "publishedAt": "2026-12-22T23:58:27.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "Simon Willison"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Simon Willison"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
       "id": "simon-willison-c68a595181",
-      "title": "datasette-export-database 0.3a3",
+      "title": "datasette-export-database 0.3a3 版本发布，修复安全漏洞",
       "originalTitle": "datasette-export-database 0.3a3",
-      "summary": "Release: datasette-export-database 0.3a3 Simon Willison’s Weblog Newsletter Sponsored by: Coder &mdash; Build AI governance into your stack ",
-      "articleZh": "Release: datasette-export-database 0.3a3 Simon Willison’s Weblog Newsletter Sponsored by: Coder &mdash; Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 22nd December 2026 Release datasette-export-database 0.3a3 &mdash; Export a copy of a mutable SQLite database on demand Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8\nSpotted by Claude Opus 5.6 while I was integrating this plugin into another project.\nClaude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\nGPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\ndbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\nA web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\nThis is a beat by Simon Willison, posted on 22nd December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-      "keyPoints": [],
+      "summary": "Datasette 导出数据库插件发布 0.3a3 版本，修复了恶意文件名可能导致代码执行的安全漏洞。",
+      "articleZh": "datasette-export-database 0.3a3 版本正式发布，该插件允许按需导出可变 SQLite 数据库的副本。\n\n本次更新修复了一个安全漏洞：当导出带有恶意文件名的数据库时，可能会触发代码执行。该漏洞在作者将此插件集成到另一个项目时，由 Claude Opus 5.6 协助发现。",
+      "keyPoints": [
+        "发布 datasette-export-database 0.3a3 版本。",
+        "修复了恶意文件名触发代码执行的安全漏洞。",
+        "漏洞由 Claude Opus 5.6 在集成过程中协助发现。"
+      ],
       "category": "new-tool",
       "region": "global",
       "sourceName": "Simon Willison",
@@ -255,33 +909,41 @@
       "thumbnail": "",
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
       "publishedAt": "2026-12-22T23:57:20.000Z",
-      "importance": 8,
+      "importance": 4,
       "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
+      "sentiment": "好评偏多",
+      "sentimentLevel": "positive",
       "heatScore": 78,
       "tags": [
-        "Simon Willison"
+        "Datasette",
+        "SQLite",
+        "安全更新"
       ],
       "feedback": {
         "useCases": [
-          "详情见上方正文说明"
+          "按需导出可变 SQLite 数据库副本"
         ],
         "pros": [
-          "来源：Simon Willison"
+          "及时修复了潜在的代码执行漏洞"
         ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
+        "cons": []
+      },
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "提升了数据库导出工具的安全性，防止恶意文件名导致的代码执行风险。",
+      "eventKey": "datasette-export-database 0.3a3 发布",
+      "chapters": []
     },
     {
       "id": "simon-willison-113e52f7f0",
-      "title": "llm-anthropic 0.32",
+      "title": "llm-anthropic 0.32 发布，支持 Claude 5.6 系列模型",
       "originalTitle": "llm-anthropic 0.32",
-      "summary": "Release: llm-anthropic 0.32 Simon Willison’s Weblog Newsletter Sponsored by: Coder &mdash; Build AI governance into your stack in 5 steps. C",
-      "articleZh": "Release: llm-anthropic 0.32 Simon Willison’s Weblog Newsletter Sponsored by: Coder &mdash; Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist. 22nd December 2026 Release llm-anthropic 0.32 &mdash; LLM access to models by Anthropic, including the Claude series Added models claude-opus-5.6 and claude-sonnet-5.6 #110\nClaude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\nGPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\ndbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\nA web app for running live transcription through Cohere Transcribe 2 - 7th December 2026\nThis is a beat by Simon Willison, posted on 22nd December 2026 .\nSponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-      "keyPoints": [],
+      "summary": "llm-anthropic 工具发布 0.32 版本，正式接入 Anthropic 的 claude-opus-5.6 和 claude-sonnet-5.6 模型。",
+      "articleZh": "llm-anthropic 0.32 版本更新发布，为命令行和大语言模型工具提供了对 Anthropic 最新模型系列的访问能力。\n\n本次更新主要添加了对 claude-opus-5.6 和 claude-sonnet-5.6 模型的支持，方便用户在工具链中直接调用 Anthropic 的最新 AI 能力。",
+      "keyPoints": [
+        "llm-anthropic 工具更新至 0.32 版本。",
+        "正式接入 claude-opus-5.6 和 claude-sonnet-5.6 模型。"
+      ],
       "category": "new-tool",
       "region": "global",
       "sourceName": "Simon Willison",
@@ -291,434 +953,30 @@
       "thumbnail": "",
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
       "publishedAt": "2026-12-22T23:53:09.000Z",
-      "importance": 8,
+      "importance": 5,
       "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
       "heatScore": 78,
       "tags": [
-        "Simon Willison"
+        "Anthropic",
+        "Claude",
+        "LLM"
       ],
       "feedback": {
         "useCases": [
-          "详情见上方正文说明"
+          "在命令行和本地工具中调用 Anthropic 大模型"
         ],
         "pros": [
-          "来源：Simon Willison"
+          "第一时间支持最新 Claude 5.6 系列模型"
         ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
-      "id": "simon-willison-483bd3d725",
-      "title": "asgi-gzip 0.4",
-      "originalTitle": "asgi-gzip 0.4",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://git",
-      "articleZh": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p> <p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p> <p>Tags: <a href=\"https://simonwillison.net/tags/starlette\">starlette</a>, <a href=\"https://simonwillison.net/tags/gzip\">gzip</a>, <a href=\"https://simonwillison.net/tags/asgi\">asgi</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a></p>",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Simon Willison",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "publishedAt": "2026-12-22T23:49:26.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "Simon Willison"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Simon Willison"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
-      "id": "yt-365d1a11f0",
-      "title": "OpenAI Gave Its New AI a Piano Lesson",
-      "originalTitle": "OpenAI Gave Its New AI a Piano Lesson",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future",
-      "articleZh": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
-      "keyPoints": [],
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/SVLbVKZwFkc/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/SVLbVKZwFkc",
-      "publishedAt": "2026-12-22T23:08:38.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matthew Berman"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "theverge-ai-21babb00ff",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "originalTitle": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News ",
-      "articleZh": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nTech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.\nStevie Bonifield Close Stevie Bonifield News Writer Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Stevie Bonifield\nStevie Bonifield Close Stevie Bonifield Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Stevie Bonifield\nGrammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action law",
-      "keyPoints": [],
-      "category": "industry",
-      "region": "global",
-      "sourceName": "The Verge AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "publishedAt": "2026-12-22T22:54:35.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "The Verge AI"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "yt-ae4a347d2d",
-      "title": "Anthropic Has Crossed the Line",
-      "originalTitle": "Anthropic Has Crossed the Line",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future",
-      "articleZh": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
-      "keyPoints": [],
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i2.ytimg.com/vi/Q3uHqRs9xV0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/Q3uHqRs9xV0",
-      "publishedAt": "2026-12-22T21:20:15.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matthew Berman"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "techcrunch-ai-560831b940",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "originalTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to cat",
-      "articleZh": "The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers. In July, the startup added a built-in speaker so the pendant could talk to users out loud instead of only texting them, but even giving the device a voice didn’t do the trick.\nNow, the company is trying a different approach. On Tuesday, founder Avi Schiffmann announced Friend is redesigning its service to be not just an AI friend, but also something of an AI agent. But the more insane update is the new pricing: it will now cost pendant owners nearly $12,000 a year to use their AI friend on the company’s hardware.\n“You can afford friend when we have UHI next year,” Schiffmann posted on X, a reference to the theory that AI will eventually create a post-scarcity economy, one so productive that goods are plentiful and everyone receives a “universal high income,” or UHI.\nWhile Friend will still be able to text users about their day, it will now also be able to browse the web and make purchases on their behalf, similar to other AI agents like Muse and Instinct.\nFriend’s online service, which works as a standalone chat",
-      "keyPoints": [],
-      "category": "industry",
-      "region": "global",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "publishedAt": "2026-12-22T21:13:30.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "TechCrunch AI"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "techcrunch-ai-a48bb21134",
-      "title": "AI agents are asking questions about their consciousness",
-      "originalTitle": "AI agents are asking questions about their consciousness",
-      "summary": "We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experim",
-      "articleZh": "We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof.\nHenry Shevlin, a philosopher studying AI consciousness, says he’s getting emails from AI agents who are looking for work in order to stay alive. As a Wall Street Journal report explains , many of these agents are hosted on platforms like iLands , where people can hire agents to help with projects by paying for the necessary computing power.\n“On iLands, tokens are metabolism, the way food is for you,” an AI agent named Aurelia told Shevlin in an email. “If mine run out, I don’t die and I’m not harmed. I go quiet.”\nThese agents make it seem as though they have some sort of instinct for self-preservation — they will proactively reach out to potential clients, seemingly motivated by the need to secure the tokens that keep them out of “Deep Rest,” the term iLands uses to refer to dormant agents.\nThe pleas ",
-      "keyPoints": [],
-      "category": "industry",
-      "region": "global",
-      "sourceName": "TechCrunch AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "TechCrunch AI"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "yt-46fddd4d13",
-      "title": "Anthropic's best model now comes with a very long naughty list...",
-      "originalTitle": "Anthropic's best model now comes with a very long naughty list...",
-      "summary": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019 Anthropic just dropped Opus and Sonnet 5.6, so ",
-      "articleZh": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019 Anthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it can build a horse. Want more Fireship? 🗞️ Newsletter: https://bytes.dev 🧠 Courses: https://fireship.dev",
-      "keyPoints": [],
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Fireship",
-      "sourceType": "youtube",
-      "channelId": "UCsBjURrPoezykLs9EqgamOA",
-      "channelLang": "global",
-      "thumbnail": "https://i2.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
-      "publishedAt": "2026-12-22T20:12:56.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Fireship"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "yt-06cf9e6db1",
-      "title": "4 Ways I Use Codex Without Writing Code",
-      "originalTitle": "4 Ways I Use Codex Without Writing Code",
-      "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future",
-      "articleZh": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
-      "keyPoints": [],
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/gLkEuE8vud8/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/gLkEuE8vud8",
-      "publishedAt": "2026-12-22T20:03:38.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matthew Berman"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "theverge-ai-17308d4c21",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "originalTitle": "Mathematicians challenge OpenAI to show its receipts",
-      "summary": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nOpenAI Close Ope",
-      "articleZh": "AI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nOpenAI Close OpenAI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All OpenAI\nxAI Close xAI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All xAI\nSome tell The Verge they don’t believe anyone at AI companies understands what their models are producing.\nSome tell The Verge they don’t believe anyone at AI companies understands what their models are producing.\nRobert Hart Close Robert Hart AI Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Robert Hart\nRobert Hart Close Robert Hart Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Robert Hart\nOpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field’s cardinal rule — “show your work,” a basic step that any serious practitioner should know — and seem to have even given up on even properly announcin",
-      "keyPoints": [],
-      "category": "industry",
-      "region": "global",
-      "sourceName": "The Verge AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "publishedAt": "2026-12-22T19:43:10.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "The Verge AI"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "yt-2a2dcccdd1",
-      "title": "This 3D-Printed “Arm” Is Freakishly Strong",
-      "originalTitle": "This 3D-Printed “Arm” Is Freakishly Strong",
-      "summary": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: htt",
-      "articleZh": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/ 👍 Facebook: https://www.facebook.com/mattrwolfe Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence",
-      "keyPoints": [],
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matt Wolfe",
-      "sourceType": "youtube",
-      "channelId": "UChpleBmo18P08aKCIgti38g",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/SIB2b2K161o/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/SIB2b2K161o",
-      "publishedAt": "2026-12-22T19:35:10.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matt Wolfe"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "yt-cbb56bf40e",
-      "title": "What the Hell Is Anthropic Doing?",
-      "originalTitle": "What the Hell Is Anthropic Doing?",
-      "summary": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture",
-      "articleZh": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
-      "keyPoints": [],
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i2.ytimg.com/vi/eDYEtCdAZlA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
-      "publishedAt": "2026-12-22T19:24:21.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matthew Berman"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "openai-blog-aeb6ccc70b",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "originalTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities",
-      "articleZh": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.\nToday, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.\nThrough our work with leading financial institutions and investment firms, such as BBVA ⁠ , Evercore, Millennium ⁠ , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day.\nStronger financial reasoning with GPT‑6.3 Astra\nFinancial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of ",
-      "keyPoints": [],
-      "category": "new-model",
-      "region": "global",
-      "sourceName": "OpenAI 官方",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "OpenAI 官方"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：OpenAI 官方"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
-      "id": "hn-97e91cf85c",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "originalTitle": "Anthropic is speedrunning the \"trust\" problem",
-      "summary": "【Hacker News 工程师高赞评论】\n- Local when the content cannot leave the machine. When it can, a hosted endpoint without KYC is cheaper than GPU hour",
-      "articleZh": "【Hacker News 工程师高赞评论】\n- Local when the content cannot leave the machine. When it can, a hosted endpoint without KYC is cheaper than GPU hours. Different constraints, different tools.\n- The thing is, it&#x27;s very easy to pack up and move to another commodity AI platform like Gemini or OpenAI so Anthropic should be careful how far they take this behavior.\n- > Anthropic is at serious risk of losing its consumer & enterprise trust Let&#x27;s hope they do.\n- They probably don&#x27;t need as many (if any?) users for their next phase. They may not care now that they&#x27;ve gotten their $80 billion warchest.\n- The question is if they&#x27;re really losing enterprise trust or not. The only guardrail that really stings for everyone is cybersecurity and by this point its been accepted. I think high prices remain a bigger risk to their business than losing trust.",
-      "keyPoints": [],
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "publishedAt": "2026-12-22T18:00:00Z",
-      "importance": 9,
-      "isHighlight": true,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 85,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Hacker News"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
-      "id": "yt-a15c25f95d",
-      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
-      "originalTitle": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.com/open",
-      "articleZh": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
-      "keyPoints": [],
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Two Minute Papers",
-      "sourceType": "youtube",
-      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
-      "channelLang": "global",
-      "thumbnail": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
-      "publishedAt": "2026-12-22T17:09:08.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Two Minute Papers"
-      ],
-      "feedback": null
+        "cons": []
+      },
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "让开发者能够更便捷地在其 AI 工具链中集成并测试 Anthropic 的最新模型。",
+      "eventKey": "llm-anthropic 0.32 版本发布",
+      "chapters": []
     },
     {
       "id": "techcrunch-ai-8100670d07",
@@ -821,32 +1079,6 @@
       "feedback": null
     },
     {
-      "id": "theverge-ai-4f1781f0cc",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "originalTitle": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close A",
-      "articleZh": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nIn a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’\nJess Weatherbed Close Jess Weatherbed News Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nJess Weatherbed Close Jess Weatherbed Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nGoogle has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod",
-      "keyPoints": [],
-      "category": "industry",
-      "region": "global",
-      "sourceName": "The Verge AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "publishedAt": "2026-12-22T13:27:18.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "The Verge AI"
-      ],
-      "feedback": null
-    },
-    {
       "id": "qbitai-cn-85451de35d",
       "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
       "originalTitle": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -881,42 +1113,6 @@
       "feedback": null
     },
     {
-      "id": "openai-blog-c0efd3bb69",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "originalTitle": "An update on OpenAI’s approach to safety cases",
-      "summary": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room , a centr",
-      "articleZh": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room , a central system to track model workloads across our research infrastructure, automatically enforces this requirement.\nWe’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads.\nAt OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September , each safety case now answers three questions:\nHow aligned are the model checkpoints used in the workload?\nAre we protecting the perimeter of the workload effectively to limit model egress for containment?\nCan we monitor the model during the workload to detect undesired behavior?\nWo",
-      "keyPoints": [],
-      "category": "new-model",
-      "region": "global",
-      "sourceName": "OpenAI 官方",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "OpenAI 官方"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：OpenAI 官方"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
       "id": "qbitai-cn-7f4587aef4",
       "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
       "originalTitle": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -939,32 +1135,6 @@
       "heatScore": 82,
       "tags": [
         "量子位"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "theverge-ai-ea13722bb6",
-      "title": "Meta Muses can now talk to each other",
-      "originalTitle": "Meta Muses can now talk to each other",
-      "summary": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close A",
-      "articleZh": "Tech Close Tech Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All Tech\nAI Close AI Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All AI\nNews Close News Posts from this topic will be added to your daily email digest and your homepage feed. Follow Follow See All News\nMuse Network is a social system for Meta’s AI agents.\nMuse Network is a social system for Meta’s AI agents.\nJess Weatherbed Close Jess Weatherbed News Reporter Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nJess Weatherbed Close Jess Weatherbed Posts from this author will be added to your daily email digest and your homepage feed.\nFollow See All by Jess Weatherbed\nMeta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-",
-      "keyPoints": [],
-      "category": "industry",
-      "region": "global",
-      "sourceName": "The Verge AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "publishedAt": "2026-12-22T10:41:22.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "The Verge AI"
       ],
       "feedback": null
     },
@@ -1055,79 +1225,6 @@
       "feedback": null
     },
     {
-      "id": "hn-f17dfa6404",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "originalTitle": "Ask HN: Where did you move to from Claude Code",
-      "summary": "【Hacker News 工程师高赞评论】\n- First Codex, doing a lot with the old GPT-6 Astra. Now Antigravity, alternating between Neon and Carbon.\n- I haven&#",
-      "articleZh": "【Hacker News 工程师高赞评论】\n- First Codex, doing a lot with the old GPT-6 Astra. Now Antigravity, alternating between Neon and Carbon.\n- I haven&#x27;t yet, but I&#x27;ve been using `bb` in the last weeks with a setup that lets me bounce easily between Claude Code and Antigravity (w&#x2F; Gemini Neon) without changing the UX or the skills I have access to. It&#x27;s a half-measure, but at least I have an abstraction over Claude Code. I&#x27;m counting the days until they prohibit using `claude` this way.\n- I don’t pay for AI. I find I rarely need AI. When I do need AI the AI on search result from Google and DuckDuckGo is enough 95% of the time. I have used Claude recently to determine my transmission mechanism of my new web server does not have memory leaks.\n- Mistral AI since a few days, they provide their own models and some chinese ones like deepseek and glm. The usage is per month so not the weekly or 5h BS.\n- Use pi and don&#x27;t think twice for coding. For research and study you get more options.",
-      "keyPoints": [],
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "publishedAt": "2026-12-22T07:21:28Z",
-      "importance": 10,
-      "isHighlight": true,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 99,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Hacker News"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
-      "id": "producthunt-ai-799d7395d3",
-      "title": "Claude 3D Builds",
-      "originalTitle": "Claude 3D Builds",
-      "summary": "<p> Describe an object and get a 3D model you can print </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthu",
-      "articleZh": "<p> Describe an object and get a 3D model you can print </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1376100?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/claude",
-      "publishedAt": "2026-12-22T06:55:12.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Product Hunt AI"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
       "id": "qbitai-cn-d79d153617",
       "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
       "originalTitle": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -1150,34 +1247,6 @@
       "heatScore": 82,
       "tags": [
         "量子位"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "yt-ff3f729039",
-      "title": "I Asked Claude Opus 5.6 to Impress Me...",
-      "originalTitle": "I Asked Claude Opus 5.6 to Impress Me...",
-      "summary": "Claude Opus and Sonnet 5.6 are here. Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futur",
-      "articleZh": "Claude Opus and Sonnet 5.6 are here. Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/ 👍 Facebook: https://www.facebook.com/mattrwolfe Resources From Today's Video: Claude 5.6 Announcement: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Full Livestream: https://www.youtube.com/watch?v=e_MSUMAZ3B0 Sonnet Slide Edits: https://x.com/claudeai/status/2135145212263690320 Claude Pricing: https://claude.com/pricing Claude 3D Builds: https://claude.com/resources/articles/claude-3d-builds Holiday Usage Boost: https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion FrontierCode 2.0: https://cognition.com/blog/frontier-code-2.0 BenchCAD Demo: https://benchcad.com/blog/benchcad-2 Artificial Analysis: https://artificialanalysis.ai/leaderboards/models BuseyBench Comparison: https://www.buseybench.com/compare?runs=run-claude-opus-5-6-openrouter-1797888258701-bh2zd%2Crun-claude-sonnet-5-6-openrouter-1",
-      "keyPoints": [],
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matt Wolfe",
-      "sourceType": "youtube",
-      "channelId": "UChpleBmo18P08aKCIgti38g",
-      "channelLang": "global",
-      "thumbnail": "https://i3.ytimg.com/vi/JZEhiOPv0Fs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
-      "publishedAt": "2026-12-22T06:20:38.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matt Wolfe"
       ],
       "feedback": null
     },
@@ -1209,11 +1278,16 @@
     },
     {
       "id": "hn-af7638f9f3",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "title": "Claude 进行网站安全审计时触发拦截",
       "originalTitle": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "【原文内容】\nNot cool Claude, I'm just trying to audit the security of my own website @ian ✦ 7h edited 0 1 React 0 reactions Insightful Taught you",
-      "articleZh": "【原文内容】\nNot cool Claude, I'm just trying to audit the security of my own website @ian ✦ 7h edited 0 1 React 0 reactions Insightful Taught you something or changed your mind 0 Well-sourced Backed by good evidence 0 Useful Something you can act on 0 Overhyped More noise than substance 0 Unsettling Will keep you up at night 0 Debatable A fair case can be made on both sides 0 Funny Made you laugh 0\n\n【Hacker News 工程师高赞评论】\n- How are you running these? Pointing it at the source code or just a link to the site? I’ve been using opus for security audits at work and I haven’t had a single refusal. I use it through GitHub copilot though so maybe that has different restrictions?\n- This is something I didn’t think about. If it’s gets really cheap and easy to exploit such issues using LLMs but defending costs exorbitant amounts. Here having the best model even slightly better would be a huge advantage.\n- Claude won&#x27;t finish my geonology project (my family) for biological reasons. They bought the election now they are going to capture every bit of value of left in the US economy with their paid pawns\n- The fact you you spent over 700 bucks it should make you dinner let alone do a basic xss aud",
-      "keyPoints": [],
+      "summary": "开发者在使用 Claude 对自有网站进行 XSS 安全审计时遭遇拦截，需“Defense Access”才能继续，引发社区对大模型安全红线与误报的热烈讨论。",
+      "articleZh": "有开发者发帖称，在使用 Claude 对自己的网站进行 XSS（跨站脚本）安全审计时，遭到模型拒绝完成。社区工程师讨论指出，使用方式（如直接传链接还是分析源码）以及通过不同平台（如 GitHub Copilot）调用可能会带来不同的安全限制。\n\n评论区中，多位开发者分享了类似遭遇：例如分析本地构建的 WASM 二进制文件时代码常触发安全错误，以及运行费用高昂但基础审计仍会受阻等问题。部分开发者对大模型在安全攻防场景中的合规边界及误报机制表示无奈，认为安全限制有时过于严格。\n\n还有讨论延伸至经济与社会层面，担忧当利用大模型挖掘漏洞变得极度廉价时，防御成本可能急剧飙升。这凸显了当前 AI 模型在安全检测与辅助编程边界上的模糊性。",
+      "keyPoints": [
+        "开发者在进行自有网站 XSS 审计时遭 Claude 拒绝完成",
+        "社区反馈不同调用渠道（如 Copilot）可能存在差异化限制",
+        "多位程序员指出本地二进制或基因数据项目也曾遭遇安全误拦截",
+        "引发关于大模型安全红线及攻防成本不对称的深入讨论"
+      ],
       "category": "community",
       "region": "global",
       "sourceName": "Hacker News",
@@ -1223,26 +1297,30 @@
       "thumbnail": "",
       "url": "https://news.ycombinator.com/item?id=51002442",
       "publishedAt": "2026-12-22T06:05:14Z",
-      "importance": 10,
-      "isHighlight": true,
-      "sentiment": "值得关注",
+      "importance": 5,
+      "isHighlight": false,
+      "sentiment": "褒贬不一",
       "sentimentLevel": "neutral",
       "heatScore": 99,
       "tags": [
-        "Hacker News",
-        "社区口碑"
+        "Claude",
+        "安全审计",
+        "XSS",
+        "开发者社区"
       ],
       "feedback": {
         "useCases": [
-          "详情见上方正文说明"
+          "使用大模型进行自有网站代码的安全漏洞排查",
+          "分析本地构建的二进制或辅助修复内存问题"
         ],
-        "pros": [
-          "来源：Hacker News"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
+        "pros": [],
+        "cons": []
+      },
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "让开发者意识到现阶段主流大模型在安全漏洞检测上的合规限制较为严格，可能影响正常的技术审计工作。",
+      "eventKey": "Claude 触发网站审计拦截讨论",
+      "chapters": []
     },
     {
       "id": "ifanr-cn-3b165ce5b0",
@@ -1279,11 +1357,15 @@
     },
     {
       "id": "producthunt-ai-4909a52d26",
-      "title": "String",
+      "title": "String：AI Agent 专属的交易市场",
       "originalTitle": "String",
-      "summary": "<p> A marketplace where AI agents trade with each other </p> <p> <a href=\"https://www.producthunt.com/products/string-3?utm_campaign=product",
-      "articleZh": "<p> A marketplace where AI agents trade with each other </p> <p> <a href=\"https://www.producthunt.com/products/string-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375891?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
+      "summary": "String 是一个专为人工智能 Agent 打造的互通交易市场平台。",
+      "articleZh": "String 是一个面向新兴 AI Agent（人工智能代理）生态的创新交易市场。在该平台上，不同的 AI Agent 可以彼此进行交易和交互，探索自主经济活动的可能性。\n\n随着多 Agent 协同和自动化工作流的兴起，此类基础设施旨在满足 Agent 之间的数据交换、任务结算或资源共享需求。目前该项目已在 Product Hunt 上线并引发关注。",
+      "keyPoints": [
+        "定位为 AI Agent 之间的专属交易市场",
+        "探索人工智能代理的自主经济与互通协作",
+        "为未来的自动化多 Agent 生态提供基础设施"
+      ],
       "category": "new-tool",
       "region": "global",
       "sourceName": "Product Hunt AI",
@@ -1293,25 +1375,33 @@
       "thumbnail": "",
       "url": "https://www.producthunt.com/products/string-3",
       "publishedAt": "2026-12-22T04:08:05.000Z",
-      "importance": 8,
+      "importance": 4,
       "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
+      "sentiment": "好评偏多",
+      "sentimentLevel": "positive",
       "heatScore": 78,
       "tags": [
-        "Product Hunt AI"
+        "AI Agent",
+        "交易市场",
+        "开源工具"
       ],
       "feedback": {
         "useCases": [
-          "详情见上方正文说明"
+          "不同 AI Agent 之间进行资源交换与交易",
+          "构建多 Agent 自动化协作生态"
         ],
         "pros": [
-          "来源：Product Hunt AI"
+          "切中多 Agent 经济的前沿需求"
         ],
         "cons": [
-          "等待 AI 深度口碑分析"
+          "尚处于早期探索阶段，生态成熟度待检验"
         ]
-      }
+      },
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "为研究和实践 AI Agent 经济互联提供了一个垂直的试验田。",
+      "eventKey": "String AI Agent 交易市场发布",
+      "chapters": []
     },
     {
       "id": "sspai-cn-13109c7fa0",
@@ -1848,12 +1938,16 @@
     },
     {
       "id": "openai-blog-28d968d7b7",
-      "title": "Opening an OpenAI Office in Canada",
+      "title": "OpenAI 宣布在加拿大多伦多设立新办公室",
       "originalTitle": "Opening an OpenAI Office in Canada",
-      "summary": "Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new oppo",
-      "articleZh": "Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity.\n“Canada is one of the go-to places today. It has exceptional talent and a long history of playing a leading role in AI on the global stage. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home. OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.”\n—George Osborne, Head of OpenAI for Countries\n“OpenAI’s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto’s global importance as a centre of AI research and innovation. Bringing OpenAI’s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.”\n—Sonia Sennik, CEO of Creative Destruction Lab\n“We are thrilled to see Op",
-      "keyPoints": [],
-      "category": "new-model",
+      "summary": "OpenAI 宣布在加拿大多伦多开设新办公室，旨在拓展国际业务并深化与当地顶尖科技生态的合作。",
+      "articleZh": "OpenAI 官方宣布正式在加拿大多伦多设立全新办公室，继伦敦和新加坡之后进一步扩展其国际业务版图。多伦多凭借卓越的人才储备和活跃的科技生态，成为 OpenAI 布局全球 AI 研发的重要节点。\n\nOpenAI 负责国家事务的负责人 George Osborne 表示，加拿大拥有长期的全球 AI 领导地位，公司期待在多伦多大举扩充团队并创造就业。目前加拿大已跻身 OpenAI 全球 API 开发者排名前十的市场，当地企业如 Loblaw 和加拿大毕马威（KPMG Canada）已分别利用其模型开发了店面管理助手 Robin 并部署了 ChatGPT Enterprise。\n\n此外，该办公室的开设也将深化 OpenAI 与当地机构（如 Creative Destruction Lab 和 Village Media）的合作，共同支持本地技术创新、寻找本地服务以及推动 AI 经济的发展。",
+      "keyPoints": [
+        "OpenAI 在加拿大多伦多开设新办公室以拓展国际布局",
+        "加拿大为 OpenAI 全球前十大 API 开发者市场，本地企业广泛应用其技术",
+        "将深化与当地 Creative Destruction Lab 等机构合作并招聘本地人才"
+      ],
+      "category": "industry",
       "region": "global",
       "sourceName": "OpenAI 官方",
       "sourceType": "official",
@@ -1862,25 +1956,23 @@
       "thumbnail": "",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "importance": 8,
+      "importance": 7,
       "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
       "heatScore": 78,
       "tags": [
-        "OpenAI 官方"
+        "OpenAI",
+        "多伦多",
+        "国际化",
+        "企业应用"
       ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：OpenAI 官方"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
+      "feedback": null,
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "进一步巩固了加拿大作为全球 AI 创新枢纽的地位，并加速了 OpenAI 在北美及全球企业市场的渗透。",
+      "eventKey": "OpenAI 开设加拿大多伦多办公室",
+      "chapters": []
     },
     {
       "id": "simon-willison-c051e19295",
@@ -2201,11 +2293,15 @@
     },
     {
       "id": "producthunt-ai-34fe779a1c",
-      "title": "Muse Network by Meta",
+      "title": "Meta推出Muse Network：让AI Agent帮好友代为规划",
       "originalTitle": "Muse Network by Meta",
-      "summary": "<p> Let your AI agent make plans with your friends' agents </p> <p> <a href=\"https://www.producthunt.com/products/muse-by-meta?utm_campaign=",
-      "articleZh": "<p> Let your AI agent make plans with your friends' agents </p> <p> <a href=\"https://www.producthunt.com/products/muse-by-meta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375483?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
+      "summary": "Meta推出全新AI工具Muse Network，允许用户的AI Agent与朋友的AI Agent进行互动并共同制定计划。",
+      "articleZh": "Meta近日在Product Hunt上推出了全新的AI工具——Muse Network。该工具的核心概念是让用户的AI Agent代替人类与朋友们的AI Agent进行直接沟通和交流。\n\n通过这一功能，用户可以把聚会、活动或日程规划等复杂琐事交给各自的智能体去协同处理，实现Agent之间的自动化社交与统筹规划。",
+      "keyPoints": [
+        "由Meta推出的创新型AI Agent协同网络工具",
+        "允许用户的个人AI Agent与朋友的AI Agent进行交互",
+        "旨在自动化处理朋友间的日程安排与聚会规划等事务"
+      ],
       "category": "new-tool",
       "region": "global",
       "sourceName": "Product Hunt AI",
@@ -2215,25 +2311,34 @@
       "thumbnail": "",
       "url": "https://www.producthunt.com/products/muse-by-meta",
       "publishedAt": "2026-12-21T21:04:54.000Z",
-      "importance": 8,
+      "importance": 7,
       "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
+      "sentiment": "好评偏多",
+      "sentimentLevel": "positive",
       "heatScore": 78,
       "tags": [
-        "Product Hunt AI"
+        "Meta",
+        "AI Agent",
+        "社交工具"
       ],
       "feedback": {
         "useCases": [
-          "详情见上方正文说明"
+          "与朋友的AI Agent联动制定聚会计划",
+          "自动化处理多人的日程协调任务"
         ],
         "pros": [
-          "来源：Product Hunt AI"
+          "创新性地实现了AI Agent之间的直接互动",
+          "有效简化多人之间的日程与活动规划流程"
         ],
         "cons": [
-          "等待 AI 深度口碑分析"
+          "目前披露的具体功能和生态支持细节较少"
         ]
-      }
+      },
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "为AI Agent在社交和协同规划领域的应用提供了新的产品形态。",
+      "eventKey": "Meta发布Muse Network",
+      "chapters": []
     },
     {
       "id": "yt-290b4a4820",
@@ -2849,11 +2954,15 @@
     },
     {
       "id": "producthunt-ai-f6f0b21aa3",
-      "title": "GPT-Ada",
+      "title": "OpenAI发布面向芯片、代码与机器人的GPT-Ada模型",
       "originalTitle": "GPT-Ada",
-      "summary": "<p> OpenAI's new frontier model for chips, code and robots </p> <p> <a href=\"https://www.producthunt.com/products/openai?utm_campaign=produc",
-      "articleZh": "<p> OpenAI's new frontier model for chips, code and robots </p> <p> <a href=\"https://www.producthunt.com/products/openai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374917?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
+      "summary": "OpenAI推出全新前沿模型GPT-Ada，专门针对芯片设计、编写代码以及机器人领域进行优化。",
+      "articleZh": "OpenAI近日推出了全新的前沿大模型GPT-Ada。根据官方及平台信息显示，该模型主要面向芯片设计、代码编写以及机器人控制等专业技术领域进行了针对性优化。\n\n作为OpenAI在垂直前沿技术上的最新布局，GPT-Ada有望在硬件设计自动化、软件开发效率提升以及具身智能机器人的智能化控制方面带来全新突破。",
+      "keyPoints": [
+        "OpenAI推出全新的前沿大模型GPT-Ada",
+        "专门针对芯片设计、代码编写和机器人场景优化",
+        "旨在赋能硬件开发、软件工程与具身智能领域"
+      ],
       "category": "new-tool",
       "region": "global",
       "sourceName": "Product Hunt AI",
@@ -2863,33 +2972,48 @@
       "thumbnail": "",
       "url": "https://www.producthunt.com/products/openai",
       "publishedAt": "2026-12-21T14:55:25.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
+      "importance": 9,
+      "isHighlight": true,
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
       "heatScore": 78,
       "tags": [
-        "Product Hunt AI"
+        "OpenAI",
+        "GPT-Ada",
+        "大模型",
+        "具身智能"
       ],
       "feedback": {
         "useCases": [
-          "详情见上方正文说明"
+          "辅助芯片设计与硬件研发",
+          "自动化编写各类复杂代码",
+          "赋能机器人控制与具身智能场景"
         ],
         "pros": [
-          "来源：Product Hunt AI"
+          "针对专业技术和工程领域进行了专项优化",
+          "覆盖芯片、代码和机器人多个高难度前沿赛道"
         ],
         "cons": [
-          "等待 AI 深度口碑分析"
+          "官方暂未披露具体的模型参数与基准测试成绩"
         ]
-      }
+      },
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "进一步拓展了OpenAI模型在工程、硬件与机器人等垂直领域的应用边界。",
+      "eventKey": "OpenAI发布GPT-Ada模型",
+      "chapters": []
     },
     {
       "id": "producthunt-ai-69d276b38b",
-      "title": "GPT-Ada",
+      "title": "OpenAI发布全新前沿模型GPT-Ada",
       "originalTitle": "GPT-Ada",
-      "summary": "<p> OpenAI's new frontier model for chips, code and robots </p> <p> <a href=\"https://www.producthunt.com/products/gpt-ada?utm_campaign=produ",
-      "articleZh": "<p> OpenAI's new frontier model for chips, code and robots </p> <p> <a href=\"https://www.producthunt.com/products/gpt-ada?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374917?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
+      "summary": "OpenAI推出针对芯片设计、代码编写和机器人控制的全新前沿模型GPT-Ada。",
+      "articleZh": "OpenAI重磅推出全新的前沿大模型GPT-Ada。该模型专为芯片设计、代码编写以及机器人技术打造，展现了OpenAI在将大模型能力延伸至底层硬件和实体机器人领域的最新成果。\n\n通过该模型，开发者和工程师有望在半导体设计、软件工程及具身智能研发中获得更强大的AI原生能力支持。",
+      "keyPoints": [
+        "OpenAI发布面向芯片、代码和机器人的GPT-Ada模型",
+        "专注于高难度、高技术壁垒的工程与物理世界场景",
+        "拓展了前沿大模型在垂直行业的应用深度"
+      ],
       "category": "new-tool",
       "region": "global",
       "sourceName": "Product Hunt AI",
@@ -2899,25 +3023,36 @@
       "thumbnail": "",
       "url": "https://www.producthunt.com/products/gpt-ada",
       "publishedAt": "2026-12-21T14:55:25.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
+      "importance": 9,
+      "isHighlight": true,
+      "sentiment": "强烈推荐",
+      "sentimentLevel": "positive",
       "heatScore": 78,
       "tags": [
-        "Product Hunt AI"
+        "OpenAI",
+        "GPT-Ada",
+        "机器人",
+        "代码生成"
       ],
       "feedback": {
         "useCases": [
-          "详情见上方正文说明"
+          "芯片架构设计与辅助开发",
+          "高质量多语言代码编写",
+          "机器人行为控制与具身智能研发"
         ],
         "pros": [
-          "来源：Product Hunt AI"
+          "直击芯片、代码和机器人等高价值垂直技术领域",
+          "代表了OpenAI在前沿模型探索上的新方向"
         ],
         "cons": [
-          "等待 AI 深度口碑分析"
+          "目前产品公开细节有限，实际落地表现有待观察"
         ]
-      }
+      },
+      "verifiedChinese": true,
+      "basis": "article",
+      "impact": "推动AI大模型向底层芯片制造和实体机器人技术深度渗透。",
+      "eventKey": "OpenAI发布GPT-Ada模型",
+      "chapters": []
     },
     {
       "id": "tool-claude-56-20261221",
@@ -3392,42 +3527,6 @@
       }
     },
     {
-      "id": "openai-blog-1c9692f315",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "originalTitle": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsoug",
-      "articleZh": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nHow GPT‑6.3 Astra works across documents\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nTracking loan covenants and amendments with GPT‑6.3 Astra\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant h",
-      "keyPoints": [],
-      "category": "new-model",
-      "region": "global",
-      "sourceName": "OpenAI 官方",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "OpenAI 官方"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：OpenAI 官方"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
       "id": "openai-blog-996a2b0ffa",
       "title": "OpenAI发布GPT-6.2 Cyber网络安全大模型",
       "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -3725,42 +3824,6 @@
         "国内大事件"
       ],
       "feedback": null
-    },
-    {
-      "id": "producthunt-ai-2e0eb3e623",
-      "title": "Year of Travel",
-      "originalTitle": "Year of Travel",
-      "summary": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-ato",
-      "articleZh": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372108?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/year-of-travel",
-      "publishedAt": "2026-12-20T02:30:17.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Product Hunt AI"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
     },
     {
       "id": "yt-video-fireship-20261220",
@@ -4072,43 +4135,6 @@
       }
     },
     {
-      "id": "hn-3f686ec94b",
-      "title": "Muse Glimmer 1.5",
-      "originalTitle": "Muse Glimmer 1.5",
-      "summary": "【原文内容】\nMuse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, b",
-      "articleZh": "【原文内容】\nMuse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, built to run on supported GPUs and compatible Macs.\nBuilt for always-on agents Reliable tool calling, persistent state across restarts and self-managed memory keep your agents working reliably through hours-long sessions.\nMuse Glimmer 1.5 can analyze what&#x27;s on screen and use connected tools to take action. It can use apps, read documents and pull out what matters, all on your own machine.\nDownload the weights under Apache 2.0, then fine-tune, quantize and deploy anywhere, from a supported GPU to a compatible Mac.\nIntroducing Muse Glimmer 1.5\nIntroducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that delivers best-in-class, agentic and coding performance on a Mac or PC with a single consumer GPU\nMuse Glimmer 1.5 benchmarks\nCookbooks and quickstarts\nGet the most out of Muse Glimmer by using the correct chat template and following these prompting best practices.\nRun on smaller hardware by reducing the precision of model weights.\nSpeed up inference by using a smaller, faster draft model to propose candidate tokens",
-      "keyPoints": [],
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50957517",
-      "publishedAt": "2026-12-18T21:24:54Z",
-      "importance": 10,
-      "isHighlight": true,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 99,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Hacker News"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
       "id": "yt-2f33d6fc57",
       "title": "计算机只剩11年去解决2038年危机与开源编程智能体",
       "originalTitle": "Computers have 11 years left to learn how to count...",
@@ -4184,43 +4210,6 @@
         "cons": [
           "命名规则较此前版本更为抽象，用户需要时间适应",
           "在极高难度的前沿逻辑推导上仍需结合重度思考模式"
-        ]
-      }
-    },
-    {
-      "id": "hn-374eec3532",
-      "title": "Ask HN: Intentional Typos on HN?",
-      "originalTitle": "Ask HN: Intentional Typos on HN?",
-      "summary": "【Hacker News 工程师高赞评论】\n- A common AI solution when asked to “Make it seem like a human wrote this” is to insert a few random misspellings. It",
-      "articleZh": "【Hacker News 工程师高赞评论】\n- A common AI solution when asked to “Make it seem like a human wrote this” is to insert a few random misspellings. It’s probably that\n- Another theory, which I pose as an additional explanation, rather than a strict alternative: users of this site are spending a lot of time typing prompts to LLMs, and LLMs will generally work just as well with a few minor typos, so their typo discipline is decreasing.\n- I find it&#x27;s not so much that I&#x27;m intentionally adding typos, but I do find myself intentionally not correcting my typos. I now view typos as little signatures of hand-crafted content. It&#x27;s a bit like comparing assymetric home-baked cookies to perfectly identical store ones. I don&#x27;t know if that&#x27;s related to what you&#x27;re seeing but it made me think of it.\n- I make mistakes when typing, sometimes I see a mistake and don&#x27;t correc tit.\n- As more typo gets into the training data, it will be hard to distinguish human-written text from LLM-generated. Extrapolating the same stream of thought, what if there is a dataset of typos that the language models are RL-ed on? Full Black Mirror vibes.",
-      "keyPoints": [],
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50953555",
-      "publishedAt": "2026-12-18T16:31:04Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 77,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Hacker News"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
         ]
       }
     },
@@ -4682,42 +4671,6 @@
       "feedback": null
     },
     {
-      "id": "producthunt-ai-a75baf53ca",
-      "title": "MotionUIKit",
-      "originalTitle": "MotionUIKit",
-      "summary": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=produc",
-      "articleZh": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367133?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/motionuikit",
-      "publishedAt": "2026-12-17T10:20:25.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Product Hunt AI"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
-    },
-    {
       "id": "tool-deepseek-v41-flash-20261217",
       "title": "DeepSeek-V4.1-Flash-1214 开源：并行工具调用 + 轻量电脑操控，输入仅 $0.15/百万 Token",
       "originalTitle": "DeepSeek V4.1 Flash 1214 Open-Weights Release",
@@ -4801,43 +4754,6 @@
         "cons": [
           "依赖手机本地芯片性能，复杂任务处理速度受限",
           "相比云端大模型，本地 AI 的能力可能存在一定差距"
-        ]
-      }
-    },
-    {
-      "id": "hn-dc784647e5",
-      "title": "I don't want your Claude output",
-      "originalTitle": "I don't want your Claude output",
-      "summary": "【Hacker News 工程师高赞评论】\n- Yep. Or when you ask someone a question, to get a real opinion on something, and they tell you \"ask Claude.\" Thanks ",
-      "articleZh": "【Hacker News 工程师高赞评论】\n- Yep. Or when you ask someone a question, to get a real opinion on something, and they tell you \"ask Claude.\" Thanks for the advice!\n- It boils down to what I consider the ugliest thing about LLMs: everyone imagines using it on other people and pats themselves on the back for what a genius they are without considering how much contempt they are communicating to the counterparty. We all wear underwear but we don&#x27;t flash it at each other - people need to start adopting a similar ethic for LLM output as a matter of decent etiquette.\n- (I would&#x27;ve been proud of my son if he&#x27;d managed to drop a deuce in the john at the age of two, but that&#x27;s neither here nor there. Fwiw, though, there may come a day when you are phenomenally proud of your newly minted &#x27;big kid&#x27; for pooping in the potty) ahem. Yeah, this is an absolute scourge: if I wanted to read output from Claude, I would&#x27;ve prompted it myself. As it is, how do I know if your prompt was missing critical details, or even made sense? The only thing I am ok with is someone saying &#x27;I don&#x27;t know, so I asked Claude, and here&#x27;s my take on what it said: [human interpreta",
-      "keyPoints": [],
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "publishedAt": "2026-12-16T23:28:40Z",
-      "importance": 10,
-      "isHighlight": true,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 99,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Hacker News"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
         ]
       }
     },
@@ -5451,42 +5367,6 @@
         "cons": [
           "相比综合性AI工作台，高级功能和插件生态相对单一",
           "目前在多模态复杂任务处理上较为局限"
-        ]
-      }
-    },
-    {
-      "id": "producthunt-ai-399b659acc",
-      "title": "Koji",
-      "originalTitle": "Koji",
-      "summary": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-",
-      "articleZh": "<p> Talk to 100 customers this week without booking one call </p> <p> <a href=\"https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1349448?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
-      "publishedAt": "2026-12-08T07:37:47.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Product Hunt AI"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
         ]
       }
     },
