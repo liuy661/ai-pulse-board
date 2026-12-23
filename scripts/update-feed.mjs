@@ -654,8 +654,9 @@ async function main() {
   const queue=[...new Map([...brandNew,...retry].filter(topical).map(i=>[i.id,i])).values()]
     .sort((a,b)=>(a.lastAttempt||0)-(b.lastAttempt||0)||Date.parse(b.publishedAt)-Date.parse(a.publishedAt));
   const fresh=brandNew.filter(i=>!pending.some(p=>p.id===i.id)).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt)).slice(0,20);
-  const videoQueue=queue.filter(i=>i.sourceType==='youtube'&&i.rawBody?.length>80).slice(0,3);
-  const batch=[...new Map([...videoQueue,...fresh,...queue].map(i=>[i.id,i])).values()].slice(0,36);
+  const eligible=queue.filter(i=>!i.lastAttempt||Date.now()-i.lastAttempt>=21600000);
+  const videoQueue=eligible.filter(i=>i.sourceType==='youtube'&&i.rawBody?.length>80).slice(0,3);
+  const batch=[...new Map([...videoQueue,...fresh,...eligible].map(i=>[i.id,i])).values()].slice(0,36);
   const processed=(aiEnabled?await processWithAI(batch,true):[]).filter(i=>i.verifiedChinese);
   const processedMap=new Map(processed.map(i=>[i.id,i]));
   const attempted=new Set(aiEnabled?batch.map(i=>i.id):[]);
@@ -698,9 +699,11 @@ async function main() {
   const output = {
     meta: {
       lastUpdated: new Date().toISOString(),
+      lastRun: aiEnabled ? env.GITHUB_RUN_ID : existing.meta?.lastRun,
+      lastCount: aiEnabled ? processed.length : existing.meta?.lastCount,
       lastDigest: processed.length ? new Date().toISOString() : existing.meta?.lastDigest || (existing.meta?.aiSummarized ? existing.meta.lastUpdated : null),
       aiSummarized: processed.length>0, translated:processed.length, pendingCount:waiting.length,
-      pipelineVersion: '3.1.0',
+      pipelineVersion: '3.2.0',
       sourcesCount: (sources.rssFeeds?.length || 0) + (sources.youtubeChannels?.length || 0) + 3
     },
     pending: waiting, items: finalItems

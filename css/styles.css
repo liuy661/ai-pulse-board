@@ -902,3 +902,11 @@ a { color: inherit; text-decoration: none; }
 .digestItem small{padding:0 18px}
 #panel-digest .pill-scroll{overflow:auto}
 @media(max-width:600px){.abstract{font-size:14px;padding:4px 12px}.digestTop{margin:12px 0}.digestMeta{font-size:12px}}
+
+#ownerDialog{margin:auto;width:min(420px,92vw);color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px;line-height:1.65}
+#ownerDialog::backdrop{background:#10152d80}
+#ownerDialog p,#ownerMsg,#refreshState{font-size:14px;margin:8px 0}
+#ownerDialog a,#refreshState{color:var(--primary)}
+#ownerDialog input{width:100%}
+#ownerDialog [hidden],#refreshState:empty{display:none}
+#ownerMsg{color:var(--text-secondary)}

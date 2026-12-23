@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' https://api.github.com">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#4F46E5" />
@@ -46,7 +47,7 @@
         </nav>
 
         <div class="header-actions">
-          <button class="icon-btn" id="btnRefresh" title="读取已发布内容，不调用 AI" aria-label="刷新数据">
+          <button class="icon-btn" id="btnRefresh" title="站主刷新并按需生成摘要" aria-label="刷新数据">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
           </button>
           <button class="icon-btn" id="btnTheme" title="切换浅色/深色模式" aria-label="切换主题">
@@ -70,10 +71,23 @@
 
     <!-- Main Content -->
     <main class="main-content">
-      <div class="catchup-strip" id="manualDigest">
-        <div class="catchup-text">自动收集不调用 AI。需要新摘要时，由站主在 GitHub 点 Run workflow，完成后回这里刷新。</div>
-        <a class="mini-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/liuy661/ai-pulse-board/actions/workflows/update-feed.yml">按需生成中文摘要 ↗</a>
-      </div>
+      <div id="refreshState" role="status" class="muted" style="overflow-wrap:anywhere"></div>
+      <dialog id="ownerDialog" aria-labelledby="ownerTitle">
+        <form id="ownerForm" class="form-stack" autocomplete="off">
+          <h3 id="ownerTitle">站主刷新</h3>
+          <div id="ownerSetup">
+            <p>阅读无需登录。生成新摘要会使用站主的 Gemini 额度。</p>
+            <p>首次使用请在 <a target="_blank" rel="noopener noreferrer" href="https://github.com/settings/personal-access-tokens/new">GitHub 创建细粒度令牌 ↗</a>，只选择 ai-pulse-board 仓库，授予 Actions 读写权限。请设置有效期。</p>
+            <input type="password" id="ownerToken" aria-label="GitHub 细粒度令牌" placeholder="github_pat_…" autocomplete="off">
+            <p>可选：设置至少 12 位的新密码，在本机加密保存授权。留空仅本页有效。不要输入 GitHub 密码或 Gemini 密钥。</p>
+          </div>
+          <input id="ownerPass" aria-label="本机解锁密码" type="password" placeholder="本机解锁密码" minlength="12" autocomplete="off">
+          <div id="ownerMsg" role="alert"></div>
+          <button class="mini-btn primary" id="ownerStart">授权并刷新</button>
+          <button class="mini-btn" type="button" id="ownerForget">移除本机授权</button>
+          <button class="mini-btn" type="button" id="ownerCancel">取消</button>
+        </form>
+      </dialog>
       <!-- Slim Catch-up Bar (Shared across News & Tools) -->
       <div class="catchup-strip" id="catchupStrip">
         <div class="catchup-text" id="catchupText">正在统计上次查看后的新增动态...</div>
@@ -276,7 +290,7 @@
       </div>
       <div class="modal-body">
         <div class="settings-card">
-          <h4>📱 装到手机主屏幕</h4>
+          <button id="removeOwner" class="mini-btn">移除本机刷新授权</button><h4>📱 装到手机主屏幕</h4>
           <ul class="guide-list">
             <li><strong>iPhone (Safari)</strong>：点底部分享按钮 <code>↑</code> →「添加到主屏幕」。</li>
             <li><strong>Android (Chrome / Edge)</strong>：点右上角 <code>⋮</code> →「添加到主屏幕 / 安装应用」。</li>

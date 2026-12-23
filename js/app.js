@@ -362,7 +362,7 @@
           <div class="empty-icon">🎬</div>
           <div class="empty-title">暂无匹配的视频更新</div>
           <p class="muted">${ch ? '此频道暂无可读摘要，云端抓取以仓库订阅列表为准。' : '试试切换「全部博主」。'}</p>
-          ${ch ? `<a class="mini-btn yt" style="margin-top:8px;" href="${safeUrl(ch.url)}" target="_blank" rel="noopener noreferrer">直达 ${esc(ch.name)} 频道 ↗</a>` : ''}
+          ${ch ? `<a class="mini-btn yt" style="margin-top:8px;" href="${esc(safeUrl(ch.url))}" target="_blank" rel="noopener noreferrer">直达 ${esc(ch.name)} 频道 ↗</a>` : ''}
         </div>
       `;
       return;
@@ -568,7 +568,7 @@
     `;
 
     document.getElementById('detailFoot').innerHTML = `
-      <a class="mini-btn ${isYt ? 'yt' : ''}" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer">
+      <a class="mini-btn ${isYt ? 'yt' : ''}" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">
         ${isYt ? '▶ 打开 YouTube 观看原视频 ↗' : '查看来源原链接 ↗'}
       </a>
       <button class="mini-btn ${bm ? 'primary' : ''}" id="detailBookmarkBtn">
@@ -646,15 +646,124 @@
     renderAll();
   }
 
-  async function triggerRefresh() {
-    const btn = document.getElementById('btnRefresh');
+  const el=id=>document.getElementById(id);
+  const vault='pulse.owner.v1', api='https://api.github.com';
+  const repoPath='/repos/liuy661/ai-pulse-board/actions/';
+  const ownerDialog=el('ownerDialog');
+  let auth='', busy=false, lockTimer;
+  const enc=new TextEncoder();
+  async function localKey(pass,salt){
+    const seed=await crypto.subtle.importKey('raw',enc.encode(pass),'PBKDF2',false,['deriveKey']);
+    return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},seed,
+      {name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+  }
+  async function seal(value,pass){
+    const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+    const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},await localKey(pass,salt),enc.encode(value));
+    localStorage.setItem(vault,JSON.stringify([[...salt],[...iv],[...new Uint8Array(data)]]));
+  }
+  async function unlock(pass){
+    const [salt,iv,data]=JSON.parse(localStorage.getItem(vault)).map(a=>new Uint8Array(a));
+    const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv},await localKey(pass,salt),data);
+    return new TextDecoder().decode(plain);
+  }
+  function forget(){
+    auth='';
+    localStorage.removeItem(vault);
+    ownerDialog.close();
+    showToast('本机授权已移除');
+  }
+  el('ownerForget').onclick=el('removeOwner').onclick=forget;
+  el('ownerCancel').onclick=()=>ownerDialog.close();
+  ownerDialog.onclose=()=>el('ownerForm').reset();
+  function openOwner(){
+    const saved=!!localStorage.getItem(vault);
+    el('ownerSetup').hidden=saved;
+    el('ownerToken').disabled=saved;
+    el('ownerPass').required=saved;
+    el('ownerForget').hidden=!saved;
+    el('ownerStart').textContent=saved?'解锁并刷新':'授权并刷新';
+    el('ownerMsg').textContent=saved?'解锁后会检查新资讯，并按需使用 Gemini 额度。':'';
+    ownerDialog.showModal();
+    el(saved?'ownerPass':'ownerToken').focus();
+  }
+  async function github(token,path,method='GET'){
+    const res=await fetch(api+path,{method,cache:'no-store',redirect:'error',credentials:'omit',
+      headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json',
+        'Content-Type':'application/json','X-GitHub-Api-Version':'2026-03-10'},
+      body:method==='POST'?JSON.stringify({ref:'main'}):undefined,signal:AbortSignal.timeout(20000)});
+    if(!res.ok)throw Error('GitHub 请求失败（'+res.status+'），请检查令牌有效期和 Actions 权限。');
+    return res.status===204?{}:res.json();
+  }
+  async function triggerRefresh(){
+    if(busy)return;
+    if(!auth)return openOwner();
+    await runDigest(auth);
+  }
+  el('ownerForm').onsubmit=async e=>{
+    e.preventDefault();
+    if(busy)return;
+    const pass=el('ownerPass').value;
+    let token=el('ownerToken').value.trim();
+    const saved=!!localStorage.getItem(vault);
+    el('ownerStart').disabled=true;
+    try{
+      if(saved){
+        try{token=await unlock(pass)}catch{throw Error('解锁失败，请检查本机密码。')}
+      }
+      if(!/^github_pat_[a-zA-Z0-9_]+$/.test(token))throw Error('请使用 GitHub 细粒度令牌。');
+      const user=await github(token,'/user');
+      if(user.login!=='liuy661')throw Error('仅仓库所有者可生成摘要。');
+      if(!ownerDialog.open)return;
+      if(!saved&&pass)await seal(token,pass);
+      if(!ownerDialog.open)return;
+      ownerDialog.close();
+      auth=token;
+      clearTimeout(lockTimer);
+      lockTimer=setTimeout(()=>{auth=''},30*60*1000);
+      await runDigest(token);
+    }catch(err){el('ownerMsg').textContent=err.message}
+    finally{el('ownerStart').disabled=false}
+  };
+  async function runDigest(token){
+    if(busy)return;
+    busy=true;
+    const btn=el('btnRefresh'), status=el('refreshState');
+    btn.disabled=true;
     btn.classList.add('spinning');
-    try {
-      await loadData(true);
-      showToast('🔄 已同步云端最新情报');
-    } catch {
-      showToast('刷新失败，请检查网络');
-    } finally {
+    status.textContent='正在检查更新…';
+    try{
+      const path=repoPath+'workflows/update-feed.yml/';
+      const recent=await github(token,path+'runs?event=workflow_dispatch&branch=main&per_page=5');
+      const active=recent.workflow_runs.find(r=>r.status!=='completed');
+      const before=feedData.meta.lastRun;
+      let id=active?.id;
+      if(!id){
+        const result=await github(token,path+'dispatches','POST');
+        id=result.workflow_run_id;
+      }
+      status.textContent='正在整理资讯，完成后会自动显示。请保留此页面。';
+      for(let n=0;n<60;n++){
+        await new Promise(resolve=>setTimeout(resolve,10000));
+        if(id){
+          const run=await github(token,repoPath+'runs/'+id);
+          if(run.status!=='completed')continue;
+          if(run.conclusion!=='success')throw Error('更新未完成，请查看 GitHub Actions 记录。');
+        }
+        await loadData(true);
+        const meta=feedData.meta;
+        if(id?String(id)!==meta.lastRun:!meta.lastRun||before===meta.lastRun)continue;
+        status.textContent=meta.lastCount?'已更新 '+meta.lastCount+' 条中文摘要。':
+          meta.pendingCount?'暂无新摘要，仍有待处理内容。':'已是最新，暂无新摘要。';
+        return;
+      }
+      status.textContent='仍在等待发布，稍后重新打开网页即可查看，无需再次提交。';
+    }catch(err){
+      auth='';
+      status.textContent=err.message+' 可稍后重新打开看板查看结果。';
+    }finally{
+      busy=false;
+      btn.disabled=false;
       btn.classList.remove('spinning');
     }
   }
