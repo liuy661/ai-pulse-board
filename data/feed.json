@@ -1,14 +1,152 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T07:53:32.143Z",
+    "lastUpdated": "2026-12-23T12:51:57.761Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 32,
+    "pendingCount": 45,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "theverge-ai-6ec7e19a83",
+      "rawTitle": "Meta is glasslighting me on smart glasses privacy",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "publishedAt": "2026-12-23T12:30:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before it's sent to the company's servers, significantly limiting the amount of personal data Meta can collect. This was strange because I've been closely covering Meta's AI glasses for years, and I'd never once heard Meta mention this. It was Google's new smart glasses that prompted Meta to reach out. In a recent An … Read the full story at The Verge."
+    },
+    {
+      "id": "theverge-ai-544dbd742c",
+      "rawTitle": "No human in the loop",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and $75,000 annually. You arrive at your local \"campus\" in the morning, sit down with your laptop, and open up Timeback, a software platform that will supposedly \"2x\" your learning compared to your peers in \"normal school.\" The CEO of Alpha ha … Read the full story at The Verge."
+    },
+    {
+      "id": "ifanr-cn-52e72d600c",
+      "rawTitle": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-23T11:01:20.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "又到了 12 月，每年这个时候，我都会陆陆续续收到许多份关于自己的年度报告。 这一年听了多少首歌，走过多少座城市，点了多少次外卖，又在哪些事情上花了最多的钱。 不过，今年年底，我收到了一份有些特别的年度报告—— 如果你是 GPT 或者其他 AI 的用户，在 2026 年结束之前，不妨试着把下面这段话发给它： 2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。 至于写什么、怎么写、写多长，都由你决定。我想读一封真正写给我的、属于 2026 年的信。 在短暂的思考之后，ChatGPT 给我发来了一封 3200 字的长信。它结合我们过去一年的聊天，谈到了它所观察到的我的变化，也在信中写下了一些对我新一年的期许。 读到这些文字时，有那么一瞬间，我恍惚觉得，这是一位认识了我很久的朋友，在认真地和我聊起过去这一年。 我也有些好奇，过去那些为了解决一个个具体问题而发生的对话，究竟在 AI 眼里拼凑出了一个怎样的我？ 算命这件事，终于不需要生辰八字了 有类似感受的显然不止我一个。这几天，从社交媒体到程序员聚集的技术社区，不少人都在分享自己收到的 AI 年终信。 有人说「g 老师的文字根本不是人能够承受的」，有人「根本承受不住 GPT 老师的文字，在工位落泪」，还有人感慨，「GPT 给我写的年终信，真的可以成为人类了」。 翻看这些帖子的时候，大家津津乐道的除了 GPT 温暖的文字，还有它对自己表现出的惊人了解。 它记得有人在准备统计学考试时，分不清各种检验方法；也记得有人在求职时，反复催促 GPT「继续投」，并从中察觉到对方可能习惯用忙碌来缓解自己的焦虑。 它似乎能够从过去一年零零散散的聊天记录中，发现一个人行为上的某些规律，甚至说出一些连本人都未曾意识到的东西。 这或许也是 AI 年终信如此触动大家的原因。那些原本并不稀奇的安慰和鼓励，在融入了一个人真实的生活细节之后，便有了截然不同的分量。 不过，随着我翻看的年终信越来越多，我也逐渐发现，一些似曾相识的描述，开始在不同人的信里反复出现。 比如说「不断追赶下一个目标，却很少肯定现在的自己」。 或者是「总是在解决问题，却忘了生活」。 亦或者「刚做成一件事，注意力就转向下一件」。 连写到祝福的时候，许多封信也用了相近的意象，例如没有成果的「普通下午」。 但有意思的是， 即便知道这些信并不是写给自己的，在读到某些描述时，我们的第一反应依然是：对啊，我好像也有过这样的经历。 这种不自觉地将一段人格描述代入自己生活的感觉，和过去看星座分析的感觉还是相当类似的。 1948 年，美国心理学家伯特伦·福勒给自己的学生做了一次人格测试。一周后，每位学生都收到了一份据称是根据测试结果撰写的性格分析，并被要求为报告的准确程度打分。 满分 5 分，最终平均分高达 4.26 分。 等到所有人交完评分，福勒才揭晓谜底。每个人拿到的其实是同一份报告，里面许多描述摘自一本占星读物。 图｜Be"
+    },
+    {
+      "id": "theverge-ai-6c0ddd2485",
+      "rawTitle": "This $99 phone has a vibe-codable OS",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "publishedAt": "2026-12-23T10:39:56.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch. That's something you'll want to do with this phone, because it only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. That means you'll need … Read the full story at The Verge."
+    },
+    {
+      "id": "qbitai-cn-a38e075240",
+      "rawTitle": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "publishedAt": "2026-12-23T10:32:35.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度"
+    },
+    {
+      "id": "simon-willison-1fee6f2211",
+      "rawTitle": "Quoting Boris Cherny",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "rawBody": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p> <p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our <em>process</em> for iterating and figuring out what to build next.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\">Boris Cherny</a>, We are entering the software singularity</p> <p>Tags: <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/boris-cherny\">boris-cherny</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a"
+    },
+    {
+      "id": "ifanr-cn-289efdd397",
+      "rawTitle": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-23T09:00:26.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "hn-b04723ca29",
+      "hnId": "51020354",
+      "externalUrl": "",
+      "rawTitle": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "publishedAt": "2026-12-23T08:57:45Z",
+      "heatScore": 82,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（177 赞，100 条评论）。"
+    },
+    {
+      "id": "ifanr-cn-78564177d7",
+      "rawTitle": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-23T08:00:48.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "产品立项初期， AIVA 团队曾为一个具体的功能细节争执不下：车主走近车辆时，怎么让车自动打开主驾门和前机舱盖，方便拿取东西？工程师顺手给出了最符合直觉的方案 —— 喊一嗓子，或者比个手势。 AIVA 总裁、产品经理李博当场毙掉了这两个提案。 在他看来，对着车喊口令、挥手，跟十年前掏出遥控钥匙按一下按钮，底层逻辑并无区别，本质上仍是人发指令、机器响应。 如果 AI 汽车只是把物理按键换成声控指令，那它充其量只是智能网联汽车的升级版，永 远跨不出「工具」的边界。 12 月 21 日，上海「 AIVA 生命进化日」技术发布会上， AIVA 正式发布 MEEVO AI 原生架构，旗下首款具身智能 SUV AIVA ME7 同步开启预订，预售价格区间为 25 万元至 35 万元，届时提供不同配置版本供用户选择。 几天前，这台车刚在 2026 火山引擎 FORCE 原动力大会上作为豆包座舱助手双擎版首搭车型，完成了 AI 默契座舱首秀。 爱范儿 /APPSO/ 董车会在 AIVA ME7 开启预订前与 AIVA 团队做了深入交流。我们发现， AIVA ME7 的研发工作，放在今时今日的新造车运动的语境下，回答了两个棘手且容易被人忽视的问题： 一台车怎样才能摆脱「带屏幕的语音遥控器」，变成物理世界的常驻智能体？ 当每周都在迭代的大模型接管车内硬件时，车企又靠什么守住安全底线？ 干掉唤醒词之前，先解决「延 迟」与「失忆」 过去几年，座舱语音交互最让人出戏的瞬间有两个：一是每次开口前都得像念咒语一样叫一声唤醒词；二是一旦开进地库或偏 远山区信号变差，再聪明的助手也会瞬间「断片」。 AIVA 与火山引擎联合定义、联合设计至今已经两年有余，在技术路线上有一条红线始终没动摇 —— 大模型必须上端侧，走端云协同。 如果回到项目立项起初，那时候如果想把多模态模型塞进车端算力，绝对是天方夜谭。但是， AIVA 团队始终认为纯云端方案存在一定局限：链路往返带来的延 迟，撑不起人类之间那种自然插话、随时回应的全双工对话节奏。 AIVA ME7 给出的硬件解法是分层布局：智舱算力平台 CDC 采用高通骁龙 8397 芯片，智驾算力平台 ADC 采用英伟达 Thor U 芯片，分别支撑座舱交互与驾驶辅助推理。 在此基础上， AI 大脑在端侧首搭 30B VLM 多模态大模型， ZCM 整车区域控制平台负责本地实时控制与数据处理。 这套「端侧快思考 + 云端慢思考」的双擎架构，带来的直接体验是：弱网或断网环境下依然能完成理解与推理；本地快速闭环响应，让对话不再需要唤醒词。 特别是隐私这一点尤为重要。车内私密闲聊和用于身份识别的人脸、声纹等敏感生物数据，按规范留在车端本地处理，非必要数据不提供、敏感数据留在车内，车内摄像头配有电动物理遮蔽盖，座舱也提供一键隐私、一键断网与敏感数据快速隔离能力。 解决了车内的「反应慢」，还有一个更隐蔽的难题摆在面前：人每天待在车里的时间通常只有 1.5 到 2 小时。如果 AI 只在拉开车门的那一刻苏醒，它永 远是个「失忆」的助手 —— 它不知道你上车前刚被老板表扬还是挨了批，也不知道你周三晚上随口答应孩子周末去哪儿玩。 这些事情光让豆包来负责同步还不够， AIVA 推出了一款名为 AIVA Loop 的手环。在李博的设想当中，手环可以用来作为背后的个人智能"
+    },
     {
       "id": "ifanr-cn-53316fcb50",
       "rawTitle": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
@@ -53,6 +191,36 @@
         "量子位"
       ],
       "rawBody": "李开复2027最新AI认知分享。"
+    },
+    {
+      "id": "producthunt-ai-6d52217339",
+      "rawTitle": "Devin for iPhone and iPad",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/devin-bots",
+      "publishedAt": "2026-12-22T21:58:12.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Start, steer and merge coding agent work from your phone </p> <p> <a href=\"https://www.producthunt.com/products/devin-bots?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1377568?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-ec413ad029",
+      "rawTitle": "Playyy",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/playyy",
+      "publishedAt": "2026-12-22T07:01:36.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Create editable designs, decks & sites on one AI canvas </p> <p> <a href=\"https://www.producthunt.com/products/playyy?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1376114?app_id=339\">Link</a> </p>"
     },
     {
       "id": "sspai-cn-0f779ebb0b",
@@ -113,6 +281,36 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Run on-device LLMs up to 4.5x faster with draft trees </p> <p> <a href=\"https://www.producthunt.com/products/lfm2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375340?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-5844909b7f",
+      "rawTitle": "Mistral 5",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "publishedAt": "2026-12-21T16:03:01.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Open-weight frontier models for agentic and coding workloads </p> <p> <a href=\"https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375024?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-43a0f69480",
+      "rawTitle": "YoLearn Live Tutor",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "publishedAt": "2026-12-18T01:03:13.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Live AI tutors who talk, sketch & teach from your textbooks </p> <p> <a href=\"https://www.producthunt.com/products/yolearn-voice-tutor?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1368467?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-84d15f85aa",
@@ -193,9 +391,8 @@
         "海外博主",
         "Matthew Berman"
       ],
-      "basis": "description",
       "lastAttempt": 1798010276512,
-      "rawBody": ""
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
     },
     {
       "id": "yt-ae4a347d2d",
@@ -215,9 +412,8 @@
         "海外博主",
         "Matthew Berman"
       ],
-      "basis": "description",
       "lastAttempt": 1798010276512,
-      "rawBody": ""
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
     },
     {
       "id": "yt-06cf9e6db1",
@@ -237,9 +433,8 @@
         "海外博主",
         "Matthew Berman"
       ],
-      "basis": "description",
       "lastAttempt": 1798010276512,
-      "rawBody": ""
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
     },
     {
       "id": "yt-2a2dcccdd1",
@@ -321,13 +516,13 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51010557",
       "publishedAt": "2026-12-22T18:00:00Z",
-      "heatScore": 91,
+      "heatScore": 92,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（322 赞，168 条评论）。"
+      "rawBody": "Hacker News 热议帖（328 赞，173 条评论）。"
     },
     {
       "id": "yt-a15c25f95d",
@@ -415,7 +610,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1319 赞，527 条评论）。"
+      "rawBody": "Hacker News 热议帖（1330 赞，534 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
@@ -614,7 +809,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1926 赞，853 条评论）。"
+      "rawBody": "Hacker News 热议帖（1928 赞，853 条评论）。"
     }
   ],
   "items": [
