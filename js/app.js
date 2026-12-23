@@ -23,7 +23,7 @@
   let sourcesData = { youtubeChannels: [] };
 
   const ui = {
-    activeTab: 'news',
+    activeTab: 'digest',
     newsRegion: 'all',
     timeWindow: '7d',
     unreadOnly: false,
@@ -126,7 +126,7 @@
   }
 
   function getAllItems() {
-    return feedData.items || [];
+    return (feedData.items||[]).filter(i=>/[一-龥]/.test(i.title)&& (i.articleZh?.match(/[一-龥]/g)||[]).length>=40 && (i.summary?.match(/[一-龥]/g)||[]).length>=6);
   }
 
   function getBookmarkedItems() {
@@ -182,6 +182,7 @@
     const region = inferRegion(item);
     const isNew = isNewSinceLastVisit(item);
     const subParts = [
+      item.category==='youtube'?basisLabel(item):'',
       `<span class="region-tag ${region}">${region === 'cn' ? '🇨🇳 国内' : '🌍 海外'}</span>`,
       opts.showCat ? `<span>${CAT_LABELS[item.category] || ''}</span>` : '',
       `<span>${esc(item.sourceName)}</span>`,
@@ -248,7 +249,7 @@
     if (totalNewUnread > 0) {
       catchupText.textContent = `距上次查看（${cpAgo}）新增 ${newNewsUnread} 条资讯 · ${newToolsUnread} 个新模型/工具未读`;
     } else {
-      catchupText.textContent = `👏 截至 ${formatExactTime(new Date().toISOString())}，近期重点动态你已全部掌握`;
+      catchupText.textContent = `👏 截至 ${formatExactTime(new Date().toISOString())}，暂无新增未读资讯或工具`;
     }
 
     document.getElementById('visitCheckpointInfo').textContent = `当前“上次访问基准”：${formatExactTime(userState.lastVisitCheckpoint)}（${cpAgo}）`;
@@ -360,7 +361,7 @@
         <div class="empty-state">
           <div class="empty-icon">🎬</div>
           <div class="empty-title">暂无匹配的视频更新</div>
-          <p class="muted">${ch ? '新添加的博主将在下次云端抓取时自动同步最新视频。' : '试试切换「全部博主」。'}</p>
+          <p class="muted">${ch ? '此频道暂无可读摘要，云端抓取以仓库订阅列表为准。' : '试试切换「全部博主」。'}</p>
           ${ch ? `<a class="mini-btn yt" style="margin-top:8px;" href="${safeUrl(ch.url)}" target="_blank" rel="noopener noreferrer">直达 ${esc(ch.name)} 频道 ↗</a>` : ''}
         </div>
       `;
@@ -426,7 +427,43 @@
       .join('');
   }
 
+    let period='day', preference=localStorage.getItem('pulsePreference')||'all';
+  const basisLabel=i=>i.basis==='captions'?'基于字幕片段':i.basis==='description'?'仅据视频简介':'旧版摘要 · 未核实字幕';
+  const eventId=i=>String(i.eventKey||i.title).toLowerCase().replace(/[\s，。！：、,!:“”]/g,'');
+  function renderDigest(){
+    const all=getAllItems(), now=Date.now();
+    const options={day:'近24小时',week:'七天回顾',missed:'上次查看后',archive:'重点存档'};
+    const list=all.filter(i=>matchesSearch(i,ui.search)&&(period==='archive'?i.isHighlight:period==='missed'?isNewSinceLastVisit(i)&&!isRead(i):now-Date.parse(i.publishedAt)<(period==='week'?7:1)*86400000 && Date.parse(i.publishedAt)<=now));
+    const score=i=>Number(i.importance||0)+(itemBucket(i)===preference?2:0)-(isRead(i.id)?1:0)-(i.category==='youtube'&&i.basis!=='captions'?2:0);
+    const groups=new Map();
+    for(const i of list.sort((a,b)=>score(b)-score(a))){
+      const key=eventId(i);
+      if(!groups.has(key))groups.set(key,[]);
+      groups.get(key).push(i);
+    }
+    const entries=[...groups.values()], shown=entries.slice(0,period==='day'?8:period==='archive'||ui.search?entries.length:15);
+    const pending=feedData.meta.pendingCount??((feedData.items||[]).length-all.length);
+    const buttons=Object.entries(options).map(([k,v])=>'<button class="pill '+(k===period?'active':'')+'" data-period="'+k+'">'+v+'</button>').join('');
+    const prefs=Object.entries({all:'综合推荐',news:'优先资讯',tools:'优先工具',youtube:'优先视频'}).map(([k,v])=>'<option value="'+k+'" '+(preference===k?'selected':'')+'>'+v+'</option>').join('');
+    const recap=period==='week'&&shown.length?'<div class="keypoints-card"><strong>一周速读</strong>'+['news','tools','youtube'].map((k,n)=>{
+      const items=entries.filter(([i])=>itemBucket(i)===k);
+      return items.length?'<p><b>'+['资讯','工具与模型','博主'][n]+' · '+items.length+' 件</b></p><button class="abstract" data-open-id="'+esc(items[0][0].id)+'">'+esc(items[0][0].summary)+'</button>':'';
+    }).join('')+'</div>':'';
+    const rows=shown.map(([i,...rest])=>'<article class="digestItem">'+renderCompactRow(i,{showCat:true})+'<button class="abstract" data-open-id="'+esc(i.id)+'">'+esc(i.summary)+'</button>'+(rest.length?'<small>另有 '+rest.length+' 条相关报道</small>':'')+'</article>').join('');
+    document.getElementById('panel-digest').innerHTML='<div class="digestTop"><h2>'+({day:'今日 AI 速览',week:'过去七天的重点',missed:'错过的动态',archive:'重要事件存档'})[period]+'</h2><select aria-label="推荐偏好" id="preference">'+prefs+'</select></div><div class="pill-scroll">'+buttons+'</div><p class="digestMeta">'+groups.size+' 件动态 · 展示 '+shown.length+' 件'+(shown.length?' · 约 '+Math.max(1,Math.ceil(shown.reduce((n,[i])=>n+i.title.length+i.summary.length,0)/320))+' 分钟':'')+(pending?' · '+pending+' 条待处理':'')+'</p>'+recap+(rows||'<p class="empty-state">这个时段暂无匹配的中文内容。可以切换到七天回顾。</p>');
+    document.getElementById('preference').onchange=e=>{preference=e.target.value;localStorage.setItem('pulsePreference',preference);renderDigest()};
+  }
+  document.getElementById('panel-digest').addEventListener('click',e=>{
+    if(e.target.dataset.period){period=e.target.dataset.period;renderDigest()}
+  });
+  function contextHtml(i){
+    const related=getAllItems().filter(j=>j.id!==i.id&&eventId(j)===eventId(i));
+    return (i.impact?'<div class="keypoints-card"><strong>对你有什么用</strong><p>'+esc(i.impact)+'</p></div>':'')+
+      (i.chapters||[]).map(c=>'<a class="mini-btn" target="_blank" rel="noopener" href="'+esc(safeUrl(i.url))+'&amp;t='+Number(c.second)+'s">'+Math.floor(c.second/60)+':'+String(c.second%60).padStart(2,'0')+' '+esc(c.label)+'</a>').join('')+
+      (related.length?'<h3>同一事件的其他来源</h3>'+related.map(j=>'<button class="abstract" data-open-id="'+esc(j.id)+'">'+esc(j.sourceName)+' · '+esc(j.title)+'</button>').join(''):'');
+  }
   function renderAll() {
+    renderDigest();
     renderHeaderAndCatchup();
     renderHighlights();
     renderNewsTab();
@@ -474,7 +511,7 @@
           </div>`
         : '';
 
-    const fb = isTool ? item.feedback : null;
+    const fb = isTool && Object.values(item.feedback||{}).some(a=>a?.length) ? item.feedback : null;
     const feedbackHtml = fb
       ? `<div class="feedback-box">
           ${
@@ -519,9 +556,10 @@
       ${item.originalTitle && item.originalTitle !== item.title ? `<div class="reader-orig">原文标题：${esc(item.originalTitle)}</div>` : ''}
       ${keyPointsHtml}
       <div class="article-body">
-        <div class="article-section-label">${isYt ? '🎬 视频核心内容中文提要' : '📖 原文中文精读'}</div>
+        <div class="article-section-label">${isYt ? basisLabel(item) : '中文精读 · 非全文翻译'}</div>
         ${paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
       </div>
+      ${contextHtml(item)}
       ${feedbackHtml}
       <div class="reader-tags">
         ${(item.tags || []).map((t) => `<span class="tag-pill">#${esc(t)}</span>`).join('')}
@@ -634,7 +672,7 @@
       btn.addEventListener('click', () => switchTab(btn.dataset.tab));
     });
 
-    document.getElementById('brandHome').addEventListener('click', () => switchTab('news'));
+    document.getElementById('brandHome').addEventListener('click', () => switchTab('digest'));
     document.getElementById('btnRefresh').addEventListener('click', triggerRefresh);
     document.getElementById('btnTheme').addEventListener('click', () => {
       userState.theme = userState.theme === 'dark' ? 'light' : 'dark';
@@ -659,10 +697,7 @@
 
     // Catch-up
     document.getElementById('btnShowSinceLast').addEventListener('click', () => {
-      switchTab('news');
-      ui.timeWindow = 'since-last';
-      document.querySelectorAll('#timeFilterRow .pill').forEach((p) => p.classList.toggle('active', p.dataset.window === 'since-last'));
-      renderNewsTab();
+      period='missed'; switchTab('digest'); renderDigest();
       showToast('✨ 已筛选上次查看后的新增资讯');
     });
 

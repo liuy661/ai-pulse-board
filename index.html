@@ -28,7 +28,7 @@
 
         <!-- Desktop Nav (3 mutually exclusive channels + Bookmarks) -->
         <nav class="desktop-nav" aria-label="主导航">
-          <button class="nav-btn active" data-tab="news">
+          <button class="nav-btn active" data-tab="digest">今日精选</button><button class="nav-btn" data-tab="news">
             <span>📰 全球资讯</span>
             <span class="nav-badge hidden" id="desktopBadgeNews">0</span>
           </button>
@@ -80,7 +80,8 @@
       </div>
 
       <!-- TAB 1: GLOBAL & DOMESTIC NEWS (Only industry/macro/company news) -->
-      <section class="tab-panel active" id="panel-news">
+      <section class="tab-panel active" id="panel-digest"></section>
+      <section class="tab-panel" id="panel-news">
         <!-- Compact Top Highlights Strip -->
         <div class="highlights-wrap" id="highlightsSection">
           <div class="sub-header">
@@ -195,7 +196,7 @@
 
     <!-- Mobile Bottom Tab Bar -->
     <nav class="mobile-nav" aria-label="手机底部导航">
-      <button class="mnav-btn active" data-tab="news">
+      <button class="mnav-btn active" data-tab="digest"><span class="mnav-icon">☀️</span><span class="mnav-label">精选</span></button><button class="mnav-btn" data-tab="news">
         <span class="mnav-icon">📰</span>
         <span class="mnav-label">资讯</span>
         <span class="mnav-dot hidden" id="mobileDotNews"></span>
