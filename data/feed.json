@@ -1,14 +1,215 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T12:51:57.761Z",
+    "lastUpdated": "2026-12-23T22:24:21.557Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 45,
+    "pendingCount": 61,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "techcrunch-ai-afb5de3acf",
+      "rawTitle": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
+    {
+      "id": "yt-37c97ec105",
+      "rawTitle": "Can AI Guess Your Passcode Without Seeing Your Screen?",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/uXYT736x1ZA/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/uXYT736x1ZA",
+      "publishedAt": "2026-12-23T20:06:55.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "hn-ce3b5b2274",
+      "hnId": "51027707",
+      "externalUrl": "",
+      "rawTitle": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "publishedAt": "2026-12-23T19:26:21Z",
+      "heatScore": 83,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（195 赞，80 条评论）。"
+    },
+    {
+      "id": "techcrunch-ai-cd2da7871e",
+      "rawTitle": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    },
+    {
+      "id": "techcrunch-ai-c5dd11cfe3",
+      "rawTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+      "id": "yt-7911ab0207",
+      "rawTitle": "Did AI Really Predict Where the Roulette Ball Would Land?",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/dQf18Kd9RhM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/dQf18Kd9RhM",
+      "publishedAt": "2026-12-23T16:11:11.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "theverge-ai-57dfb3160a",
+      "rawTitle": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "publishedAt": "2026-12-23T16:07:21.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC . METR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. The organization analyzed a swath of internal data - includi … Read the full story at The Verge."
+    },
+    {
+      "id": "theverge-ai-5998c93a59",
+      "rawTitle": "Claude is refusing to do a ton of math now",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "publishedAt": "2026-12-23T15:13:22.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure. \"This renders Opus 5.6 useless for m … Read the full story at The Verge."
+    },
+    {
+      "id": "yt-591266cced",
+      "rawTitle": "I Tested a FREE \"AI Travel Agent\"",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/q91oImliFYw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/q91oImliFYw",
+      "publishedAt": "2026-12-23T15:00:26.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "I tested a free AI travel agent on the WORST travel week of my year… during CES in Las Vegas. Head to the link in the pinned comment to try @NavanEdge for yourself! #NavanEdge #AI #AITools #BusinessTravel Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/ 👍 Facebook: https://www.facebook.com/mattrwolfe Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence"
+    },
+    {
+      "id": "qbitai-cn-4f3d1b4685",
+      "rawTitle": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519073.html",
+      "publishedAt": "2026-12-23T14:10:35.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "从数据基座到统一训练，让具身模型更快跑起来"
+    },
+    {
+      "id": "theverge-ai-52e902b33b",
+      "rawTitle": "Friend’s AI pendant is now $999 per month",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "publishedAt": "2026-12-23T14:03:21.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according to founder Avi Schiffmann , with the software and pendant hardware package now costing users $999 per month. Don't worry though - existing pendant owners get the first three months for free! That's a whopping $750 jump from its previous price of $249 , and it's worth noting that the pendant originally cost $129 (o … Read the full story at The Verge."
+    },
+    {
+      "id": "hn-182bb319d2",
+      "hnId": "51022963",
+      "externalUrl": "https://github.com/erfanzar/inferrex",
+      "rawTitle": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51022963",
+      "publishedAt": "2026-12-23T13:43:24Z",
+      "heatScore": 89,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（285 赞，81 条评论）。"
+    },
     {
       "id": "theverge-ai-6ec7e19a83",
       "rawTitle": "Meta is glasslighting me on smart glasses privacy",
@@ -125,12 +326,30 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51020354",
       "publishedAt": "2026-12-23T08:57:45Z",
-      "heatScore": 82,
+      "heatScore": 99,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（177 赞，100 条评论）。"
+      "rawBody": "Hacker News 热议帖（508 赞，401 条评论）。"
+    },
+    {
+      "id": "hn-b574e1e61e",
+      "hnId": "51019938",
+      "externalUrl": "",
+      "rawTitle": "Tell HN: Claude is stopping my everything",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "publishedAt": "2026-12-23T08:07:08Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（1566 赞，698 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -178,6 +397,21 @@
       "rawBody": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
     },
     {
+      "id": "producthunt-ai-13a1c4e971",
+      "rawTitle": "Lelu",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/lelu-ai",
+      "publishedAt": "2026-12-23T06:23:35.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Guardrails for Claude Code, Codex and AI Agents </p> <p> <a href=\"https://www.producthunt.com/products/lelu-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1378161?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "qbitai-cn-c6319e6400",
       "rawTitle": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
       "category": "industry",
@@ -191,6 +425,21 @@
         "量子位"
       ],
       "rawBody": "李开复2027最新AI认知分享。"
+    },
+    {
+      "id": "openai-blog-47c8b33940",
+      "rawTitle": "Animating worlds",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "url": "https://openai.com/index/animating-worlds",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "rawBody": "A deeper preview of how artists can use AI to create and refine fully editable animations."
     },
     {
       "id": "producthunt-ai-6d52217339",
@@ -296,6 +545,21 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Open-weight frontier models for agentic and coding workloads </p> <p> <a href=\"https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375024?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-6c5aae63d5",
+      "rawTitle": "edie",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/edie",
+      "publishedAt": "2026-12-18T10:21:38.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Agentic video editor. Edit videos by just describing. </p> <p> <a href=\"https://www.producthunt.com/products/edie?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1369390?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-43a0f69480",
@@ -516,17 +780,17 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51010557",
       "publishedAt": "2026-12-22T18:00:00Z",
-      "heatScore": 92,
+      "heatScore": 93,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（328 赞，173 条评论）。"
+      "rawBody": "Hacker News 热议帖（345 赞，184 条评论）。"
     },
     {
       "id": "yt-a15c25f95d",
-      "rawTitle": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "rawTitle": "OpenAI Just Dropped A Million Dollar Math Bombshell",
       "category": "youtube",
       "region": "global",
       "sourceName": "Two Minute Papers",
@@ -755,7 +1019,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（781 赞，246 条评论）。"
+      "rawBody": "Hacker News 热议帖（782 赞，246 条评论）。"
     },
     {
       "id": "hn-374eec3532",
@@ -809,7 +1073,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1928 赞，853 条评论）。"
+      "rawBody": "Hacker News 热议帖（1931 赞，854 条评论）。"
     }
   ],
   "items": [
