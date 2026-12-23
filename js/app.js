@@ -212,8 +212,8 @@
 
   function renderHeaderAndCatchup() {
     const items = getAllItems();
-    const lastUpd = feedData.meta?.lastUpdated ? formatExactTime(feedData.meta.lastUpdated) : '刚刚';
-    document.getElementById('lastUpdatedLabel').textContent = `更新 ${lastUpd} · ${items.length} 条情报`;
+    const lastUpd = feedData.meta?.lastDigest ? formatExactTime(feedData.meta.lastDigest) : '暂无';
+    document.getElementById('lastUpdatedLabel').textContent = `摘要 ${lastUpd} · ${items.length} 条情报`;
 
     const newsItems = items.filter((i) => itemBucket(i) === 'news');
     const toolItems = items.filter((i) => itemBucket(i) === 'tools');
@@ -649,15 +649,6 @@
   async function triggerRefresh() {
     const btn = document.getElementById('btnRefresh');
     btn.classList.add('spinning');
-    try {
-      const res = await fetch('./api/refresh', { method: 'POST' });
-      if (res.ok) {
-        await loadData(true);
-        showToast('✅ 已实时抓取并更新');
-        btn.classList.remove('spinning');
-        return;
-      }
-    } catch {}
     try {
       await loadData(true);
       showToast('🔄 已同步云端最新情报');

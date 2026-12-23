@@ -555,7 +555,7 @@ async function processWithAI(rawItems, aiEnabled) {
         let aiResult;
         try { aiResult=await callLLM(batch); }
         catch(e) {
-          if(!/429|50[0234]|timeout|timed out|JSON/i.test(e.message)) throw e;
+          if(!/50[0234]|timeout|timed out|JSON/i.test(e.message)) throw e;
           await new Promise(resolve=>setTimeout(resolve,4000));
           aiResult=await callLLM(batch);
         }
@@ -599,6 +599,7 @@ async function processWithAI(rawItems, aiEnabled) {
           }
         }
       } catch (err) {
+        if (/Gemini API (429|40[013])/.test(err.message)) { console.warn('Gemini unavailable. Stopping requests.'); break; }
         console.warn(`[AI] Batch ${i + 1} failed, queued for retry`);
         batch.forEach((raw) => formatted.push(heuristicFormat(raw)));
       }
@@ -633,7 +634,16 @@ async function main() {
   const brandNew = collected.filter((c) => topical(c) && !existingById.has(c.id) && !existingByUrl.has(c.url));
   console.log(`Collected ${collected.length} total, ${brandNew.length} brand-new items.`);
 
-  const aiEnabled = Boolean(process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY || process.env.DEEPSEEK_API_KEY);
+  // Only an explicit first run by the repository owner can spend Gemini quota.
+  const env = process.env;
+  const aiEnabled = env.GITHUB_EVENT_NAME === 'workflow_dispatch'
+    && env.GITHUB_REF === 'refs/heads/main'
+    && env.GITHUB_RUN_ATTEMPT === '1'
+    && !!env.GITHUB_REPOSITORY_OWNER
+    && env.GITHUB_ACTOR === env.GITHUB_REPOSITORY_OWNER
+    && env.GITHUB_TRIGGERING_ACTOR === env.GITHUB_REPOSITORY_OWNER;
+  if (aiEnabled && !env.GEMINI_API_KEY) throw new Error('Gemini is not configured');
+  console.log(aiEnabled ? 'Owner requested Gemini digest' : 'Collection only. AI disabled.');
 
   const previous=existing.items||[];
   const byId=new Map(collected.map(i=>[i.id,i]));
@@ -641,14 +651,14 @@ async function main() {
   const retry=[...pending,...previous.filter(i=>!readable(i)).map(i=>({
     ...i,rawTitle:i.originalTitle||i.title,rawBody:i.articleZh||i.summary||''
   }))].map(i=>byId.has(i.id)?{...byId.get(i.id),lastAttempt:i.lastAttempt}:i);
-  const queue=[...new Map([...retry,...brandNew].filter(topical).map(i=>[i.id,i])).values()]
-    .sort((a,b)=>(a.lastAttempt||0)-(b.lastAttempt||0));
+  const queue=[...new Map([...brandNew,...retry].filter(topical).map(i=>[i.id,i])).values()]
+    .sort((a,b)=>(a.lastAttempt||0)-(b.lastAttempt||0)||Date.parse(b.publishedAt)-Date.parse(a.publishedAt));
   const fresh=brandNew.filter(i=>!pending.some(p=>p.id===i.id)).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt)).slice(0,20);
   const videoQueue=queue.filter(i=>i.sourceType==='youtube'&&i.rawBody?.length>80).slice(0,3);
   const batch=[...new Map([...videoQueue,...fresh,...queue].map(i=>[i.id,i])).values()].slice(0,36);
   const processed=(aiEnabled?await processWithAI(batch,true):[]).filter(i=>i.verifiedChinese);
   const processedMap=new Map(processed.map(i=>[i.id,i]));
-  const attempted=new Set(batch.map(i=>i.id));
+  const attempted=new Set(aiEnabled?batch.map(i=>i.id):[]);
   const waiting=queue.filter(i=>!processedMap.has(i.id)&&!rejected.has(i.id)&&Date.parse(i.publishedAt)>Date.now()-30*86400e3)
     .sort((a,b)=>Number(attempted.has(a.id))-Number(attempted.has(b.id)))
     .slice(0,250).map(({seconds,rawBody,...i})=>({...i,lastAttempt:attempted.has(i.id)?Date.now():i.lastAttempt,rawBody:(rawBody||'').slice(0,1400)}));
@@ -688,8 +698,9 @@ async function main() {
   const output = {
     meta: {
       lastUpdated: new Date().toISOString(),
+      lastDigest: processed.length ? new Date().toISOString() : existing.meta?.lastDigest || (existing.meta?.aiSummarized ? existing.meta.lastUpdated : null),
       aiSummarized: processed.length>0, translated:processed.length, pendingCount:waiting.length,
-      pipelineVersion: '3.0.0',
+      pipelineVersion: '3.1.0',
       sourcesCount: (sources.rssFeeds?.length || 0) + (sources.youtubeChannels?.length || 0) + 3
     },
     pending: waiting, items: finalItems

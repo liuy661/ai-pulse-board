@@ -23,7 +23,7 @@
 
 无需安装 Node.js 或 Python，直接双击项目根目录的 **`启动看板.bat`**，浏览器会自动打开 `http://127.0.0.1:8787`。
 
-- 点击顶部刷新按钮 `↻` 会自动触发 Windows 原生抓取脚本 `scripts/update-feed.ps1` 拉取最新 RSS / Hacker News / YouTube 更新。
+- 顶部刷新仅读取已发布的数据。需要生成摘要时，在看板点「按需生成中文摘要」，进入 GitHub 手动运行。
 
 ---
 
@@ -34,13 +34,13 @@
    - Source 选择 **GitHub Actions**。
 3. （推荐）配置大模型自动总结口碑：
    - 打开 **Settings → Secrets and variables → Actions → New repository secret**
-   - 添加以下任意一个 Key（推荐 `GEMINI_API_KEY` 或 `DEEPSEEK_API_KEY` 或 `OPENAI_API_KEY`）。
+   - 设置 `GEMINI_API_KEY`。仅仓库所有者在 main 分支手动 Run workflow 才生成摘要。定时、推送和重跑均不使用 AI。
    - 不配也能自动抓取原文和视频更新。
 4. 打开 **Actions** 标签页，点 `Auto Update AI Pulse Feed & Deploy Pages` → `Run workflow` 触发首次部署。
 5. 部署完成后会得到一个永久免费网址 `https://你的用户名.github.io/ai-pulse-board/`：
    - **iPhone**：用 Safari 打开 → 底部分享按钮 → **添加到主屏幕**
    - **Android**：用 Chrome 打开 → 右上角菜单 → **添加到主屏幕 / 安装应用**
-6. 之后 GitHub 会**每 6 小时全自动抓取并更新看板**，手机随时点开看！
+6. 之后 GitHub 会**每 6 小时仅收集原始资讯，不调用 AI**，手机随时点开看！
 
 ---
 
