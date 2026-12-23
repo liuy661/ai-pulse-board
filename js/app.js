@@ -676,11 +676,24 @@
   el('ownerForget').onclick=el('removeOwner').onclick=forget;
   el('ownerCancel').onclick=()=>ownerDialog.close();
   ownerDialog.onclose=()=>el('ownerForm').reset();
+  function passwordMode(saved,visible){
+    el('passSection').hidden=!visible;
+    el('ownerPass').disabled=!visible;
+    el('ownerPass').required=visible;
+    el('ownerPass').value='';
+    el('passLabel').textContent=saved?'输入本机解锁密码':'设置本机密码（至少 8 位），以后在此浏览器只需输入密码。';
+    el('rememberOwner').textContent=visible?'取消保存，仅本页使用':'在本机保存授权（可选）';
+    el('rememberOwner').setAttribute('aria-expanded',String(visible));
+  }
+  el('rememberOwner').onclick=()=>{
+    passwordMode(false,el('passSection').hidden);
+    if(!el('passSection').hidden)el('ownerPass').focus();
+  };
   function openOwner(){
     const saved=!!localStorage.getItem(vault);
     el('ownerSetup').hidden=saved;
     el('ownerToken').disabled=saved;
-    el('ownerPass').required=saved;
+    passwordMode(saved,saved);
     el('ownerForget').hidden=!saved;
     el('ownerStart').textContent=saved?'解锁并刷新':'授权并刷新';
     el('ownerMsg').textContent=saved?'解锁后会检查新资讯，并按需使用 Gemini 额度。':'';
@@ -711,7 +724,7 @@
       if(saved){
         try{token=await unlock(pass)}catch{throw Error('解锁失败，请检查本机密码。')}
       }
-      if(!/^github_pat_[a-zA-Z0-9_]+$/.test(token))throw Error('请使用 GitHub 细粒度令牌。');
+      if(!/^github_pat_[a-zA-Z0-9_]+$/.test(token))throw Error('请粘贴 GitHub 生成的 github_pat_ 开头的令牌。这里不能填密码。');
       const user=await github(token,'/user');
       if(user.login!=='liuy661')throw Error('仅仓库所有者可生成摘要。');
       if(!ownerDialog.open)return;

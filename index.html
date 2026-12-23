@@ -78,10 +78,14 @@
           <div id="ownerSetup">
             <p>阅读无需登录。生成新摘要会使用站主的 Gemini 额度。</p>
             <p>首次使用请在 <a target="_blank" rel="noopener noreferrer" href="https://github.com/settings/personal-access-tokens/new">GitHub 创建细粒度令牌 ↗</a>，只选择 ai-pulse-board 仓库，授予 Actions 读写权限。请设置有效期。</p>
-            <input type="password" id="ownerToken" aria-label="GitHub 细粒度令牌" placeholder="github_pat_…" autocomplete="off">
-            <p>可选：设置至少 12 位的新密码，在本机加密保存授权。留空仅本页有效。不要输入 GitHub 密码或 Gemini 密钥。</p>
+            <label for="ownerToken"><strong>GitHub 授权令牌</strong>（从 GitHub 复制，请勿填写密码）</label>
+            <input required type="password" id="ownerToken" aria-label="GitHub 细粒度令牌" placeholder="github_pat_…" autocomplete="off">
+            <button type="button" class="mini-btn" id="rememberOwner" aria-expanded="false" style="margin-top:12px">在本机保存授权（可选）</button>
           </div>
-          <input id="ownerPass" aria-label="本机解锁密码" type="password" placeholder="本机解锁密码" minlength="12" autocomplete="off">
+          <div id="passSection" hidden>
+            <label id="passLabel" for="ownerPass">设置本机密码（至少 8 位）</label>
+            <input id="ownerPass" aria-label="本机解锁密码" type="password" placeholder="本机解锁密码" minlength="8" autocomplete="new-password">
+          </div>
           <div id="ownerMsg" role="alert"></div>
           <button class="mini-btn primary" id="ownerStart">授权并刷新</button>
           <button class="mini-btn" type="button" id="ownerForget">移除本机授权</button>
@@ -332,6 +336,6 @@
   <div class="toast hidden" id="toast"></div>
 
   <script src="./js/storage.js"></script>
-  <script src="./js/app.js"></script>
+  <script src="./js/app.js?v=3208"></script>
 </body>
 </html>
