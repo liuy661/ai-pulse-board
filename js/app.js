@@ -307,7 +307,7 @@
       return;
     }
 
-    container.innerHTML = filtered.map((item) => renderCompactRow(item)).join('');
+    container.innerHTML = uniqueEvents(filtered).map((item) => renderCompactRow(item)).join('');
   }
 
   function renderToolsTab() {
@@ -332,7 +332,7 @@
       return;
     }
 
-    container.innerHTML = filtered.map((item) => renderCompactRow(item, { showCat: true })).join('');
+    container.innerHTML = uniqueEvents(filtered).map((item) => renderCompactRow(item, { showCat: true })).join('');
   }
 
   function renderYouTubeTab() {
@@ -429,11 +429,12 @@
 
     let period='day', preference=localStorage.getItem('pulsePreference')||'all';
   const basisLabel=i=>i.basis==='captions'?'基于字幕片段':i.basis==='description'?'仅据视频简介':'旧版摘要 · 未核实字幕';
+  function uniqueEvents(list){const seen=new Set();return list.filter(i=>{const key=eventId(i);if(seen.has(key))return false;seen.add(key);return true})}
   const eventId=i=>String(i.eventKey||i.title).toLowerCase().replace(/[\s，。！：、,!:“”]/g,'');
   function renderDigest(){
     const all=getAllItems(), now=Date.now();
     const options={day:'近24小时',week:'七天回顾',missed:'上次查看后',archive:'重点存档'};
-    const list=all.filter(i=>matchesSearch(i,ui.search)&&(period==='archive'?i.isHighlight:period==='missed'?isNewSinceLastVisit(i)&&!isRead(i):now-Date.parse(i.publishedAt)<(period==='week'?7:1)*86400000 && Date.parse(i.publishedAt)<=now));
+    const list=all.filter(i=>(i.verifiedChinese||i.keyPoints?.length||i.basis||period!=='day'||ui.search)&&matchesSearch(i,ui.search)&&(period==='archive'?i.isHighlight:period==='missed'?isNewSinceLastVisit(i)&&!isRead(i):now-Date.parse(i.publishedAt)<(period==='week'?7:1)*86400000 && Date.parse(i.publishedAt)<=now));
     const score=i=>Number(i.importance||0)+(itemBucket(i)===preference?2:0)-(isRead(i.id)?1:0)-(i.category==='youtube'&&i.basis!=='captions'?2:0);
     const groups=new Map();
     for(const i of list.sort((a,b)=>score(b)-score(a))){
@@ -556,7 +557,7 @@
       ${item.originalTitle && item.originalTitle !== item.title ? `<div class="reader-orig">原文标题：${esc(item.originalTitle)}</div>` : ''}
       ${keyPointsHtml}
       <div class="article-body">
-        <div class="article-section-label">${isYt ? basisLabel(item) : '中文精读 · 非全文翻译'}</div>
+        <div class="article-section-label">${isYt ? basisLabel(item) : item.verifiedChinese||item.keyPoints?.length ? '中文精读 · 非全文翻译' : '来源摘录 · 未经精读整理'}</div>
         ${paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
       </div>
       ${contextHtml(item)}

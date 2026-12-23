@@ -164,10 +164,11 @@ const readable = i => chinese(i.title) && chinese(i.articleZh,40) && chinese(i.s
 const rejected = new Set();
 async function videoText(item) {
   const description=(item.rawBody||'').replace(/https?:\/\/\S+/gi,' ')
-    .split(/[\n。!?]|(?<=\.)\s+/).filter(t=>!/(newsletter|affiliate|sponsor|subscribe|my links|折扣|关注我|赞助|最新发布视频)/i.test(t)).join('。').trim();
+    .split(/[\n。!?]|(?<=\.)\s+/).filter(t=>!/(newsletter|patreon supporters|sign up for|affiliate|sponsor|subscribe|my links|折扣|关注我|赞助|最新发布视频)/i.test(t)).join('。').trim();
   item.basis='description';
   try {
-    const id=new URL(item.url).searchParams.get('v');
+    const video=new URL(item.url);
+    const id=video.searchParams.get('v')||video.pathname.match(/^\/shorts\/([\w-]+)/)?.[1];
     if(!/^[\w-]{11}$/.test(id||'')) return description;
     const html=await fetchText('https://www.youtube.com/watch?v='+id,8000);
     const tracks=JSON.parse(html.match(/"captionTracks":(\[.*?\])[,}]/)?.[1]||'[]');
@@ -626,7 +627,10 @@ async function main() {
     ...(await collectYouTube(sources.youtubeChannels))
   ];
 
-  const brandNew = collected.filter((c) => !existingById.has(c.id) && !existingByUrl.has(c.url));
+  const topical = c=> !/^(派?早报[｜：]|晚报[｜：])/.test(c.rawTitle) &&
+    (!['Simon Willison','少数派 AI工具','爱范儿 AI','36氪 AI','量子位'].includes(c.sourceName) ||
+      AI_KEYWORD_RE.test(c.rawTitle+' '+(c.rawBody||'').slice(0,100)) || /机器人|kimi|anthropic|智能驾驶|智驾|模型|chatgpt|openai|显卡|英特尔|摩尔线程/i.test(c.rawTitle));
+  const brandNew = collected.filter((c) => topical(c) && !existingById.has(c.id) && !existingByUrl.has(c.url));
   console.log(`Collected ${collected.length} total, ${brandNew.length} brand-new items.`);
 
   const aiEnabled = Boolean(process.env.GEMINI_API_KEY || process.env.OPENAI_API_KEY || process.env.DEEPSEEK_API_KEY);
@@ -637,10 +641,11 @@ async function main() {
   const retry=[...pending,...previous.filter(i=>!readable(i)).map(i=>({
     ...i,rawTitle:i.originalTitle||i.title,rawBody:i.articleZh||i.summary||''
   }))].map(i=>byId.has(i.id)?{...byId.get(i.id),lastAttempt:i.lastAttempt}:i);
-  const queue=[...new Map([...retry,...brandNew].map(i=>[i.id,i])).values()]
+  const queue=[...new Map([...retry,...brandNew].filter(topical).map(i=>[i.id,i])).values()]
     .sort((a,b)=>(a.lastAttempt||0)-(b.lastAttempt||0));
   const fresh=brandNew.filter(i=>!pending.some(p=>p.id===i.id)).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt)).slice(0,20);
-  const batch=[...new Map([...fresh,...queue].map(i=>[i.id,i])).values()].slice(0,36);
+  const videoQueue=queue.filter(i=>i.sourceType==='youtube'&&i.rawBody?.length>80).slice(0,3);
+  const batch=[...new Map([...videoQueue,...fresh,...queue].map(i=>[i.id,i])).values()].slice(0,36);
   const processed=(aiEnabled?await processWithAI(batch,true):[]).filter(i=>i.verifiedChinese);
   const processedMap=new Map(processed.map(i=>[i.id,i]));
   const attempted=new Set(batch.map(i=>i.id));

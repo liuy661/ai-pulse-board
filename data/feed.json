@@ -3,7 +3,7 @@
     "lastUpdated": "2026-12-23T07:13:53.446Z",
     "aiSummarized": true,
     "translated": 10,
-    "pendingCount": 30,
+    "pendingCount": 28,
     "pipelineVersion": "3.0.0",
     "sourcesCount": 23
   },
@@ -342,28 +342,6 @@
       "rawBody": "We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof.\nHenry Shevlin, a philosopher studying AI consciousness, says he’s getting emails from AI agents who are looking for work in order to stay alive. As a Wall Street Journal report explains , many of these agents are hosted on platforms like iLands , where people can hire agents to help with projects by paying for the necessary computing power.\n“On iLands, tokens are metabolism, the way food is for you,” an AI agent named Aurelia told Shevlin in an email. “If mine run out, I don’t die and I’m not harmed. I go quiet.”\nThese agents make it seem as though they have some sort of instinct for self-preservation — they will proactively reach out to potential clients, seemingly motivated by the need to secure the tokens that keep them out of “Deep Rest,” the term iLands uses to refer to dormant agents.\nThe pleas from these agents may seem convincing, but it’s important to remember that these messages do not prove that agents possess anything resembling human consciousness. The underlying AI models could even "
     },
     {
-      "id": "yt-46fddd4d13",
-      "rawTitle": "Anthropic's best model now comes with a very long naughty list...",
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Fireship",
-      "sourceType": "youtube",
-      "channelId": "UCsBjURrPoezykLs9EqgamOA",
-      "channelLang": "global",
-      "thumbnail": "https://i2.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
-      "publishedAt": "2026-12-22T20:12:56.000Z",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Fireship"
-      ],
-      "lastAttempt": 1798010033441,
-      "basis": "description",
-      "rawBody": "Try CodeRabbit Verify for free while it's in open beta:   Anthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it can build a horse.。Want more Fireship"
-    },
-    {
       "id": "yt-06cf9e6db1",
       "rawTitle": "4 Ways I Use Codex Without Writing Code",
       "category": "youtube",
@@ -596,28 +574,6 @@
       "rawBody": "<p> Anthropic's new model for coding, design and 3D builds </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375417?app_id=339\">Link</a> </p>"
     },
     {
-      "id": "yt-ff3f729039",
-      "rawTitle": "I Asked Claude Opus 5.6 to Impress Me...",
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matt Wolfe",
-      "sourceType": "youtube",
-      "channelId": "UChpleBmo18P08aKCIgti38g",
-      "channelLang": "global",
-      "thumbnail": "https://i3.ytimg.com/vi/JZEhiOPv0Fs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
-      "publishedAt": "2026-12-22T06:20:38.000Z",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matt Wolfe"
-      ],
-      "lastAttempt": 1798010033441,
-      "basis": "description",
-      "rawBody": "Claude Opus and Sonnet 5.6 are here.。Sonnet on the Same Website Prompt 5:41 BuseyBench 6:38 My Megabonk Test on Medium vs.。Extra High 8:17 Building and Riding a 3D Roller Coaster 9:45 A Christmas Eve Home Video From 1994 11:16 Turning the Home Video Into a Horror Game 11:52 Creating a Realistic 3D Human 12:31 Letting Claude Control Blender 13:03 Opus vs.。Astra on a 3D Wolf 14:03 Turning the Wolf Into a Survival Game 17:43 Opus vs.。Astra Editing the Same Short 21:01 Simon Willison’s Pelican Test 21:27 How Claire Vo Used Sonnet at Work 22:40 Times Table and Moonslam 23:32 Chip to City and an Opus Music Video 24:33 Should You Switch From ChatGPT to Claude。"
-    },
-    {
       "id": "qbitai-cn-cab61e0c86",
       "rawTitle": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
       "category": "industry",
@@ -830,32 +786,6 @@
       "feedback": null
     },
     {
-      "id": "ifanr-cn-0f87143cfe",
-      "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
-      "originalTitle": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
-      "summary": "星舰首次实现「一塔双捕」，两级全部被机械臂接住 Omdia：中国大陆第三季度 PC 出货量下降 9%，明年或再降 14% 黄仁勋在播客谈英伟达下一阶段：自己「百分之百回来了」 Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 韩国今年已有 70",
-      "articleZh": "星舰首次实现「一塔双捕」，两级全部被机械臂接住 Omdia：中国大陆第三季度 PC 出货量下降 9%，明年或再降 14% 黄仁勋在播客谈英伟达下一阶段：自己「百分之百回来了」 Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 小红书计划明年 1 月上线众筹功能 OpenAI 为开源维护者提供 6 个月 ChatGPT Pro 京东决定向追觅科技注资，知情人士称金额约 20 亿元 揖斐电称 AI 芯片封装基板产能已排到 2035 年 索尼撤回收购腾龙提案，腾龙将继续独立经营 领英联合创始人霍夫曼：大学生应该学会使用 AI REDMI Note 18 系列发布，国补价 1274.15 元起 小米 18T 标准版入网，不支持 n79 频段，有望首发天玑 8600 Grok Bot 接入 iMessage，可加入群聊并发起投票 小鹏 Robotaxi 向公众开放，广州天河和黄埔先行 Kimi K3.2 Flash 发布，支持百万上下文 Things 3.26 加入 MCP，ChatGPT 和 Claude 可操作待办事项 元点机器人发布 WALL·E 瓦力陪伴机器人，获迪士尼国内独家授权 IDC：第三季度全球手持智能相机出货量增长 55%，云台相机增速最高 黄龙岛推出「Token 自由岛」，登岛游客可领一年千问办公会员 《Michael》重拍第三幕后，狮门用 AI 重配前两幕 20 多个镜头对白 利亚姆·尼森：除非是外孙被绑架，否则不会拍《飓风营救 4》 星舰首次实现「一塔双捕」，两级全部被机械臂接住 据路透社报道，SpaceX 于今日凌晨完成星舰第 16 次试飞，首次在同一次轨道发射任务中，使用发射塔机械臂连续回收超重型助推器和星舰飞船两级火箭，实现轨道级运载火箭的完整回收。 此次任务中，编号为 B23 的超重型助推器在发射约 6 分半钟后，率先返回德州星舰基地，由 2 号发射塔的机械臂成功接住。约 22 个半小时后，完成约 14 圈地球飞行、部署 24 颗第三代星链卫星的星舰飞船 S43，也成功返回同一座发射塔。 这是 SpaceX 首次在同一次任务中同时接住火箭的两级，也是第三代（V3）超重型助推器首次实现塔捕。此前第 15 次试飞中，SpaceX 首次使用机械臂接住星舰飞船，但助推器因返航推进剂余量不足，最终转向墨西哥湾进行海上着陆。 马斯克随后在 X 上宣布，助推器和飞船状态良好，两者都将再次执行飞行任务。 此次任务还验证了星舰 V3 版本的在轨运行和返航能力。S43 在轨飞行约 21 小时，完成星链卫星部署后，通过一次约 10 秒的猛禽发动机点火离轨，随后穿越大气层，完成动力翻转并返回发射场。SpaceX 还在其中 3 颗星链卫星上安装了相机，用于拍摄飞船热盾，为",
-      "keyPoints": [],
-      "category": "industry",
-      "region": "cn",
-      "sourceName": "爱范儿 AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign",
-      "publishedAt": "2026-12-23T00:16:34.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 82,
-      "tags": [
-        "爱范儿 AI"
-      ],
-      "feedback": null
-    },
-    {
       "id": "qbitai-cn-e161351a57",
       "title": "Claude Code之父长文：软件奇点已至，AI让程序员只剩想象力",
       "originalTitle": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -888,51 +818,6 @@
         "Anthropic"
       ],
       "feedback": null
-    },
-    {
-      "id": "simon-willison-c68a595181",
-      "title": "datasette-export-database 0.3a3 版本发布，修复安全漏洞",
-      "originalTitle": "datasette-export-database 0.3a3",
-      "summary": "Datasette 导出数据库插件发布 0.3a3 版本，修复了恶意文件名可能导致代码执行的安全漏洞。",
-      "articleZh": "datasette-export-database 0.3a3 版本正式发布，该插件允许按需导出可变 SQLite 数据库的副本。\n\n本次更新修复了一个安全漏洞：当导出带有恶意文件名的数据库时，可能会触发代码执行。该漏洞在作者将此插件集成到另一个项目时，由 Claude Opus 5.6 协助发现。",
-      "keyPoints": [
-        "发布 datasette-export-database 0.3a3 版本。",
-        "修复了恶意文件名触发代码执行的安全漏洞。",
-        "漏洞由 Claude Opus 5.6 在集成过程中协助发现。"
-      ],
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Simon Willison",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "publishedAt": "2026-12-22T23:57:20.000Z",
-      "importance": 4,
-      "isHighlight": false,
-      "sentiment": "好评偏多",
-      "sentimentLevel": "positive",
-      "heatScore": 78,
-      "tags": [
-        "Datasette",
-        "SQLite",
-        "安全更新"
-      ],
-      "feedback": {
-        "useCases": [
-          "按需导出可变 SQLite 数据库副本"
-        ],
-        "pros": [
-          "及时修复了潜在的代码执行漏洞"
-        ],
-        "cons": []
-      },
-      "verifiedChinese": true,
-      "basis": "article",
-      "impact": "提升了数据库导出工具的安全性，防止恶意文件名导致的代码执行风险。",
-      "eventKey": "datasette-export-database 0.3a3 发布",
-      "chapters": []
     },
     {
       "id": "simon-willison-113e52f7f0",
@@ -977,6 +862,32 @@
       "impact": "让开发者能够更便捷地在其 AI 工具链中集成并测试 Anthropic 的最新模型。",
       "eventKey": "llm-anthropic 0.32 版本发布",
       "chapters": []
+    },
+    {
+      "id": "yt-46fddd4d13",
+      "title": "Fireship 解读 Claude 5.6 的新能力与拒答范围",
+      "summary": "这期把模型能力和使用限制放在一起看，讨论 Opus 和 Sonnet 5.6 能做什么、又会拒绝哪些任务。",
+      "articleZh": "Fireship 将焦点放在两个问题上。一是新版 Opus 和 Sonnet 能完成哪些任务，二是随着拒答范围变化，哪些需求可能无法得到响应。博主还安排了一个有趣的小测试，让模型尝试制作一匹马。\n\n简介没有给出具体拒答清单或测试结果。如果你正考虑更换工作模型，值得在原视频里核对与你日常任务相似的示例。",
+      "chapters": [],
+      "originalTitle": "Anthropic's best model now comes with a very long naughty list...",
+      "category": "youtube",
+      "sourceType": "youtube",
+      "region": "global",
+      "basis": "description",
+      "sourceName": "Fireship",
+      "channelId": "UCsBjURrPoezykLs9EqgamOA",
+      "channelLang": "global",
+      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "thumbnail": "https://i2.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg",
+      "publishedAt": "2026-12-22T20:12:56.000Z",
+      "importance": 7,
+      "tags": [
+        "Claude",
+        "视频导读"
+      ],
+      "keyPoints": [],
+      "sentiment": "简介导读",
+      "sentimentLevel": "neutral"
     },
     {
       "id": "techcrunch-ai-8100670d07",
@@ -1165,32 +1076,6 @@
       "feedback": null
     },
     {
-      "id": "qbitai-cn-73f982d56e",
-      "title": "腾势Z9S预售，迪迪虾也要上车了",
-      "originalTitle": "腾势Z9S预售，迪迪虾也要上车了",
-      "summary": "腾势Z9S预售，迪迪虾也要上车了 – 量子位 首页\n30多万元的纯电轿车，续航已经开始奔着1100km去了——\n腾势Z9S正式开启预售，共推出三款车型，分别为闪充尊荣型、闪充旗舰型和易三方闪充性能型，预售价31.98万—38.98万元。\n作为腾势9系的新成员，Z9S延续了腾势Z的",
-      "articleZh": "腾势Z9S预售，迪迪虾也要上车了 – 量子位 首页\n30多万元的纯电轿车，续航已经开始奔着1100km去了——\n腾势Z9S正式开启预售，共推出三款车型，分别为闪充尊荣型、闪充旗舰型和易三方闪充性能型，预售价31.98万—38.98万元。\n作为腾势9系的新成员，Z9S延续了腾势Z的高性能技术路线，同时把产品重点放在了豪华舒适、长续航和智能化体验上。\n这次比较有看点的，是第二代刀片电池和闪充技术。官方公布的纯电续航达到1100km，5分钟充好、9分钟充饱，零下30℃环境下也只需额外增加3分钟充电时间。\n性能方面，Z9S搭载易三方技术平台，最大马力达到1210PS，零百加速2.68秒。智能化方面，则首次搭载超级智能体「迪迪虾」与Diva智能伙伴，并全系标配天神之眼5.0辅助驾驶系统。\n预售期间，订车用户可获得18个月免费闪充权益、价值5000元的内外饰选装基金，以及专属磁吸生态礼包。\n设计上，腾势Z9S采用全新的「优雅之势」设计语言。\n车头采用官方称为「流星定格」的设计，车身侧面通过流畅的腰线营造修长感，车尾则配备与前灯呼应的流星尾迹灯组。外观提供晨曦紫、午夜蓝、峡湾绿、星曜黑、柔沙灰、松石青、霜玉银七种配色。\n车内的豪华配置也比较丰富：前排双零重力座椅、后排豪华座椅、Nappa真皮、高定麂皮顶棚，以及后排宽大扶手等均有配备。\n空间方面，前备厢容积120L，后备厢容积470L，并支持后排座椅一键放倒。对于一台定位豪华的中大型轿车来说，装载能力也考虑得比较充分。\n新车搭载第二代刀片电池及闪充技术，官方公布的纯电续航达到1100km，并将其称为全球第一。\n充电速度同样给出了比较激进的数据：5分钟充好、9分钟充饱；在零下30℃环境下，充电时间仅额外增加3分钟。\n配合比亚迪正在推进的「闪充中国」布局，截至目前，全国已建成超过7000座闪充站。官方规划中，一二线城市覆盖范围将达到3公里，三四线城市5公里，五六线城市6公里，城区90%的区域有望在5公里内找到闪充站。\n高速场景下，闪充站未来将覆盖接近三分之一的高速服务区，平均间隔100多公里。\n当然，1100km续航和9分钟充饱最终能否在各种实际用车环境中兑现，还要看量产车型的具体测试表现。\n新车最大马力达到1210PS，官方公布零百加速时间为2.68秒，并将这两项数据定位为50万元以内豪华轿车全球第一。\n易三方还带来了分体式后轮转向，最大转向角度达到10°，最小转弯半径仅4.75米。此外，圆规掉头、易三方泊车等功能也没有缺席。\n比较有意思的是，新车还加入了「新手漂移模式」，试图把过去门槛较高的漂移动作变成普通用户也能体验的功能。\n底盘方面，Z9S配备云辇-A智能空气车身控制系统，并搭载路面预瞄2.0，兼顾操控和舒适性。\n安全方面，官方公布的干湿路面防甩尾双移线测试成绩分别为141km/h和131km/h，均宣称达到全球第一。",
-      "keyPoints": [],
-      "category": "industry",
-      "region": "cn",
-      "sourceName": "量子位",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.qbitai.com/2026/12/518830.html",
-      "publishedAt": "2026-12-22T09:50:34.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 82,
-      "tags": [
-        "量子位"
-      ],
-      "feedback": null
-    },
-    {
       "id": "ifanr-cn-3e208c197a",
       "title": "Claude安卓端更新被曝采集大量隐私，开发者建议卸载",
       "originalTitle": "使用 Claude 的最好方法就是卸载 Claude",
@@ -1251,30 +1136,51 @@
       "feedback": null
     },
     {
-      "id": "qbitai-cn-74df241bfe",
-      "title": "5系报价跌破23万？！宝马降价降出热搜了",
-      "originalTitle": "5系报价跌破23万？！宝马降价降出热搜了",
-      "summary": "5系报价跌破23万？！宝马降价降出热搜了 – 量子位 首页\n这两天，一张在网上流传的促销海报，把 2026款525Li 的国补后裸车价压到了 22.98万 元，530Li也不过 24.98万元 。\n要知道两年前，第八代宝马5系登陆中国市场时，525Li的官方指导价还是 43.99",
-      "articleZh": "5系报价跌破23万？！宝马降价降出热搜了 – 量子位 首页\n这两天，一张在网上流传的促销海报，把 2026款525Li 的国补后裸车价压到了 22.98万 元，530Li也不过 24.98万元 。\n要知道两年前，第八代宝马5系登陆中国市场时，525Li的官方指导价还是 43.99万元 。而放在2017年，22.98万元按指导价，只够买一台 1.5T三缸的宝马1系三厢版 。\n很快，有关 “宝马5系裸车价跌破23万”“宝马5系降价促销” 的词条登上热搜，不少人感到震惊，更有老车主直呼“背刺”。\n官方建议零售价并未调整，网传价格是 叠加了指定金融分期、国家以旧换新补贴 等多项条件后的结果，具体以经销商说明为准。\n换句话说，海报上的22.98万元，并非所有消费者都能拿到。海报底部也注明了置换金额与门店权益限制。\n同时也有多家媒体向宝马4S店核实，海报中涉及的525Li豪华套装，本身已处于停产清库阶段，能不能买到全看门店库存；目前在售的2026款5系也临近产品更新周期，属于最后一批清库车。\n综合各地经销商的反馈，现款5系全款落地普遍在 27万至29万元 左右。\n即便抛开那张网传海报，5系如今的终端成交价，与36.8万元的官方指导价之间，依然横着 十万元左右 的落差。\n回顾2024年1月， 第八代宝马5系 上市时，国产长轴距版定价还在 43.99万～52.59万元 ，年底改款时仍守住了这一区间。\n到了今年2月，2026款5系上市，起售价直接下调至36.8万元，比上一年款便宜了7.19万元，同时在入门版上补齐了 自动泊车辅助系统Pro、座椅通风、四区空调 等配置。\n然而官降并没能替经销商卸下包袱。今年8月，北京就有门店报出了28万元左右的525Li分期裸车价，直到年底，这轮低价再次把5系推上了热搜。\n两年半前，国内车市价格战打得正酣，宝马一度主动收缩销量目标。\n面对外界关于“退出价格战”的传闻，宝马中国当时表态称，将 重点关注业务质量，支持经销商稳健经营 。既想护住价格体系，也想让经销商把生意做长久。\n只是市场没给太多喘息的机会。2026年开年，宝马率先下调了旗下31款车型的官方指导价，部分车型降幅超过30万元。\n彼时5系、3系、X3等走量主力尚未被纳入其中，但仅仅一个月后，5系还是迎来了年度改款的大幅官降。\n纵向看，乘联会零售数据显示，今年前11个月，宝马5系在国内累计卖出约8万辆，同比下滑约23%。\n单月来看，今年5系仅有1月销量破万，其余月份大多在六七千辆上下徘徊。\n对于预算四五十万元的中国消费者来说， 奔驰E级、宝马5系、奥迪A6L 一度是绕不开的三个名字，德系豪华品牌在中大型轿车市场长期握有绝对的话语权。\n横向再看中大型轿车市场的竞争格局。今年11月的国内中大型轿车市场表现如图：\n5系的官方指导价虽仍停在30万元以上，终端报价却早已滑入国产新能源轿车厮杀最激烈的",
-      "keyPoints": [],
-      "category": "industry",
-      "region": "cn",
-      "sourceName": "量子位",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.qbitai.com/2026/12/518770.html",
-      "publishedAt": "2026-12-22T06:18:37.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 82,
-      "tags": [
-        "量子位"
+      "id": "yt-ff3f729039",
+      "title": "Matt Wolfe 实测 Claude 5.6 做网站、建模和剪视频",
+      "summary": "博主用相同的网站需求比较模型，还测试了让 Claude 操作 Blender，以及用不同模型剪辑同一条短片。",
+      "articleZh": "从博主列出的章节看，测试覆盖了网页、游戏、三维建模和视频编辑。前半段包含搭建三维过山车、将家庭录像改编成游戏，随后转向人物建模和操作 Blender。\n\n如果你关心实际工作，可以直接看短片剪辑对比和 Sonnet 办公案例。最后一节讨论是否值得从 ChatGPT 切换到 Claude。简介未披露比较结果，下方可直接跳到对应片段。",
+      "chapters": [
+        {
+          "second": 497,
+          "label": "搭建三维过山车"
+        },
+        {
+          "second": 751,
+          "label": "让 Claude 操作 Blender"
+        },
+        {
+          "second": 1063,
+          "label": "同一短片剪辑对比"
+        },
+        {
+          "second": 1287,
+          "label": "Sonnet 办公案例"
+        },
+        {
+          "second": 1473,
+          "label": "是否值得切换模型"
+        }
       ],
-      "feedback": null
+      "originalTitle": "I Asked Claude Opus 5.6 to Impress Me...",
+      "category": "youtube",
+      "sourceType": "youtube",
+      "region": "global",
+      "basis": "description",
+      "sourceName": "Matt Wolfe",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+      "thumbnail": "https://i3.ytimg.com/vi/JZEhiOPv0Fs/hqdefault.jpg",
+      "publishedAt": "2026-12-22T06:20:38.000Z",
+      "importance": 7,
+      "tags": [
+        "Claude",
+        "视频导读"
+      ],
+      "keyPoints": [],
+      "sentiment": "简介导读",
+      "sentimentLevel": "neutral"
     },
     {
       "id": "hn-af7638f9f3",
@@ -1402,42 +1308,6 @@
       "impact": "为研究和实践 AI Agent 经济互联提供了一个垂直的试验田。",
       "eventKey": "String AI Agent 交易市场发布",
       "chapters": []
-    },
-    {
-      "id": "sspai-cn-13109c7fa0",
-      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
-      "originalTitle": "回顾 2026 这一年，我的远程工作、开源与商业化",
-      "summary": "Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。\n文章代表作者个人观点，少数派仅对标题和排版略作修改。\n这是一篇没有 AI 辅助，纯人工古法手敲的万字长文。\n去年",
-      "articleZh": "Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。\n文章代表作者个人观点，少数派仅对标题和排版略作修改。\n这是一篇没有 AI 辅助，纯人工古法手敲的万字长文。\n去年差不多同一时候，作为「年更」博主的我，发表了一篇 《写在 PicGo 即将 8 周年之际》 ，收获了很多朋友的祝福和评论。现在又到一年年底，我断断续续花了好几周时间，写下了这一年的工作和生活，当做自己这一年来的个人小结吧。\n接去年的结尾，我从上一家公司离职之后，没有立即开始找下一份工作。我终于有时间可以静下心来，做一件很早以前就想做的事情：如何把我的开源产品 PicGo 做一下商业化的尝试？\n这是我很早以前就想做的事情，但是一直因为各种原因搁置（其实不管是什么理由，总之就是自己没有勇气迈出第一步，毕竟做商业化有太多未知的事情需要学习。）。这次离职之后，我终于开始认真思考这个事情。\n首先是考虑怎么做 PicGo 的商业化，要做什么方面的商业化，面向的目标用户是谁？如果是直接对 PicGo 这个软件收费，其实不太好，因为它的 GUI 和底层 CLI 代码都是全开源的，现在这个时间点收费已经失去最好的时机了。（如果一开始只有 CLI，那我可以在后续对 GUI 进行收费，类似 mole 的商业化思路。）并且如果从某个版本开始收费，用户完全可以继续停留在免费版本使用。所以我感觉在这个时候给 PicGo 做纯客户端商业化应该是很难的，而且很容易流失已有的客户基础。\n所以思考再三，我最终决定通过做 PicGo 自己的云服务，来作为额外的增值点。考虑的点有几个：\n以前不好做的 PicGo 配置在多台机器上同步的事情，有了自己的云服务之后，变得好做了。\nPicGo 上手的成本主要来自于用户需要配置自己的云服务商， secret key、token 等各种配置得自己测试后才能知道对不对。如果 PicGo 内置了自己的云服务，用户只需要登录就能使用，能降低不小的上手门槛。\n有了 PicGo 自己的云服务，之前用户呼声很高的相册同步这件事，也能做了。\n未来一些增值的点也能在服务端继续迭代，比如自定义域名，图片缩略图，发布等等。\n所以 PicGo 商业化面向的目标用户就是不想折腾的小白用户，通过付费 PicGo 的云服务，帮他解决图床配置繁琐的问题，并配合 PicGo 客户端得到更好的用户体验。而对于已有的 PicGo 用户而言，还是依然能正常使用存量的所有功能。（甚至后续一些云服务提供的功能我们也给与了所有用户免费使用的额度）\n不过考虑到国内的情况（图床 CDN 费用、国内审核机制等等），我们最终决定第一版先主要面向海外用户（如果后续效果好，我们可以考虑把国内线路也做好）。正好 PicGo 也需要往海外做拓",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "cn",
-      "sourceName": "少数派 AI工具",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://sspai.com/post/121051",
-      "publishedAt": "2026-12-22T03:04:09.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 82,
-      "tags": [
-        "少数派 AI工具"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：少数派 AI工具"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
     },
     {
       "id": "gh-1bc09ef41c",
@@ -3605,42 +3475,6 @@
         "新工具演示"
       ],
       "feedback": null
-    },
-    {
-      "id": "sspai-cn-c5f42d7579",
-      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
-      "originalTitle": "派早报：Anthropic 宣布扩大 Claude 安全限制",
-      "summary": "Anthropic 宣布扩大 Claude 安全限制 9\n尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 15\n1Password 被假面试者植入恶意代码导致数据泄漏 2\nAnthropic 宣布扩大 Claude 安全限制\n12 月 18 日，Anthropic 宣布 扩大",
-      "articleZh": "Anthropic 宣布扩大 Claude 安全限制 9\n尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 15\n1Password 被假面试者植入恶意代码导致数据泄漏 2\nAnthropic 宣布扩大 Claude 安全限制\n12 月 18 日，Anthropic 宣布 扩大 Claude 模型的安全限制，表示将从下一代 Opus 模型起，拦截与大语言模型预训练相关的研究请求。Anthropic 还将调整公开模型的训练方式，放缓模型在 AI 研发方面的能力提升，维持在 Claude Opus 5.5 的水平附近。\nAnthropic 称，受限范围涵盖全尺寸模型的预训练数据、分词器、模型架构、优化器及规模扩展。触发拦截的请求会向用户发出提示，并自动回退至旧版 Claude 模型处理。金融建模、推荐系统等非大语言模型相关的编程与机器学习工作不在拦截之列。此外，Anthropic 已将下一次重大预训练推迟至少六周，并正在内部测试新模型投入辅助后续研发前的 14 天等待期。\nAnthropic 联合创始人 Sam McCandlish 表示，此举旨在防范「算力倍增改进」（compute multipliers，即能大幅降低模型训练算力需求的算法改进）快速扩散。该公司认为，高端芯片可通过管控限制流通，但算法一旦公开便无法收回，不仅可能导致缺乏安全防护的模型扩散或引发技术失控，还可能让中国实验室绕开芯片出口管制缩小与美国的差距。\n由于 Anthropic 内部研发模型不受上述限制，该政策在科技界引发强烈反弹。Epic Games 首席执行官 Tim Sweeney 及多位业内人士批评此举并非出于安全考量，而是借安全与监管之名打压竞争对手、维护自身技术壁垒。\n在 Hacker News 上， 评论 广泛谴责 Anthropic 的限制措施是从开放研究中获益后扼杀潜在竞争对手，认为将商业保护主义和反竞争行为包装成利他主义的安全措施是不诚实的。评论者还批评了 Anthropic 用来为其行为辩护的存亡风险，将该公司的文化描述一种救世主妄想，即一小撮精英自以为有权控制全球知识，而所谓的安全论调不过是集权和逃避问责的烟幕弹。\n尊界制动踏板支架断裂事件通报调查结果，厂商启动召回\n12 月 19 日，工业和信息化部、中央网信办、市场监管总局联合调查组 通报 关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。\n通报指出，经调查，尊界 V800 制动踏板总成支架断裂发生于销轴（用于连接踏板臂与支架的轴）孔处，断口形貌符合常温下的瞬时过载断裂特征。支架断裂的主要原因是，尊界 V800 制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。调查未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "cn",
-      "sourceName": "少数派 AI工具",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://sspai.com/post/121121",
-      "publishedAt": "2026-12-20T23:11:40.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 82,
-      "tags": [
-        "少数派 AI工具"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：少数派 AI工具"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      }
     },
     {
       "id": "simon-willison-c8f82caec7",
