@@ -1,14 +1,29 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T07:28:14.505Z",
+    "lastUpdated": "2026-12-23T07:35:23.560Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 26,
-    "pipelineVersion": "3.1.0",
+    "pendingCount": 30,
+    "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "qbitai-cn-c6319e6400",
+      "rawTitle": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "publishedAt": "2026-12-23T05:52:33.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "李开复2027最新AI认知分享。"
+    },
     {
       "id": "sspai-cn-0f779ebb0b",
       "rawTitle": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
@@ -38,6 +53,51 @@
         "少数派 AI工具"
       ],
       "rawBody": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？<a href=\"https://sspai.com/post/121051\" target=\"_blank\">查看全文</a>"
+    },
+    {
+      "id": "producthunt-ai-ad5fbb518e",
+      "rawTitle": "Shell",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/shopify",
+      "publishedAt": "2026-12-22T01:27:09.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Bespoke software for every business </p> <p> <a href=\"https://www.producthunt.com/products/shopify?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375701?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-ad310af9d3",
+      "rawTitle": "LFM3-DFlash2",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/lfm2",
+      "publishedAt": "2026-12-21T19:09:53.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Run on-device LLMs up to 4.5x faster with draft trees </p> <p> <a href=\"https://www.producthunt.com/products/lfm2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375340?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-84d15f85aa",
+      "rawTitle": "Utsumana",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/utsumana",
+      "publishedAt": "2026-12-17T06:31:37.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> A translator keyboard that teaches you as you chat </p> <p> <a href=\"https://www.producthunt.com/products/utsumana?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366741?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-50e68ffdec",
@@ -237,7 +297,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（321 赞，168 条评论）。"
+      "rawBody": "Hacker News 热议帖（322 赞，168 条评论）。"
     },
     {
       "id": "yt-a15c25f95d",
