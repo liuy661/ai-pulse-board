@@ -1,14 +1,172 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T12:55:55.559Z",
+    "lastUpdated": "2026-12-24T22:19:25.522Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 80,
+    "pendingCount": 91,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "yt-d24d3b2840",
+      "rawTitle": "Claude Noticed I Forgot to Plug In My Laptop",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/YR6uuStJez8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/YR6uuStJez8",
+      "publishedAt": "2026-12-24T20:07:25.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "yt-7d2c10d535",
+      "rawTitle": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Two Minute Papers",
+      "sourceType": "youtube",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+      "publishedAt": "2026-12-24T19:59:42.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Two Minute Papers"
+      ],
+      "rawBody": "Two Minute Papers 最新发布视频"
+    },
+    {
+      "id": "theverge-ai-dd87d41dc2",
+      "rawTitle": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "publishedAt": "2026-12-24T18:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review , calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. While the R1 launched as a mostly standalone AI gadget, Rabbit fou … Read the full story at The Verge."
+    },
+    {
+      "id": "yt-6f718aa305",
+      "rawTitle": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Two Minute Papers",
+      "sourceType": "youtube",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/sv32lXG0BRQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "publishedAt": "2026-12-24T16:44:59.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Two Minute Papers"
+      ],
+      "rawBody": "Two Minute Papers 最新发布视频"
+    },
+    {
+      "id": "yt-6edf829a9c",
+      "rawTitle": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/ImwWIVOLttw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/ImwWIVOLttw",
+      "publishedAt": "2026-12-24T16:06:20.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "techcrunch-ai-221d5fba85",
+      "rawTitle": "Why tech made us feel insane this year",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+    },
+    {
+      "id": "techcrunch-ai-ff1d0d2ea5",
+      "rawTitle": "Popular to-do app Things now works with ChatGPT and Claude",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    },
+    {
+      "id": "theverge-ai-ef080b5efb",
+      "rawTitle": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "publishedAt": "2026-12-24T13:08:03.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\" Entrepreneur alleges that Meta … Read the full story at The Verge."
+    },
+    {
+      "id": "hn-7de4f934bc",
+      "hnId": "51036911",
+      "externalUrl": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "rawTitle": "OpenAI has banned composing music in Codex",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51036911",
+      "publishedAt": "2026-12-24T12:47:51Z",
+      "heatScore": 92,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（335 赞，209 条评论）。"
+    },
     {
       "id": "theverge-ai-ec3aab4dd0",
       "rawTitle": "The night sky is not your server farm",
@@ -35,12 +193,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51036170",
       "publishedAt": "2026-12-24T11:33:09Z",
-      "heatScore": 83,
+      "heatScore": 99,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（193 赞，137 条评论）。"
+      "rawBody": "Hacker News 热议帖（1008 赞，619 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -193,6 +351,21 @@
       "rawBody": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
     },
     {
+      "id": "producthunt-ai-4314e036ac",
+      "rawTitle": "Fastdive",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/fastdive",
+      "publishedAt": "2026-12-23T20:16:52.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Talk to your Mac: it sees your screen and does the work </p> <p> <a href=\"https://www.producthunt.com/products/fastdive?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379516?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "yt-37c97ec105",
       "rawTitle": "Can AI Guess Your Passcode Without Seeing Your Screen?",
       "category": "youtube",
@@ -228,7 +401,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（545 赞，213 条评论）。"
+      "rawBody": "Hacker News 热议帖（559 赞，227 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -289,6 +462,21 @@
         "TechCrunch AI"
       ],
       "rawBody": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+    },
+    {
+      "id": "producthunt-ai-139f53b54e",
+      "rawTitle": "Roblox Build",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/roblox",
+      "publishedAt": "2026-12-23T17:44:23.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Describe a game and Roblox builds it, right on your phone </p> <p> <a href=\"https://www.producthunt.com/products/roblox?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379336?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-052f60707e",
@@ -431,12 +619,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51022963",
       "publishedAt": "2026-12-23T13:43:24Z",
-      "heatScore": 91,
+      "heatScore": 92,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（322 赞，98 条评论）。"
+      "rawBody": "Hacker News 热议帖（330 赞，106 条评论）。"
     },
     {
       "id": "theverge-ai-6ec7e19a83",
@@ -559,7 +747,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（528 赞，430 条评论）。"
+      "rawBody": "Hacker News 热议帖（532 赞，438 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -577,7 +765,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1611 赞，729 条评论）。"
+      "rawBody": "Hacker News 热议帖（1629 赞，734 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -710,12 +898,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51012583",
       "publishedAt": "2026-12-22T20:11:22Z",
-      "heatScore": 82,
+      "heatScore": 83,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（176 赞，7 条评论）。"
+      "rawBody": "Hacker News 热议帖（197 赞，7 条评论）。"
     },
     {
       "id": "producthunt-ai-ec413ad029",
@@ -1165,7 +1353,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1383 赞，551 条评论）。"
+      "rawBody": "Hacker News 热议帖（1389 赞，557 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
