@@ -1,10 +1,10 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T22:24:21.557Z",
+    "lastUpdated": "2026-12-24T03:59:31.775Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 61,
+    "pendingCount": 65,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
@@ -55,12 +55,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51027707",
       "publishedAt": "2026-12-23T19:26:21Z",
-      "heatScore": 83,
+      "heatScore": 99,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（195 赞，80 条评论）。"
+      "rawBody": "Hacker News 热议帖（493 赞，195 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -76,6 +76,21 @@
         "TechCrunch AI"
       ],
       "rawBody": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    },
+    {
+      "id": "techcrunch-ai-f5c85fb931",
+      "rawTitle": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "publishedAt": "2026-12-23T18:12:10.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
     },
     {
       "id": "techcrunch-ai-c5dd11cfe3",
@@ -203,12 +218,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51022963",
       "publishedAt": "2026-12-23T13:43:24Z",
-      "heatScore": 89,
+      "heatScore": 91,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（285 赞，81 条评论）。"
+      "rawBody": "Hacker News 热议帖（314 赞，96 条评论）。"
     },
     {
       "id": "theverge-ai-6ec7e19a83",
@@ -331,7 +346,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（508 赞，401 条评论）。"
+      "rawBody": "Hacker News 热议帖（518 赞，421 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -349,7 +364,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1566 赞，698 条评论）。"
+      "rawBody": "Hacker News 热议帖（1592 赞，712 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -440,6 +455,21 @@
         "OpenAI 官方"
       ],
       "rawBody": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "id": "openai-blog-11af01232a",
+      "rawTitle": "A Sonnet for Another Machine",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "rawBody": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     },
     {
       "id": "producthunt-ai-6d52217339",
@@ -545,6 +575,36 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Open-weight frontier models for agentic and coding workloads </p> <p> <a href=\"https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375024?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-d69995738a",
+      "rawTitle": "TraceX",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/tracex",
+      "publishedAt": "2026-12-20T09:21:54.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Record a bug, get the root cause and the fix </p> <p> <a href=\"https://www.producthunt.com/products/tracex?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372498?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-b8ce7d101a",
+      "rawTitle": "Statefold",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/statefold-2",
+      "publishedAt": "2026-12-20T08:33:55.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Run Claude Code, Codex and more in the cloud, on your plan </p> <p> <a href=\"https://www.producthunt.com/products/statefold-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372456?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-6c5aae63d5",
@@ -786,7 +846,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（345 赞，184 条评论）。"
+      "rawBody": "Hacker News 热议帖（349 赞，185 条评论）。"
     },
     {
       "id": "yt-a15c25f95d",
@@ -874,7 +934,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1330 赞，534 条评论）。"
+      "rawBody": "Hacker News 热议帖（1371 赞，546 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
