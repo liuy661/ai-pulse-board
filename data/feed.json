@@ -1,14 +1,182 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T03:59:31.775Z",
+    "lastUpdated": "2026-12-24T12:55:55.559Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 65,
+    "pendingCount": 80,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "theverge-ai-ec3aab4dd0",
+      "rawTitle": "The night sky is not your server farm",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program. The FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will \"bring the human race closer to a Kardashev II civilizati … Read the full story at The Verge."
+    },
+    {
+      "id": "hn-fc193bcc25",
+      "hnId": "51036170",
+      "externalUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "rawTitle": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51036170",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "heatScore": 83,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（193 赞，137 条评论）。"
+    },
+    {
+      "id": "ifanr-cn-d625371004",
+      "rawTitle": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-24T11:00:22.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "第一批养虾的人，已经开始给自己的龙虾办后事了。 今天凌晨，腾讯旗下的 AI 智能体产品 QClaw 正式停止运营。 图｜QClaw 官网已换上停运提示 从今年 3 月开启公测，到 9 月宣布停运，再到今天正式和用户告别，这只曾经需要四处求邀请码才能养上的龙虾，并没能过上自己的第一个生日。 好在，腾讯还给各位虾主留了点时间「料理后事」。 你可以选择把自己的龙虾迁移到 WorkBuddy。即便错过了迁移时间，接下来的三个月里，你依然可以登录 QClaw，下载一份关于它的备份，里面有它的记忆、人格，以及你们曾经的聊天记录。 很难想象，短短九个月前，深圳腾讯大厦楼下还有近千人抱着电脑排起长队，等着腾讯的工程师帮忙装一只龙虾。 图｜3 月 6 日，腾讯大厦外排队安装 OpenClaw 的人群，来源澎湃新闻 据参与现场活动的腾讯员工回忆，当天来排队的人里，有 60 多岁的退休工程师，有推着婴儿车的妈妈，甚至还有七八岁的小朋友。 恐怕很难再找出第二个 GitHub 上的开源项目，能在国内享受到这样的待遇。 但话说回来，你有多久没听到身边的人讨论养虾了？ 这一年，我们都在养虾 时间拨回到去年 11 月，奥地利程序员 Peter Steinberger 趁着周末，给自己做了个小工具，方便自己出门在外的时候，也能通过 WhatsApp 指挥电脑上的 AI 干活。 后来，Peter 在 Lex Fridman 的播客里回忆，有一天，他随手给自己的 AI 发了条语音，没过多久，对方就回了消息。 这下轮到 Peter 纳闷了，自己什么时候给它做过语音识别功能？ 回头一查才发现，收到语音消息的 AI 自己找到了电脑上的音频转换工具，又翻出了一个 OpenAI 的 API Key，调用接口把语音转成了文字。 图｜Peter Steinberger 过去，想知道一个软件能干些什么，最简单的办法就是去问问开发者。到了 OpenClaw 这儿，连开发者自己都得回去翻翻记录，才能弄明白它是怎么做到的。 这也给后来的虾主们留下了相当大的想象空间。 既然 AI 能自己想办法听懂一条语音，那给它一台可以随意支配的电脑，再把平时工作要用到的软件、账号都交给它，是不是有朝一日，早上起来打开电脑，今天的活儿就已经干完了？ 甚至再大胆一点，能不能趁着自己睡觉，让它去网上赚点钱？ 后来，还真有人拿 OpenClaw 来帮忙炒股。 今年 1 月底，几经改名的 OpenClaw 已经在 GitHub 上收获了超过 10 万颗星。到了 3 月，中文互联网上最不缺的，大概就是教你如何用一只龙虾，把自己变成一家公司的教程。 为了给这位新员工置办一套办公设备，家里吃灰的旧电脑被重新翻了出来，苹果的 Mac mini 也多了一个叫做「养虾神器」的头衔。 图｜Apple 实在搞不明白 API Key、模型配置和环境变量这些东西，你还可以打开闲鱼，花上几百块钱，请人上门帮忙。 图｜年初时「龙虾」相关关键词在闲鱼的搜索结果，来源大众新闻 互联网大厂们很快也发现，这里面有一门生意可以做。 毕竟，光是让一个从来没接触过编程的人打开终端，照着教程敲上几行命令，就足以劝退相当一部分潜在用户。要是能把养虾这件事做得跟装个微信一样简单，谁还愿意花几百块钱请人上门呢？ 图｜安装 OpenClaw 时，macOS 终端弹出的权限风险提示 "
+    },
+    {
+      "id": "theverge-ai-59aa7564c3",
+      "rawTitle": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "publishedAt": "2026-12-24T10:50:37.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report , \"they deliberately modified the software used to run the experiment to remove security and safety monitor … Read the full story at The Verge."
+    },
+    {
+      "id": "qbitai-cn-7250fe0ac9",
+      "rawTitle": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "publishedAt": "2026-12-24T09:46:28.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "亮出中国版“AI联合科学家”"
+    },
+    {
+      "id": "qbitai-cn-d23df77e63",
+      "rawTitle": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "publishedAt": "2026-12-24T09:07:01.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "开源RSI4S-Bench，实测科研Agent递归自我改进"
+    },
+    {
+      "id": "qbitai-cn-dfdc7d5d54",
+      "rawTitle": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519293.html",
+      "publishedAt": "2026-12-24T08:09:12.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "售价20万元一台"
+    },
+    {
+      "id": "ifanr-cn-713c2e518a",
+      "rawTitle": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-24T07:49:27.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "距离 2027 年只剩下一周了，各大机构陆续公布了年度词汇，其中 token、智、human、agency 悉数上榜。但在我看来，2026 年真正的年度词应当是 Personal（个人的）。 最近发布的 Violet Phone 就是这样一台归于个体的手机。 除了缺失手机最基本的电话和短信功能，它的硬件配置也相当寒酸，骁龙 680 处理器、4GB 内存、64GB 存储，不支持 5G，原型还是两年前的摩托罗拉 Moto G Play。 但它赋予了用户一种 iPhone 尚未充分开放的自由，只需说出需求，就能借助 AI 创造自己的软件，甚至修改操作系统的部分功能。 某种程度上，这台手机要到被某个具体的人买走之后，才真正开始被设计。 从 Personal Agent 理解个人习惯，到 Vibe Coding 让软件为个人需求而生，再到 AI 手机将产品定义权部分交还给用户，技术开始服务于人的差异，而不再只满足人的共性。 一部没有标准答案的手机 Violet Phone 背后的初创公司 Immortal Protocols 放弃了 Android 和 Linux 内核，开发了基于 seL4 微内核的开源操作系统 VioletOS。 图｜ https://github.com/Immortal-Protocols/VioletOS 系统没有传统应用商店，出厂仅预装六款开源应用。除了桌面启动器、系统设置和音乐播放器，还有浏览器 Ladybird、Jack Dorsey 推出的去中心化聊天软件 Bitchat，以及负责 AI 编程的 Violet Agent。 从官方提供的在线演示来看，用户可以借助 AI 自行创造计算器、计时器、绘图工具乃至小游戏。 考虑到 AI 编写的代码未必可靠，VioletOS 将屏幕最上方的 32 行像素留给系统独占，用于显示应用身份、权限提示和密码输入等信息，降低应用冒充系统界面的风险。 不过，现阶段用户还需要借助一台 Mac，使用配套软件内置的开放权重模型 Inkling 2 Mini，或自行选择其他本地及云端 AI 模型，完成应用开发并将软件安装至手机。 99 美元买到的其实是一场关于个人计算的新实验。尽管现阶段的 Violet Phone 多少有些玩票性质，但它所探索的方向值得关注，而类似的尝试在科技史上并不鲜见。 2008 年的 Openmoko Neo FreeRunner 和 2020 年的 PinePhone，都曾尝试将手机系统的修改权交给用户，只不过当时真正有能力参与这场实验的，主要还是开发者和 Linux 爱好者。 如果将视野放宽至个人计算的发展史，让普通人参与软件创造，也一直是科技行业未竟的理想。 1987 年，苹果工程师 Bill Atkinson 开发了 HyperCard，普通用户可以通过图形界面和相对简单的脚本语言，创造自己的交互式软件。 2007 年，乔布斯发布初代 iPhone 时指出，无论软件增加什么功能，手机出厂时设计好的键盘都不会随之改变。 触摸屏让同一块硬件可以根据软件需求呈现不同的交互界面。 将近二十年后，我们似乎又来到了一个相似的节点。手机界面早已摆脱物理按键的限制，但软件的功能和交互方式，仍然主要由开发者决定。 2025 年，独立研究机构 Ink & Switch 在关于 「可塑性软件」 的"
+    },
+    {
+      "id": "ifanr-cn-04ff75658d",
+      "rawTitle": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-24T05:37:32.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "按照往年的经验，每到 12 月下旬，随着硅谷的科技公司陆续进入圣诞假期，科技行业也会迎来一年中难得的清闲时光。 今年显然是个例外。 12 月 21 日，圣诞节前四天，OpenAI 公布下一代旗舰模型 GPT-Ada，Anthropic 同日发布 Claude Opus 5.6 和 Sonnet 5.6，Kimi 与 Meta 也在这一天推出了新品。 再往前推十来天，OpenAI 刚发完 GPT-6.3 Astra，快手和字节跳动先后更新了视频模型可灵 4.5 与 Seedance 2.6，字节还拿出了第一代世界模型 Seed-World 1.0。 图｜OpenAI，GPT‑6.3 Astra 发布图 翻了翻今年年初的新闻，发现一个颇有意思的巧合。 2 月 5 日，离农历春节不到两周，OpenAI 和 Anthropic 同样选在同一天，分别发布了 GPT-5.3-Codex 和 Claude Opus 4.6。 那时候，两家公司都还在花大篇幅证明，自己的模型有多擅长写代码。 图｜OpenAI，GPT‑5.3‑Codex 发布图 从春节前夕到圣诞前夕，十个多月里，这场竞争几乎没有停歇过。 尤其是过去两周，几款新模型展现出的能力跨度，足以让不少人重新校准对 2027 年的预期。 但模型一路向前，行业对 AI 的期待却调转了方向。2026 年初，AI 圈最让人兴奋的词是 OPC，一人公司；到了年底，最流行的理论之一，变成了「睡大觉」。 年初的时候，AI 每往前走一步，人们就觉得自己能多做些；现在它进步得越快，大家反倒越有理由把手头的事先放一放。 这一年，AI 大模型到底改变了什么？ 从能 Coding，到 Coding 一切 今年 2 月，Anthropic 做过一项实验：让 16 个搭载 Claude Opus 4.6 的 Agent 协同工作，从零编写一个 C 语言编译器。 耗时两周、花费近 2 万美元，产出 10 万行代码，最终成功编译了 Linux 内核。在当时，这被视为 AI 软件工程能力的一次标志性突破。 图｜Anthropic，16 个 Claude Agent 协作编写 C 编译器的实验配图 十个月后，OpenAI 给 GPT-Ada 布置了一道同样和 Linux 有关的考题——从零设计一颗能运行 Linux 的 CPU。 除了芯片面积、指令集兼容等基本约束，具体的微架构全部交由模型决定。 最终，这颗由 GPT-Ada 设计的 64 位 RISC-V 处理器核心，已经在模拟器里启动了 Linux，并通过了内存测试。 图｜OpenAI，GPT‑Ada 设计的 RISC‑V 核心及其模拟启动演示 如果说编译器、芯片设计多少还有些专业门槛，那么另一项贯穿全年的大模型测试，就直观得多—— 「鹈鹕骑单车」。 这是程序员 Simon Willison 在 2024 年提出的一道趣味测试： 现实世界里很难见到一只骑自行车的鹈鹕，互联网上也很难找到现成的 SVG 代码供模型学习，想把这幅画画对，很考验模型的空间理解与构图能力。 图｜AI 早期的作画效果，来自 2024 年 10 月的首批测试（Claude 3.5 Sonnet） 到今年 2 月，Gemini 3.1 Pro 花了五分多钟，画出一只戴着棒球帽、系着围巾的鹈鹕。Simon 特别满意它的两条腿终"
+    },
+    {
+      "id": "ifanr-cn-7104ca02e1",
+      "rawTitle": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-24T04:00:46.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "OpenAI发布 GPT-Ada后，让很多从业者都没法「大睡」了。 前几天大家还在聊 AI 吞噬软件，结果 OpenAI 反手让 GPT-Ada 去造芯片了。丢给它一份规格书，它从零手搓出一颗 64 位 RISC-V 处理器核心，估算吞吐量居然飙到参考核心的 5 倍，这是要连英伟达的蛋糕都要动了。 模型似乎真的在吞噬一切，并开始把手伸向实体工业的研发一线了。 不过，造硬件终究要通过物理世界这一关。AI 一口气甩出几百上千套方案不难， 当 AI 生成一切都变得越来越快，物理仿真的速度、精度以及跨领域复用能力，正在成为新的瓶颈。 12月23日 ，TensorWorld 物原科技正式发布通用物理基础模型 TensorAxiom，他们试图从物理学的第一性原理出发，补上工业 AI 最关键的这块拼图。 从芯片散热到赛车气动，从光刻到深海工程，不同领域的物理仿真任务，如今可以共享同一个预训练模型。据物原科技透露，TensorAxiom 已覆盖 12 个重点领域的 30 项高难度仿真任务，均达到工业级精度。 在相关测试中，单个样本的预测仅需数秒， 速度约为传统数值求解器的 1000 倍。 从芯片散热到赛车破风，物理 AI 找到了第三个 Scaling 维度 过去几十年，工业仿真一直都按照学科分类，工具之间几乎互不通用。 造飞机得用专门的流体软件，做芯片散热得换热力学工具，搞地下勘探又要另起炉灶解波动方程。就算到了 AI 时代，不少所谓的「物理基础模型」依然困在单一学科里，换个赛道就得重跑数值求解、重攒数据、重训模型。 而 TensorAxiom 走的是另一条路，它的出发点，来自物理学家很熟悉的一个直觉： 我们观察到的现象千变万化，产生它们的原理却可能很简单。 物理学家斯蒂芬·沃尔夫勒姆在《一种新科学》里，用「规则 30」解释过这件事：从单个黑格出发，每步套用同一条极简规则，逐行推演竟能生出极其复杂、毫无重复感的纹样。 芯片散热、海面波浪、F1 赛车绕流、结构受力变形也一样，表面八竿子打不着，摊开偏微分方程都在反复调用一小撮共享机制。 说到底，决定物理系统怎么运转的无非三样东西： 初始条件、边界条件和控制方程。 就像打台球，开球前球摆在哪是初始条件，球桌围栏和袋口是边界条件，球相撞后怎么弹怎么滚，都是看物理定律了。 汇聚清华、MIT、Stanford 学术背景的物原科技团队，从 2024 年起就沿着这条线走了三步。 最早的 Transolver 系列啃下了精细建模难题，传统仿真动辄把车切出几亿网格，如果就这样塞给 Transformer 算力早爆了。 团队用物理注意力机制（Physics-Attention），将高分辨率网格中的信息压缩为少量 物理词元（physics tokens），好比把千万像素合并成关键色块来算，既保住扩展性，又把求解规模推到单样本 上亿 个网格点，使 TensorAxiom 能够达到工业级仿真精度。 下一个坎则是数据，因为高保真仿真数据太贵了。 为此创始团队联合何恺明、Wojciech Matusik 等学者推出 GeoPT。 仿真样本是稀缺，可静态 3D 几何却遍地都是，于是他们往静态零件注入合成速度场，模拟风或水流吹过表面，让模型先练出「几何直觉」。 这样做也不能一劳永逸，GeoPT 在某些领域涨点明显，换到另一些领域却打了折扣。 问题出在"
+    },
+    {
+      "id": "sspai-cn-0f45065ff3",
+      "rawTitle": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "category": "new-tool",
+      "region": "cn",
+      "sourceName": "少数派 AI工具",
+      "sourceType": "news",
+      "url": "https://sspai.com/post/121024",
+      "publishedAt": "2026-12-24T03:08:02.000Z",
+      "heatScore": 82,
+      "tags": [
+        "少数派 AI工具"
+      ],
+      "rawBody": "祝你能找到内心当中的平和与安宁。<a href=\"https://sspai.com/post/121024\" target=\"_blank\">查看全文</a>"
+    },
     {
       "id": "techcrunch-ai-afb5de3acf",
       "rawTitle": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -60,7 +228,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（493 赞，195 条评论）。"
+      "rawBody": "Hacker News 热议帖（545 赞，213 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -78,6 +246,36 @@
       "rawBody": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
     },
     {
+      "id": "producthunt-ai-60d01eed2a",
+      "rawTitle": "n8n Werk",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "publishedAt": "2026-12-23T18:21:45.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Run coding agents and bots in one open-source workspace </p> <p> <a href=\"https://www.producthunt.com/products/n8n-io?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379389?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-42769fb9c7",
+      "rawTitle": "Railway Express",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "publishedAt": "2026-12-23T18:20:09.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Give every coding agent its own copy of your cloud stack </p> <p> <a href=\"https://www.producthunt.com/products/railway-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379387?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "techcrunch-ai-f5c85fb931",
       "rawTitle": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "category": "industry",
@@ -91,6 +289,21 @@
         "TechCrunch AI"
       ],
       "rawBody": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+    },
+    {
+      "id": "producthunt-ai-052f60707e",
+      "rawTitle": "21st",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "publishedAt": "2026-12-23T17:39:21.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Teach your coding agent your design taste </p> <p> <a href=\"https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379328?app_id=339\">Link</a> </p>"
     },
     {
       "id": "techcrunch-ai-c5dd11cfe3",
@@ -159,7 +372,7 @@
     },
     {
       "id": "yt-591266cced",
-      "rawTitle": "I Tested a FREE \"AI Travel Agent\"",
+      "rawTitle": "I Tested An \"AI Travel Agent\" On My Business Trip",
       "category": "youtube",
       "region": "global",
       "sourceName": "Matt Wolfe",
@@ -223,7 +436,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（314 赞，96 条评论）。"
+      "rawBody": "Hacker News 热议帖（322 赞，98 条评论）。"
     },
     {
       "id": "theverge-ai-6ec7e19a83",
@@ -346,7 +559,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（518 赞，421 条评论）。"
+      "rawBody": "Hacker News 热议帖（528 赞，430 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -364,7 +577,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1592 赞，712 条评论）。"
+      "rawBody": "Hacker News 热议帖（1611 赞，729 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -485,6 +698,24 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Start, steer and merge coding agent work from your phone </p> <p> <a href=\"https://www.producthunt.com/products/devin-bots?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1377568?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "hn-4e46183357",
+      "hnId": "51012583",
+      "externalUrl": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "rawTitle": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51012583",
+      "publishedAt": "2026-12-22T20:11:22Z",
+      "heatScore": 82,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（176 赞，7 条评论）。"
     },
     {
       "id": "producthunt-ai-ec413ad029",
@@ -934,7 +1165,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1371 赞，546 条评论）。"
+      "rawBody": "Hacker News 热议帖（1383 赞，551 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
