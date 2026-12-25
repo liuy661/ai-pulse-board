@@ -1,14 +1,87 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T12:48:15.532Z",
+    "lastUpdated": "2026-12-25T22:17:29.212Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 104,
+    "pendingCount": 110,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "yt-c9ade18ef7",
+      "rawTitle": "You’re Probably Overpaying for AI",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/sjfjJHDqlNU/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/sjfjJHDqlNU",
+      "publishedAt": "2026-12-25T20:05:42.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "yt-12c175ba81",
+      "rawTitle": "Who Is Local AI Really For?",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/aX4Ci62hHLI/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/aX4Ci62hHLI",
+      "publishedAt": "2026-12-25T16:08:46.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "simon-willison-d383c390fc",
+      "rawTitle": "Pelican brass band Christmas carols",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "publishedAt": "2026-12-25T15:45:33.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "rawBody": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p> <p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves form a brass band: eight play trumpets, French horns, trombones, a sousaphone and a drum, while the ninth, in a top hat, conducts from on top of a wrapped present. Around them are a Christmas tree, string lights, a snowman, a bucket of fish and a parked bicycle, with a Merry Christmas sign along the pier's edge. About a dozen seals watch from the water, and a tag in the corner says \"Do not open!\" A red sidebar lists nine carols, from Hark! the herald angels sing to Ding dong! merrily on high, above a play button.\" src=\"https://static.simonwillison.net/static/2026/pelican-carols.webp\" /></a></p> <p>Don't miss the diva pelican hidden in the gift box at the back of the scene!</p> <p>Tags: <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>"
+    },
+    {
+      "id": "hn-55d19cca7d",
+      "hnId": "51050528",
+      "externalUrl": "",
+      "rawTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "heatScore": 85,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（218 赞，151 条评论）。"
+    },
     {
       "id": "theverge-ai-c1091c5560",
       "rawTitle": "Jensen Huang and the dark side of the founder myth",
@@ -200,7 +273,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（492 赞，219 条评论）。"
+      "rawBody": "Hacker News 热议帖（515 赞，231 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -308,6 +381,21 @@
       "rawBody": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
     },
     {
+      "id": "producthunt-ai-586b9164d5",
+      "rawTitle": "Apps in ElevenCreative",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "publishedAt": "2026-12-24T13:52:45.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Turn the creative work you repeat into a one-click tool </p> <p> <a href=\"https://www.producthunt.com/products/elevencreative-by-elevenlabs?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1380796?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "theverge-ai-ef080b5efb",
       "rawTitle": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "category": "industry",
@@ -333,12 +421,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51036911",
       "publishedAt": "2026-12-24T12:47:51Z",
-      "heatScore": 92,
+      "heatScore": 93,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（335 赞，209 条评论）。"
+      "rawBody": "Hacker News 热议帖（351 赞，220 条评论）。"
     },
     {
       "id": "theverge-ai-ec3aab4dd0",
@@ -371,7 +459,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1231 赞，735 条评论）。"
+      "rawBody": "Hacker News 热议帖（1267 赞，748 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -574,7 +662,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（568 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（571 赞，231 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -797,7 +885,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（336 赞，108 条评论）。"
+      "rawBody": "Hacker News 热议帖（336 赞，109 条评论）。"
     },
     {
       "id": "theverge-ai-6ec7e19a83",
@@ -920,7 +1008,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（537 赞，440 条评论）。"
+      "rawBody": "Hacker News 热议帖（537 赞，442 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -938,7 +1026,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1641 赞，738 条评论）。"
+      "rawBody": "Hacker News 热议帖（1643 赞，741 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -1275,7 +1363,7 @@
     },
     {
       "id": "producthunt-ai-792bd9d77d",
-      "rawTitle": "Pushary",
+      "rawTitle": "Pushary for Partners",
       "category": "new-tool",
       "region": "global",
       "sourceName": "Product Hunt AI",
@@ -1287,6 +1375,21 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Bring users back when your AI agent needs their OK </p> <p> <a href=\"https://www.producthunt.com/products/pushary?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1361145?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-2275244b5c",
+      "rawTitle": "Fixa 2.0",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/fixa-dev",
+      "publishedAt": "2026-12-14T05:37:11.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Assign it work like a teammate, get back a pull request </p> <p> <a href=\"https://www.producthunt.com/products/fixa-dev?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1360262?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-c99c93ba21",
@@ -1556,7 +1659,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1406 赞，558 条评论）。"
+      "rawBody": "Hacker News 热议帖（1409 赞，559 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
@@ -6673,39 +6776,6 @@
         "AI监管",
         "密码学安全",
         "超级智能"
-      ],
-      "feedback": null
-    },
-    {
-      "id": "yt-6f5054463e",
-      "title": "小白也能当高手：7步教你定制专属AI Skill",
-      "originalTitle": "像高手一样做自己的Skill！【小白教程】",
-      "summary": "秋芝2046推出小白向教程，手把手教你通过7个步骤打造专属Skill，让AI完美模仿你的写作风格。",
-      "articleZh": "对于许多希望AI更懂自己的创作者来说，如何让大模型输出符合个人风格的内容一直是个痛点。本期视频中，博主秋芝2046带来了一期极其硬核且易懂的小白教程，手把手教大家通过7个简单的步骤，快速制作出属于自己的专属Skill。\n\n通过这套方法，你可以轻松训练AI模仿你独特的写作风格与表达习惯，大幅减少后期修改的时间。同时，博主还在视频下方附带了配套的Skill领取链接，方便观众直接一键获取并应用到实际创作中，非常适合广大文字创作者和AI效率控。",
-      "keyPoints": [
-        "针对小白用户推出7步定制专属Skill的实用保姆级教程。",
-        "帮助用户训练AI精准模仿个人独特的写作风格与思维模式。",
-        "提供配套的Skill分享链接，方便观众一键领取并快速投入使用。"
-      ],
-      "category": "youtube",
-      "region": "cn",
-      "sourceName": "秋芝2046",
-      "sourceType": "youtube",
-      "channelId": "UCrC3GjeSkxXgJ2hLQ2D-m4w",
-      "channelLang": "zh",
-      "thumbnail": "https://i3.ytimg.com/vi/VredFwhPWXg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=VredFwhPWXg",
-      "publishedAt": "2026-11-25T14:25:39.000Z",
-      "importance": 7,
-      "isHighlight": false,
-      "sentiment": "强烈推荐",
-      "sentimentLevel": "positive",
-      "heatScore": 84,
-      "tags": [
-        "AI教程",
-        "Skill",
-        "风格模仿",
-        "生产力工具"
       ],
       "feedback": null
     }
