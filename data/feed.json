@@ -1,14 +1,44 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T22:19:25.522Z",
+    "lastUpdated": "2026-12-25T03:45:50.754Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 91,
+    "pendingCount": 94,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "qbitai-cn-3ce1e1fb6a",
+      "rawTitle": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "publishedAt": "2026-12-25T01:13:15.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "17个Agent，自己把婚结了、娃养了"
+    },
+    {
+      "id": "techcrunch-ai-c556a47a1d",
+      "rawTitle": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    },
     {
       "id": "yt-d24d3b2840",
       "rawTitle": "Claude Noticed I Forgot to Plug In My Laptop",
@@ -28,6 +58,24 @@
         "Matthew Berman"
       ],
       "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "hn-a1701e867e",
+      "hnId": "51042083",
+      "externalUrl": "https://github.com/openai/codex/issues/70477",
+      "rawTitle": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51042083",
+      "publishedAt": "2026-12-24T20:02:13Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（463 赞，197 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -198,7 +246,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1008 赞，619 条评论）。"
+      "rawBody": "Hacker News 热议帖（1115 赞，682 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -401,7 +449,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（559 赞，227 条评论）。"
+      "rawBody": "Hacker News 热议帖（563 赞，230 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -624,7 +672,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（330 赞，106 条评论）。"
+      "rawBody": "Hacker News 热议帖（334 赞，108 条评论）。"
     },
     {
       "id": "theverge-ai-6ec7e19a83",
@@ -747,7 +795,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（532 赞，438 条评论）。"
+      "rawBody": "Hacker News 热议帖（533 赞，438 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -765,7 +813,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1629 赞，734 条评论）。"
+      "rawBody": "Hacker News 热议帖（1632 赞，737 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -1353,7 +1401,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1389 赞，557 条评论）。"
+      "rawBody": "Hacker News 热议帖（1392 赞，557 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
