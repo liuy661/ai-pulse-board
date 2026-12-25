@@ -1,14 +1,104 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T03:45:50.754Z",
+    "lastUpdated": "2026-12-25T12:48:15.532Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 94,
+    "pendingCount": 104,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "theverge-ai-c1091c5560",
+      "rawTitle": "Jensen Huang and the dark side of the founder myth",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder. Nvidia, founded in 1993, actually … Read the full story at The Verge."
+    },
+    {
+      "id": "ifanr-cn-022f11d872",
+      "rawTitle": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-25T08:54:45.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "「我用 ChatGPT 20 分钟就做出来了，你为什么要浪费五年时间？」 这是一位独立游戏开发者，在分享自己最新的游戏开发进展后，收到的一条消息。 过去五年里，独立开发者 Rozz Games 一直在制作一款名为《SPGP Super Polygon Grand Prix》的复古赛车游戏。12 月 14 日，他在 X 上分享了一段游戏视频，顺便表达了自己对于 AI 编程的态度。 花了五年时间开发这款游戏，我打算用老派的方式完成它。没有 Vibe Coding，没有 Token，只有努力和热爱。 一位名叫 drhalto 的网友看到这条推文后，因为看不惯对方的「反 AI」立场，决定给这位不愿意使用 AI 的开发者「上一课」。 图｜drhalto 后续在 LinkedIn 上发布的声明 他下载了这段只有 8 秒钟的游戏视频，交给 ChatGPT，让它制作一款类似的低多边形赛车游戏，随后将生成的游戏免费上传到了 GitHub。 按照他后来在 LinkedIn 上的说法，整个过程花费了约 30 分钟，消耗了价值 4.62 美元的 Token。至于这款游戏到底好不好玩，他自己也不知道， 因为他甚至没有打开过这款游戏。 事情发酵之后，大量 AI 拥趸涌向 Rozz Games 的评论区进行网暴，有人理直气壮地教训他「AI 克隆你的创意，但你的大脑也是在克隆前人的创意」，甚至反咬一口称他正好可以借这波热度炒作赚钱。 克隆事件叠加持续的网暴击垮了 Rozz Games。他无奈地回应称这绝非营销炒作，自己只是因为有人复制游戏来嘲笑他浪费时间而陷入抑郁，并决定在 2027 年 1 月底发布 1.0 正式版后，于 2 月正式退出游戏开发行业。 就在这件事情引发争议的同时，OpenAI 也公布了旗下最新模型 GPT-Ada 在动画创作和游戏开发上的一系列进展。 看完这些演示，我们真的很难不对未来一个人能做出什么样的游戏感到兴奋。但如果你恰好是一名独立游戏开发者，感受可能就要复杂得多了。 「AI 做的很粗糙」已经是过去式了 在 GPT-Ada 发布那天，OpenAI 就专门写了一篇博客来分享新一代游戏开发方式。它们分享了团队使用 GPT-Ada 在两周内完成了两款游戏原型。 第一款游戏来自动画电影《CRITTERZ》，通过与 Native Foreign、Amersia 合作，将电影中的概念图和视频片段重建为 Unreal Engine 中的可玩世界。 开发团队使用 Codex 构建了 Character Studio。艺术家可以单独调整 Skye 的眉毛、眼睑和嘴部，再尝试不同的表情组合。另一个 3D 地图工具则可以布置角色、对白、任务节点和路线。 OpenAI 称，输入地图和任务信息后，大约一小时便能试玩任务，整个原型由小团队在约两周内完成。 另一款名为《Bite Size Town》的游戏里，玩家将扮演一只可以不断吞噬物体、越长越大的订书机。一开始，我们只能从一颗木头苹果上啃下一小块，到了最后，我们甚至可以一口吞掉整栋房子。 为了让玩家每一口咬下去都有足够真实的反馈，GPT-Ada 需要提前考虑这些物体会如何破碎。GPT-Ada 为一只木鸭生成了 16 个较大碎块和 37 个更小碎片，处理了网格、纹理、连续木纹、材质、碰撞和 Chaos Physics。 按照 Open"
+    },
+    {
+      "id": "qbitai-cn-a63f6d43c1",
+      "rawTitle": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "publishedAt": "2026-12-25T07:33:54.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": ""
+    },
+    {
+      "id": "qbitai-cn-8f8255aa3e",
+      "rawTitle": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "publishedAt": "2026-12-25T07:27:55.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "Adam之父也差点丢饭碗"
+    },
+    {
+      "id": "ifanr-cn-97d4508676",
+      "rawTitle": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-25T06:03:30.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "今年上半年成为消费电子行业话题中心的追觅因为盲目扩张，到年底陡然陷入经营困局，最终送来救命注资的是京东，其中或许有一些情谊成分在，但最为关键的，是追觅的核心资产依旧有价值。 根据统计机构 IDC 的数据，2025 年全球扫地机器人出货量达到 2412.4 万台，同比增长 17.1%。在全球出货量排名前五的厂商当中，中国企业包揽了全部席位。前五厂商分别是石头，追觅，科沃斯，小米和云鲸。 按照扫地机器人行业的统一口径，这是一个渗透率还比较低，同时增长又比较快，具备很大市场空间的行业，简称就是未来可期。 这是属于行业的「好消息」，但行业的「坏消息」就是行业头部全部中国品牌，曾经的海外竞争对手 iRobot 已经破产，接下来的行业竞争会极其激烈。 当然如果往前看，好消息也有，比如说 2025 年美国有 9500 万户家庭至少养了一只宠物，其中有 5300 万户家庭养猫，这意味着这些家庭正在源源不断地产生新的清洁需求。 谷歌中国大客户部行业副总裁 Katherine Zhang 在过去几年和中国智能硬件企业高管的交流中，总结了这种矛盾的现象： 大家普遍的感受是：这个赛道越来越拥挤。不止刚才提到的五家中国厂商，还有更多玩家想挤进来。竞争越来越激烈，所以大家都在思考——下一步的增长究竟在哪里？ 不过，按照 Google 在这次活动中援引的 Statista 数据，在美国，拥有扫地机器人或割草机器人的家庭比例约为 14%。而来自弗若斯特沙利文的数据显示，中国企业同样占据优势的便携储能产品，在欧美家庭中的渗透率约为 3%–10%。 中国企业在打败的海外品牌对手，或者创造了新的品类，开始感慨海外生意越来越难做的时候，绝大多数海外家庭却还没有买过它们的产品。 一个尚未普及的产品，怎么就卷起来了？ 过去十几年，中国消费电子产业的集体出海风起云涌。早些时候是以华为、小米、OPPO、vivo 为代表的智能手机厂商，随后是围绕着智能手机成长起来的充电器、充电宝、耳机和智能手表等周边产品。 最近几年，新能源汽车又成了中国制造出海的主角之一。 扫地机器人、运动相机、无人机、便携储能、3D 打印机等产品，则构成名为「智能硬件」的队伍。 得益于国内庞大的消费电子供应链，以及相当成熟的跨境电商体系，这些企业从诞生到成为一家跨国经营的公司，所需要的时间大大缩短了。 Katherine Zhang 看来，今天的智能硬件企业，和已经在海外经营了十几年的中国手机、汽车企业，依然处在很不一样的发展阶段： 它们首先凭借自己的产研和产品力在海外站住了市场，但组织架构要和成熟企业去比，还需要花很多时间。 像小米、荣耀和比亚迪这样的企业，过去十几年里，陆续在海外建立了当地办公室，有了总部和区域之间的协作机制，还有了自己的经销商体系，乃至遍布各地的 4S 店。 很多智能硬件企业最初的出海经历，是先在第三方电商平台上成为一个大卖家。当越来越多来自同一个国家、拥有相似供应链资源和技术背景的企业，掌握了这套行之有效的办法之后，大家也很容易在海外重逢。 Katherine Zhang 提到了中国企业出海初期的几种常见做法： 先以价格赢市场，确实是大家通常走的一个策略，或者在同一品类中通过推出不同品牌、相似产品进入相同的经销商渠道，这些都是企业出海初期比较常见的做法。但最终大家在竞争里往往会卷同样的人群、卷同样的价格。"
+    },
+    {
+      "id": "producthunt-ai-1cf72133ba",
+      "rawTitle": "Neutrino-2",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "publishedAt": "2026-12-25T03:25:06.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Frontier 26B reasoning in 4.8GB </p> <p> <a href=\"https://www.producthunt.com/products/neutrino-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1381637?app_id=339\">Link</a> </p>"
+    },
     {
       "id": "qbitai-cn-3ce1e1fb6a",
       "rawTitle": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -38,6 +128,41 @@
         "TechCrunch AI"
       ],
       "rawBody": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    },
+    {
+      "id": "yt-9f7f293c50",
+      "rawTitle": "The New Way to Prompt AI in Under 3 Minutes",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i3.ytimg.com/vi/2iuzNvgB5OY/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/2iuzNvgB5OY",
+      "publishedAt": "2026-12-24T22:09:39.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "producthunt-ai-2d725f06b7",
+      "rawTitle": "Hey Mint",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "publishedAt": "2026-12-24T21:16:34.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Open-source voice assistant that lives in your Mac's notch </p> <p> <a href=\"https://www.producthunt.com/products/hey-mint?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1381362?app_id=339\">Link</a> </p>"
     },
     {
       "id": "yt-d24d3b2840",
@@ -75,7 +200,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（463 赞，197 条评论）。"
+      "rawBody": "Hacker News 热议帖（492 赞，219 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -246,7 +371,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1115 赞，682 条评论）。"
+      "rawBody": "Hacker News 热议帖（1231 赞，735 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -449,7 +574,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（563 赞，230 条评论）。"
+      "rawBody": "Hacker News 热议帖（568 赞，231 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -672,7 +797,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（334 赞，108 条评论）。"
+      "rawBody": "Hacker News 热议帖（336 赞，108 条评论）。"
     },
     {
       "id": "theverge-ai-6ec7e19a83",
@@ -795,7 +920,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（533 赞，438 条评论）。"
+      "rawBody": "Hacker News 热议帖（537 赞，440 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -813,7 +938,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1632 赞，737 条评论）。"
+      "rawBody": "Hacker News 热议帖（1641 赞，738 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -1119,6 +1244,21 @@
       "rawBody": "<p> A translator keyboard that teaches you as you chat </p> <p> <a href=\"https://www.producthunt.com/products/utsumana?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366741?app_id=339\">Link</a> </p>"
     },
     {
+      "id": "producthunt-ai-bb406af36e",
+      "rawTitle": "LangChain raven-1",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/langchain",
+      "publishedAt": "2026-12-16T17:46:47.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Evaluate agent trajectories with answers tied to evidence </p> <p> <a href=\"https://www.producthunt.com/products/langchain?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365815?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "producthunt-ai-50e68ffdec",
       "rawTitle": "Abralo",
       "category": "new-tool",
@@ -1132,6 +1272,21 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Build a collaborative organization of AI agents </p> <p> <a href=\"https://www.producthunt.com/products/abralo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363459?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-792bd9d77d",
+      "rawTitle": "Pushary",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/pushary",
+      "publishedAt": "2026-12-14T14:08:15.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Bring users back when your AI agent needs their OK </p> <p> <a href=\"https://www.producthunt.com/products/pushary?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1361145?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-c99c93ba21",
@@ -1401,7 +1556,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1392 赞，557 条评论）。"
+      "rawBody": "Hacker News 热议帖（1406 赞，558 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
