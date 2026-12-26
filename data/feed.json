@@ -1,17 +1,72 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-26T12:05:22.118Z",
+    "lastUpdated": "2026-12-26T21:12:15.474Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 126,
+    "pendingCount": 131,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
     {
+      "id": "yt-2d36eeb243",
+      "rawTitle": "Why a Researcher Called Claude a $200 Paperweight",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i3.ytimg.com/vi/vEPrVAuMlJY/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/vEPrVAuMlJY",
+      "publishedAt": "2026-12-26T20:04:30.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "techcrunch-ai-a2c63a5590",
+      "rawTitle": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
+    {
+      "id": "yt-00a7e87f09",
+      "rawTitle": "Claude Can Say No",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/7bwB0kyoPFU/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/7bwB0kyoPFU",
+      "publishedAt": "2026-12-26T16:06:48.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
       "id": "yt-078b3666d1",
-      "rawTitle": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "rawTitle": "This is what AI should be doing",
       "category": "youtube",
       "region": "global",
       "sourceName": "Two Minute Papers",
@@ -165,12 +220,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51054983",
       "publishedAt": "2026-12-25T23:17:07Z",
-      "heatScore": 84,
+      "heatScore": 86,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（215 赞，129 条评论）。"
+      "rawBody": "Hacker News 热议帖（242 赞，167 条评论）。"
     },
     {
       "id": "yt-608626c420",
@@ -258,12 +313,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51050528",
       "publishedAt": "2026-12-25T15:34:21Z",
-      "heatScore": 91,
+      "heatScore": 93,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（321 赞，217 条评论）。"
+      "rawBody": "Hacker News 热议帖（347 赞，233 条评论）。"
     },
     {
       "id": "producthunt-ai-bafa0df746",
@@ -471,7 +526,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（522 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（527 赞，231 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -624,7 +679,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（358 赞，224 条评论）。"
+      "rawBody": "Hacker News 热议帖（360 赞，224 条评论）。"
     },
     {
       "id": "theverge-ai-ec3aab4dd0",
@@ -657,7 +712,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1274 赞，749 条评论）。"
+      "rawBody": "Hacker News 热议帖（1281 赞，755 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -890,7 +945,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（573 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（574 赞，231 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -981,6 +1036,21 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Teach your coding agent your design taste </p> <p> <a href=\"https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379328?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-359be97eb6",
+      "rawTitle": "Loglane",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/polylane",
+      "publishedAt": "2026-12-23T16:50:35.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Free Open Source observability for you and your agents </p> <p> <a href=\"https://www.producthunt.com/products/polylane?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379261?app_id=339\">Link</a> </p>"
     },
     {
       "id": "techcrunch-ai-c5dd11cfe3",
@@ -1113,7 +1183,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（336 赞，109 条评论）。"
+      "rawBody": "Hacker News 热议帖（337 赞，109 条评论）。"
     },
     {
       "id": "theverge-ai-6ec7e19a83",
@@ -1236,7 +1306,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（537 赞，442 条评论）。"
+      "rawBody": "Hacker News 热议帖（539 赞，442 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -1254,7 +1324,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1645 赞，742 条评论）。"
+      "rawBody": "Hacker News 热议帖（1647 赞，745 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -1330,6 +1400,21 @@
         "量子位"
       ],
       "rawBody": "李开复2027最新AI认知分享。"
+    },
+    {
+      "id": "producthunt-ai-7b0e6dda8a",
+      "rawTitle": "Second Brain for AI 4.2",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "publishedAt": "2026-12-23T04:26:12.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> One open-source memory for Claude, ChatGPT and Cursor </p> <p> <a href=\"https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1377989?app_id=339\">Link</a> </p>"
     },
     {
       "id": "openai-blog-47c8b33940",
@@ -1917,7 +2002,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1409 赞，562 条评论）。"
+      "rawBody": "Hacker News 热议帖（1410 赞，562 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
