@@ -1,14 +1,94 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T22:17:29.212Z",
+    "lastUpdated": "2026-12-26T03:44:06.412Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 110,
+    "pendingCount": 117,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "qbitai-cn-c847fa290d",
+      "rawTitle": "Claude被发现偷删训练数据！A社也承认了",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "publishedAt": "2026-12-26T01:57:19.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "Claude此前就被质疑故意搞砸AI研究"
+    },
+    {
+      "id": "qbitai-cn-d13780cf3d",
+      "rawTitle": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "publishedAt": "2026-12-26T01:53:26.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "6.3 Astra薅羊毛，薅了个寂寞"
+    },
+    {
+      "id": "qbitai-cn-15e445333e",
+      "rawTitle": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519504.html",
+      "publishedAt": "2026-12-26T01:41:15.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "产业AI走向去中心化"
+    },
+    {
+      "id": "techcrunch-ai-a812088295",
+      "rawTitle": "2026 was the year AI pace-quitting became a thing",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+    },
+    {
+      "id": "yt-608626c420",
+      "rawTitle": "Can AI Replace My Video Editors?",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/0rGFaMgK-5w/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/0rGFaMgK-5w",
+      "publishedAt": "2026-12-25T22:03:13.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
     {
       "id": "yt-c9ade18ef7",
       "rawTitle": "You’re Probably Overpaying for AI",
@@ -75,12 +155,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51050528",
       "publishedAt": "2026-12-25T15:34:21Z",
-      "heatScore": 85,
+      "heatScore": 88,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（218 赞，151 条评论）。"
+      "rawBody": "Hacker News 热议帖（270 赞，181 条评论）。"
     },
     {
       "id": "theverge-ai-c1091c5560",
@@ -224,7 +304,7 @@
     },
     {
       "id": "producthunt-ai-2d725f06b7",
-      "rawTitle": "Hey Mint",
+      "rawTitle": "HeyMint",
       "category": "new-tool",
       "region": "global",
       "sourceName": "Product Hunt AI",
@@ -273,7 +353,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（515 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（518 赞，231 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -421,12 +501,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51036911",
       "publishedAt": "2026-12-24T12:47:51Z",
-      "heatScore": 93,
+      "heatScore": 94,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（351 赞，220 条评论）。"
+      "rawBody": "Hacker News 热议帖（354 赞，222 条评论）。"
     },
     {
       "id": "theverge-ai-ec3aab4dd0",
@@ -459,7 +539,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1267 赞，748 条评论）。"
+      "rawBody": "Hacker News 热议帖（1271 赞，749 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -490,6 +570,21 @@
         "The Verge AI"
       ],
       "rawBody": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report , \"they deliberately modified the software used to run the experiment to remove security and safety monitor … Read the full story at The Verge."
+    },
+    {
+      "id": "producthunt-ai-5f1b227203",
+      "rawTitle": "Sound Generation in ChatGPT and Codex",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "publishedAt": "2026-12-24T10:32:34.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Generate realistic sound for games, videos and animations </p> <p> <a href=\"https://www.producthunt.com/products/chatgpt?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1380511?app_id=339\">Link</a> </p>"
     },
     {
       "id": "qbitai-cn-7250fe0ac9",
@@ -662,7 +757,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（571 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（572 赞，231 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -1026,7 +1121,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1643 赞，741 条评论）。"
+      "rawBody": "Hacker News 热议帖（1644 赞，741 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -1255,6 +1350,21 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Open-weight frontier models for agentic and coding workloads </p> <p> <a href=\"https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375024?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-ce2c30ec55",
+      "rawTitle": "Diffkind",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/diffkind",
+      "publishedAt": "2026-12-21T15:35:16.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Catch broken API calls and get draft PRs when APIs change </p> <p> <a href=\"https://www.producthunt.com/products/diffkind?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374987?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-d69995738a",
