@@ -1,14 +1,99 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-26T03:44:06.412Z",
+    "lastUpdated": "2026-12-26T12:05:22.118Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 117,
+    "pendingCount": 126,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "yt-078b3666d1",
+      "rawTitle": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Two Minute Papers",
+      "sourceType": "youtube",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/i7cGwjQCk64/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
+      "publishedAt": "2026-12-26T09:19:22.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Two Minute Papers"
+      ],
+      "rawBody": "Two Minute Papers 最新发布视频"
+    },
+    {
+      "id": "yt-0db14482eb",
+      "rawTitle": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Two Minute Papers",
+      "sourceType": "youtube",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/gizPI5W0L4g/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+      "publishedAt": "2026-12-26T07:06:07.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Two Minute Papers"
+      ],
+      "rawBody": "Two Minute Papers 最新发布视频"
+    },
+    {
+      "id": "qbitai-cn-2dd57b3e56",
+      "rawTitle": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "publishedAt": "2026-12-26T06:25:13.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。"
+    },
+    {
+      "id": "qbitai-cn-229848f666",
+      "rawTitle": "千次才5元！DeepSeek开放图片搜索API",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "publishedAt": "2026-12-26T06:14:29.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "支持以文搜图、以图搜图及局部区域搜索。"
+    },
+    {
+      "id": "simon-willison-12f54352f7",
+      "rawTitle": "Quoting Sholto Douglas, Anthropic",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "rawBody": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent\">pic 2</a>) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\">Sholto Douglas, Anthropic</a>, in response to <a href=\"https://twitter.com/wufang40615703/status/2136311263143874671\">Fang Wu's complaint</a> that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\"</p> <p>Tags: <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://s"
+    },
     {
       "id": "qbitai-cn-c847fa290d",
       "rawTitle": "Claude被发现偷删训练数据！A社也承认了",
@@ -68,6 +153,24 @@
         "TechCrunch AI"
       ],
       "rawBody": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+    },
+    {
+      "id": "hn-73501d3e65",
+      "hnId": "51054983",
+      "externalUrl": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "rawTitle": "Evil Attractor States in LLMs",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51054983",
+      "publishedAt": "2026-12-25T23:17:07Z",
+      "heatScore": 84,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（215 赞，129 条评论）。"
     },
     {
       "id": "yt-608626c420",
@@ -155,12 +258,27 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51050528",
       "publishedAt": "2026-12-25T15:34:21Z",
-      "heatScore": 88,
+      "heatScore": 91,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（270 赞，181 条评论）。"
+      "rawBody": "Hacker News 热议帖（321 赞，217 条评论）。"
+    },
+    {
+      "id": "producthunt-ai-bafa0df746",
+      "rawTitle": "Google Flow Agent",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "publishedAt": "2026-12-25T12:39:59.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Make a 60-second video with voice and music in one chat </p> <p> <a href=\"https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1382296?app_id=339\">Link</a> </p>"
     },
     {
       "id": "theverge-ai-c1091c5560",
@@ -353,7 +471,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（518 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（522 赞，231 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -506,7 +624,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（354 赞，222 条评论）。"
+      "rawBody": "Hacker News 热议帖（358 赞，224 条评论）。"
     },
     {
       "id": "theverge-ai-ec3aab4dd0",
@@ -539,7 +657,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1271 赞，749 条评论）。"
+      "rawBody": "Hacker News 热议帖（1274 赞，749 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -742,6 +860,21 @@
       "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
     },
     {
+      "id": "producthunt-ai-bf1258f62b",
+      "rawTitle": "Vercel Racing Club",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/vercel",
+      "publishedAt": "2026-12-23T19:42:12.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Race against drivers trained by leading AI models </p> <p> <a href=\"https://www.producthunt.com/products/vercel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379473?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "hn-ce3b5b2274",
       "hnId": "51027707",
       "externalUrl": "",
@@ -757,7 +890,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（572 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（573 赞，231 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -1121,7 +1254,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1644 赞，741 条评论）。"
+      "rawBody": "Hacker News 热议帖（1645 赞，742 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -1457,6 +1590,21 @@
       "rawBody": "<p> Evaluate agent trajectories with answers tied to evidence </p> <p> <a href=\"https://www.producthunt.com/products/langchain?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365815?app_id=339\">Link</a> </p>"
     },
     {
+      "id": "producthunt-ai-abd6713694",
+      "rawTitle": "Figma for ChatGPT",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/figma",
+      "publishedAt": "2026-12-15T17:55:40.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Design, spec and hand off to code without leaving ChatGPT </p> <p> <a href=\"https://www.producthunt.com/products/figma?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363725?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "producthunt-ai-50e68ffdec",
       "rawTitle": "Abralo",
       "category": "new-tool",
@@ -1769,7 +1917,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1409 赞，559 条评论）。"
+      "rawBody": "Hacker News 热议帖（1409 赞，562 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
