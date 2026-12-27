@@ -1,14 +1,64 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-27T12:18:48.910Z",
+    "lastUpdated": "2026-12-27T21:40:38.541Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 145,
+    "pendingCount": 150,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "techcrunch-ai-8e170930ce",
+      "rawTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+      "id": "techcrunch-ai-27efa4f483",
+      "rawTitle": "Asia-Pacific ends 2026 on high cyber alert",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+    },
+    {
+      "id": "yt-bc6f5aba16",
+      "rawTitle": "xQc accidentally taught a prompting masterclass",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/marIaGdmOlg/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/marIaGdmOlg",
+      "publishedAt": "2026-12-27T16:05:11.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
     {
       "id": "sspai-cn-f29ca3dad8",
       "rawTitle": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
@@ -58,6 +108,24 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Walk into Hacker News and hear the comments out loud </p> <p> <a href=\"https://www.producthunt.com/products/tower-of-hn?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1384887?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "hn-785b44a2a4",
+      "hnId": "51070459",
+      "externalUrl": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "rawTitle": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51070459",
+      "publishedAt": "2026-12-27T04:46:00Z",
+      "heatScore": 79,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（135 赞，66 条评论）。"
     },
     {
       "id": "qbitai-cn-026135c386",
@@ -135,7 +203,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（128 赞，65 条评论）。"
+      "rawBody": "Hacker News 热议帖（135 赞，73 条评论）。"
     },
     {
       "id": "yt-e54849afda",
@@ -413,12 +481,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51054983",
       "publishedAt": "2026-12-25T23:17:07Z",
-      "heatScore": 86,
+      "heatScore": 87,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（247 赞，171 条评论）。"
+      "rawBody": "Hacker News 热议帖（253 赞，172 条评论）。"
     },
     {
       "id": "yt-608626c420",
@@ -719,7 +787,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（529 赞，232 条评论）。"
+      "rawBody": "Hacker News 热议帖（529 赞，233 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -905,7 +973,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1282 赞，756 条评论）。"
+      "rawBody": "Hacker News 热议帖（1284 赞，757 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -1532,7 +1600,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1648 赞，746 条评论）。"
+      "rawBody": "Hacker News 热议帖（1649 赞，746 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -1931,6 +1999,21 @@
       "rawBody": "<p> Build a collaborative organization of AI agents </p> <p> <a href=\"https://www.producthunt.com/products/abralo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363459?app_id=339\">Link</a> </p>"
     },
     {
+      "id": "producthunt-ai-648b2a3795",
+      "rawTitle": "Canva Dream Lab",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/canva",
+      "publishedAt": "2026-12-15T14:40:36.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Canva's rebuilt AI studio for image, video and audio </p> <p> <a href=\"https://www.producthunt.com/products/canva?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363354?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "producthunt-ai-792bd9d77d",
       "rawTitle": "Pushary for Partners",
       "category": "new-tool",
@@ -2228,7 +2311,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1414 赞，562 条评论）。"
+      "rawBody": "Hacker News 热议帖（1416 赞，562 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
