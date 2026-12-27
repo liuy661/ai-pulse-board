@@ -1,14 +1,67 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-26T21:12:15.474Z",
+    "lastUpdated": "2026-12-27T03:16:59.972Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 131,
+    "pendingCount": 135,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "hn-e74dcc6540",
+      "hnId": "51068225",
+      "externalUrl": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "rawTitle": "US bill would require identity checks to download certain AI models",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51068225",
+      "publishedAt": "2026-12-26T23:38:35Z",
+      "heatScore": 77,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（106 赞，43 条评论）。"
+    },
+    {
+      "id": "yt-e54849afda",
+      "rawTitle": "How I Keep AI Working for Hours With One Prompt",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/dcWOc0OVKZs/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/dcWOc0OVKZs",
+      "publishedAt": "2026-12-26T22:03:25.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "techcrunch-ai-1088c21ad7",
+      "rawTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
     {
       "id": "yt-2d36eeb243",
       "rawTitle": "Why a Researcher Called Claude a $200 Paperweight",
@@ -225,7 +278,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（242 赞，167 条评论）。"
+      "rawBody": "Hacker News 热议帖（246 赞，171 条评论）。"
     },
     {
       "id": "yt-608626c420",
@@ -526,7 +579,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（527 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（528 赞，231 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -712,7 +765,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1281 赞，755 条评论）。"
+      "rawBody": "Hacker News 热议帖（1281 赞，756 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -945,7 +998,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（574 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（575 赞，232 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -1178,12 +1231,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51022963",
       "publishedAt": "2026-12-23T13:43:24Z",
-      "heatScore": 92,
+      "heatScore": 93,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（337 赞，109 条评论）。"
+      "rawBody": "Hacker News 热议帖（338 赞，109 条评论）。"
     },
     {
       "id": "theverge-ai-6ec7e19a83",
@@ -1324,7 +1377,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1647 赞，745 条评论）。"
+      "rawBody": "Hacker News 热议帖（1648 赞，745 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -1538,6 +1591,24 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Bespoke software for every business </p> <p> <a href=\"https://www.producthunt.com/products/shopify?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375701?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "hn-3ba1b61b7e",
+      "hnId": "50999634",
+      "externalUrl": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "rawTitle": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=50999634",
+      "publishedAt": "2026-12-22T00:09:39Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（722 赞，121 条评论）。"
     },
     {
       "id": "producthunt-ai-ad310af9d3",
@@ -2002,7 +2073,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1410 赞，562 条评论）。"
+      "rawBody": "Hacker News 热议帖（1411 赞，562 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
