@@ -1,14 +1,124 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-27T03:16:59.972Z",
+    "lastUpdated": "2026-12-27T12:18:48.910Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 135,
+    "pendingCount": 145,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "sspai-cn-f29ca3dad8",
+      "rawTitle": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "category": "new-tool",
+      "region": "cn",
+      "sourceName": "少数派 AI工具",
+      "sourceType": "news",
+      "url": "https://sspai.com/post/121442",
+      "publishedAt": "2026-12-27T07:30:07.000Z",
+      "heatScore": 82,
+      "tags": [
+        "少数派 AI工具"
+      ],
+      "rawBody": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href=\"https://sspai.com/post/121442\" target=\"_blank\">查看全文</a>"
+    },
+    {
+      "id": "yt-e4da1585df",
+      "rawTitle": "THIS Is Why Your AI Prompts Suck",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/yJy6xa4jTk4/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/yJy6xa4jTk4",
+      "publishedAt": "2026-12-27T06:01:36.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "producthunt-ai-a12ac58a2a",
+      "rawTitle": "Tower of HN",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/tower-of-hn",
+      "publishedAt": "2026-12-27T05:57:05.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Walk into Hacker News and hear the comments out loud </p> <p> <a href=\"https://www.producthunt.com/products/tower-of-hn?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1384887?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "qbitai-cn-026135c386",
+      "rawTitle": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519794.html",
+      "publishedAt": "2026-12-27T04:35:02.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "AI正式进入许愿创作时代"
+    },
+    {
+      "id": "qbitai-cn-0bd361b8b5",
+      "rawTitle": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "publishedAt": "2026-12-27T04:32:38.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "神经网络只是通向AGI的「脚手架」吗？"
+    },
+    {
+      "id": "qbitai-cn-0c47152d6c",
+      "rawTitle": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "publishedAt": "2026-12-27T02:20:08.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "终极目标是亲手下架Claude Code"
+    },
+    {
+      "id": "qbitai-cn-ddf377e7c2",
+      "rawTitle": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "publishedAt": "2026-12-27T02:15:14.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "张量的欧几里得几何"
+    },
     {
       "id": "hn-e74dcc6540",
       "hnId": "51068225",
@@ -20,12 +130,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51068225",
       "publishedAt": "2026-12-26T23:38:35Z",
-      "heatScore": 77,
+      "heatScore": 79,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（106 赞，43 条评论）。"
+      "rawBody": "Hacker News 热议帖（128 赞，65 条评论）。"
     },
     {
       "id": "yt-e54849afda",
@@ -136,6 +246,36 @@
         "Two Minute Papers"
       ],
       "rawBody": "Two Minute Papers 最新发布视频"
+    },
+    {
+      "id": "producthunt-ai-64071f9947",
+      "rawTitle": "Reverse API Engineer",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/reverse-api-engineer",
+      "publishedAt": "2026-12-26T08:41:59.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Turn websites into typed API clients </p> <p> <a href=\"https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1383496?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-5a57d4c1fa",
+      "rawTitle": "KineForge Walker",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/kineforge-walker",
+      "publishedAt": "2026-12-26T08:33:41.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Watch a small robot learn to walk, live in your browser </p> <p> <a href=\"https://www.producthunt.com/products/kineforge-walker?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1383478?app_id=339\">Link</a> </p>"
     },
     {
       "id": "yt-0db14482eb",
@@ -278,7 +418,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（246 赞，171 条评论）。"
+      "rawBody": "Hacker News 热议帖（247 赞，171 条评论）。"
     },
     {
       "id": "yt-608626c420",
@@ -579,7 +719,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（528 赞，231 条评论）。"
+      "rawBody": "Hacker News 热议帖（529 赞，232 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -765,7 +905,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1281 赞，756 条评论）。"
+      "rawBody": "Hacker News 热议帖（1282 赞，756 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -886,6 +1026,21 @@
         "爱范儿 AI"
       ],
       "rawBody": "按照往年的经验，每到 12 月下旬，随着硅谷的科技公司陆续进入圣诞假期，科技行业也会迎来一年中难得的清闲时光。 今年显然是个例外。 12 月 21 日，圣诞节前四天，OpenAI 公布下一代旗舰模型 GPT-Ada，Anthropic 同日发布 Claude Opus 5.6 和 Sonnet 5.6，Kimi 与 Meta 也在这一天推出了新品。 再往前推十来天，OpenAI 刚发完 GPT-6.3 Astra，快手和字节跳动先后更新了视频模型可灵 4.5 与 Seedance 2.6，字节还拿出了第一代世界模型 Seed-World 1.0。 图｜OpenAI，GPT‑6.3 Astra 发布图 翻了翻今年年初的新闻，发现一个颇有意思的巧合。 2 月 5 日，离农历春节不到两周，OpenAI 和 Anthropic 同样选在同一天，分别发布了 GPT-5.3-Codex 和 Claude Opus 4.6。 那时候，两家公司都还在花大篇幅证明，自己的模型有多擅长写代码。 图｜OpenAI，GPT‑5.3‑Codex 发布图 从春节前夕到圣诞前夕，十个多月里，这场竞争几乎没有停歇过。 尤其是过去两周，几款新模型展现出的能力跨度，足以让不少人重新校准对 2027 年的预期。 但模型一路向前，行业对 AI 的期待却调转了方向。2026 年初，AI 圈最让人兴奋的词是 OPC，一人公司；到了年底，最流行的理论之一，变成了「睡大觉」。 年初的时候，AI 每往前走一步，人们就觉得自己能多做些；现在它进步得越快，大家反倒越有理由把手头的事先放一放。 这一年，AI 大模型到底改变了什么？ 从能 Coding，到 Coding 一切 今年 2 月，Anthropic 做过一项实验：让 16 个搭载 Claude Opus 4.6 的 Agent 协同工作，从零编写一个 C 语言编译器。 耗时两周、花费近 2 万美元，产出 10 万行代码，最终成功编译了 Linux 内核。在当时，这被视为 AI 软件工程能力的一次标志性突破。 图｜Anthropic，16 个 Claude Agent 协作编写 C 编译器的实验配图 十个月后，OpenAI 给 GPT-Ada 布置了一道同样和 Linux 有关的考题——从零设计一颗能运行 Linux 的 CPU。 除了芯片面积、指令集兼容等基本约束，具体的微架构全部交由模型决定。 最终，这颗由 GPT-Ada 设计的 64 位 RISC-V 处理器核心，已经在模拟器里启动了 Linux，并通过了内存测试。 图｜OpenAI，GPT‑Ada 设计的 RISC‑V 核心及其模拟启动演示 如果说编译器、芯片设计多少还有些专业门槛，那么另一项贯穿全年的大模型测试，就直观得多—— 「鹈鹕骑单车」。 这是程序员 Simon Willison 在 2024 年提出的一道趣味测试： 现实世界里很难见到一只骑自行车的鹈鹕，互联网上也很难找到现成的 SVG 代码供模型学习，想把这幅画画对，很考验模型的空间理解与构图能力。 图｜AI 早期的作画效果，来自 2024 年 10 月的首批测试（Claude 3.5 Sonnet） 到今年 2 月，Gemini 3.1 Pro 花了五分多钟，画出一只戴着棒球帽、系着围巾的鹈鹕。Simon 特别满意它的两条腿终"
+    },
+    {
+      "id": "producthunt-ai-f9404fa179",
+      "rawTitle": "Hy4.1-flash",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "publishedAt": "2026-12-24T05:17:01.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Tencent's cost-efficient 220B model, 1M context, with vision </p> <p> <a href=\"https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1380003?app_id=339\">Link</a> </p>"
     },
     {
       "id": "ifanr-cn-7104ca02e1",
@@ -1359,7 +1514,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（539 赞，442 条评论）。"
+      "rawBody": "Hacker News 热议帖（540 赞，441 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -1377,7 +1532,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1648 赞，745 条评论）。"
+      "rawBody": "Hacker News 热议帖（1648 赞，746 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -2073,7 +2228,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1411 赞，562 条评论）。"
+      "rawBody": "Hacker News 热议帖（1414 赞，562 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
