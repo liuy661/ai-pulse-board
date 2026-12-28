@@ -1,14 +1,44 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-27T21:40:38.541Z",
+    "lastUpdated": "2026-12-28T03:48:26.835Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 150,
+    "pendingCount": 153,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "ifanr-cn-e60bec89d0",
+      "rawTitle": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-28T02:00:38.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "年底想给 AI 视频模型充个会员，还真有点选择困难症。 短短九天，阿里的 HappyWan、快手的可灵 4.5 Preview、字节的 Seedance 2.6，以及 Meta 的 Muse Video 2 陆续登场。 刷开社交媒体，AI 已经能拍出有模有样的武打片，AI 演员也开始飙演技。每家都有让人掏钱的理由，但要是照单全收，钱包就犯了难。 既然各家模型都有拿手绝活，能不能让它们做做同样的题，看看遇到实际需求时，究竟谁更好用？ 12 月 28 日，筷子科技发布基于大规模真实任务的商业视频生成与编辑模型评测标准 ViCoBench，给七款已投入商业生产的 AI 视频模型安排了一场考试，出题的是各行各业的真实商业生产场景。 从为模型安排考试、制作求职简历，再到通过自动路由为模型安排工作，筷子科技相当于 开起了一个 AI 视频模型的「人才市场」。 AI 视频模型，需要一场真正的商业大考 2025 年，可口可乐再次使用 AI 制作圣诞广告。 短短几十秒的广告背后，5 名 AI 专业人员在 30 天里处理了超过 7 万条视频素材。普通用户能抽出一条神作，就够发一下午朋友圈了，但对于制作团队，每一次失败的生成，都意味着额外的成本和工作量。 何况，AI 有时候拍得挺好，就是不能用。 假设一家跑鞋店用 AI 生成了一条 10 秒的广告，镜头沿着鞋面缓缓移动，直到最后推近鞋舌，商标凭空多出了一个字母。 负责商品详情页的同事大概只能把视频退回去，剪辑师倒还有机会截取商标出错前的两秒画面，放进品牌的上新预告。 生成页面按十秒视频收费，到了剪辑软件里，真正能够使用的可能只有两秒。同一条视频能否满足生产要求，还得看企业打算拿它做什么。 一件衣服的缝线、一瓶护肤品的使用方式、主播口中念出的一句台词，稍有差池，都可能让一条画面精美的广告打回重做。 然而，筷子科技在调查了 38 个视频生成 Benchmark 后发现，其中只有 5 个涉及音频能力，6 个涉及视频编辑能力。在公布案例数量的 23 个 Benchmark 中，测试案例数量的中位数仅为 766。 面对各行各业五花八门的生产需求，ViCoBench 干脆请商业世界自己出题。 筷子科技从超过 1000 万条真实生产任务中，通过无标签聚类提炼出 11 个应用场景大类、130 多个场景小类，覆盖 36 个行业。截至 12 月 22 日，评测已包含七款模型的 141470 条生产任务评分案例。 在 VBench 和 EditEval 等已有研究的基础上，ViCoBench 将评分体系扩展至 31 个维度，并给不同场景的重点维度设置两倍权重。 例如，拍摄跑鞋特写时重点考察商品保真度，拍摄运动员起跑时则更重视人体动作和物理规律。 三款不同的视频语言模型分别担任考官，评分需要提供相应证据。一条视频的加权总分必须达到 90 分，且每项重点考察的能力均达到 4 分，才能通过评测。 如此一来，即使一条跑鞋广告在光影、运镜和画面质感上都能拿到高分，商标错误仍然可能成为判定任务不合格的理由。 ViCoBench 将通过评测的任务占比称为「任务达成率」，并设计了涵盖 275 道任务、七款模型的同题人工盲评，以验证机器评分的可靠性，相关结果尚待公布。 筷子科技还计划开放打标与评分代码及部分演示数据，让企业和研究人员可以针对自身需求开展测试。 AI"
+    },
+    {
+      "id": "techcrunch-ai-9c96e181c4",
+      "rawTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+    },
     {
       "id": "techcrunch-ai-8e170930ce",
       "rawTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -120,12 +150,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51070459",
       "publishedAt": "2026-12-27T04:46:00Z",
-      "heatScore": 79,
+      "heatScore": 80,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（135 赞，66 条评论）。"
+      "rawBody": "Hacker News 热议帖（143 赞，70 条评论）。"
     },
     {
       "id": "qbitai-cn-026135c386",
@@ -203,7 +233,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（135 赞，73 条评论）。"
+      "rawBody": "Hacker News 热议帖（136 赞，73 条评论）。"
     },
     {
       "id": "yt-e54849afda",
@@ -329,6 +359,21 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Turn websites into typed API clients </p> <p> <a href=\"https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1383496?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-278b46be59",
+      "rawTitle": "T3 Code v0.1.18",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "publishedAt": "2026-12-26T08:41:55.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Run all your coding agents from one open source app </p> <p> <a href=\"https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1383495?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-5a57d4c1fa",
@@ -787,7 +832,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（529 赞，233 条评论）。"
+      "rawBody": "Hacker News 热议帖（529 赞，234 条评论）。"
     },
     {
       "id": "yt-7d2c10d535",
@@ -973,7 +1018,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1284 赞，757 条评论）。"
+      "rawBody": "Hacker News 热议帖（1285 赞，758 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -1221,7 +1266,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（575 赞，232 条评论）。"
+      "rawBody": "Hacker News 热议帖（576 赞，232 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -1582,7 +1627,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（540 赞，441 条评论）。"
+      "rawBody": "Hacker News 热议帖（541 赞，442 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -1600,7 +1645,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1649 赞，746 条评论）。"
+      "rawBody": "Hacker News 热议帖（1649 赞，747 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -2311,7 +2356,7 @@
         "社区口碑"
       ],
       "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1416 赞，562 条评论）。"
+      "rawBody": "Hacker News 热议帖（1417 赞，564 条评论）。"
     },
     {
       "id": "producthunt-ai-799d7395d3",
