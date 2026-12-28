@@ -1,14 +1,182 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T03:48:26.835Z",
+    "lastUpdated": "2026-12-28T15:02:35.675Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 153,
+    "pendingCount": 168,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "theverge-ai-a996544897",
+      "rawTitle": "I’m ready to hand my inbox over to AI",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough. This summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had the agents not brought them to my attention. \"Huh,\" I thought. \"That's nice.\" I'm not alone: Joanna Stern gave Chat … Read the full story at The Verge."
+    },
+    {
+      "id": "theverge-ai-ceb80ababb",
+      "rawTitle": "The year AI broke our faith in the written world",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "publishedAt": "2026-12-28T12:30:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\" A noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge."
+    },
+    {
+      "id": "theverge-ai-24aa254149",
+      "rawTitle": "The AI race to where?",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even its own creators believe has a non-negligible chance of wiping out humanity. AI companies, investors, and politicians all need you to understand: This is urgent. But a race to what , exactly? It's almost comical that a concept invoked to explain so much of what happens in AI is itself so po … Read the full story at The Verge."
+    },
+    {
+      "id": "ifanr-cn-ac0e0bfefa",
+      "rawTitle": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-28T11:50:33.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "从昨晚到现在，AI 圈已经「瘫坐」一整天了。 OpenAI 突袭发布 GPT-Ada， Claude Opus 5.6 和 Sonnet 5.6 双王炸登场，中间还夹着李飞飞的新世界模型。熬夜的人还没缓过来，Kimi 又端上来一个 K3.2 Flash，AI 圈没到 2027 就开启了 10 倍速。 其中引发 Amazing 最多的，莫过于 Opus 5.6 ，此前的史上最牛 PPT 已经让人垂涎了。 Anthropic 员工晒出了Opus 4.5 和 5.6 鹈鹕骑自行车的片段，这居然都是在 2026 年发布的模型。相当于从石器时代跨越到工业文明，却只用了一年。 不知道在 2026 年底发布的 Opus 5.6，明年这个时候是不是又会被碾成渣。 APPSO 也彻底没法「睡大觉」了，狠狠蹬了一天 Opus 5.6，带大家全面实测这个年度最强模型（也许还有高手）。 让 Opus 5.6 拍一条 AI 味最浓的视频 今天全网都在比谁的画面更惊艳，但看多了也有点麻木了。平时最招人烦的不就是那股 AI 味吗，APPSO 干脆让 Opus 5.6 拍一支《全网最有 AI 味的视频》。 https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-video-01.mp4 先叠个甲，霓虹招牌上的乱码、六根手指、越数越多的凳子腿，第一眼都像 bug，其实全是 Opus 5.6 故意的，这就是它理解的 AI 味。 我们只要求开头像真的企业宣传片，后面 AI 味越来越浓，浓到做视频的 AI 自己都受不了。画面、配乐和音效，全是 Opus 5.6 写代码写出来的。 结果它挑了一把十二块钱的红色塑料凳，一本正经地拍起了集团宣传片。 再往后，旁白刚说完「未来，触手可及」，人的手指就真的长成了触手。 最后客户回，「谢谢你，稳稳接住了我」。这味儿太冲了，AI 沉默了一下，反问「你是真人吗？」对方说，「这是一个非常好的问题」。 合着闹了半天，折腾它改稿的这位客户，多半自己就是个 AI。别说，这现在真成为现实了，牛马懂的。 塑料凳和这个客户这些细节，提示词里都没提，是 Opus 5.6 自己编的。我们也把同一个提示词，丢给了上一代的 Opus 5.5。 https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-video-02.mp4 5.5 也想到了甲方改稿。片子里的 AI 好不容易把发光的地球和粒子都删干净了，甲方又全给要了回来。 5.5 这支的最后，还打出了一行大字，「本片 AI 味 100% 由人类提供」。 两支短片都有点无厘头的喜感，不过5.6 的画面和节奏确实更好一些。 再来个正常点的，让 Opus 5.6 瞎编一家科技公司，拍支宣传片，看看还有没有 AI 味。 https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-video-03.mp4 它虚构了一家用沙子储热的公司，叫「渡昼」，把白天用不完的电存到晚上用。里面有不少巧思的镜头，比如窗户上的太阳简笔画过渡到日出，还设计了跟公司理念和名字十分契合的日月 logo 3D 能力到底有多离谱 Opus 5.6 这次提升最大的还是 3D 能力，官方那段段从红杉林一路钻到原子"
+    },
+    {
+      "id": "ifanr-cn-6c3e24fa11",
+      "rawTitle": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-28T08:18:22.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "最近，网友 @situ2oo1 单方面宣布，GPT 聊天框已经实现了 AGI。 在一次关于交通信息设计的对话中，ChatGPT 好奇地询问他，六页设计到底有多少是自己完成的，又有多少是 Codex 做的。 结果，网友还没来得及回答，输入框里已经浮现出一行灰色的文字。 「其实全是 Codex 做的 我只负责提需求和不断地给反馈。」 连表情包都替人想好了。 OpenAI 将这个功能称为 Composer Predictions（输入框预测）。 在日常使用 ChatGPT 的过程中，输入框预测也是我最近最喜欢的功能之一，强烈推荐大家开启。有时候，输入框给我的惊喜，甚至超过了 AI 的回答本身。 今年 10 月，OpenAI 开始在 Codex 中测试这项功能，12 月进一步扩大了使用范围。随着 GPT-6.3 Astra 的推出，越来越多网友开始分享自己被 AI「读心」的经历。 谁能想到，年末让网友高呼 AGI 的，竟然是一个输入框。 AI 连我怎么骂它都猜到了 X 网友 @GlavoMeow 分享过一次颇为荒诞的经历。 AI 没有把事情做好，但在用户准备表达不满时，输入框已经替他想好了批评 AI 的话。 自己犯错，自己挨骂，连骂自己的台词都能提前准备好，多少有点自编自导自演的意思。 开发者 @jarrodwatts 则提出了一个让人哭笑不得的问题。 既然 AI 能够预测我接下来会要求它修正什么，为什么一开始不直接把事情做好？ 没想到，Sam Altman 亲自回应，表示自己也一直在琢磨这个问题。OpenAI 的 Jason Liu（@jxnlco）也在评论区表示，团队正在努力解决。 网友们更绷不住了，大哥，你自己就是 CEO，你问谁呢？ 那么，ChatGPT 到底是怎么猜到我们下一句话的？ 大模型本身就擅长根据上下文预测后续文本，而 Composer Predictions 可以理解为将这种能力用在用户一侧，根据当前对话、任务进展和 AI 最新的回答，生成一条用户可能发送的消息。 传统输入法的行内补全主要发生在打字过程中，帮助我们完成正在输入的词语或句子。但 ChatGPT 在用户一个字都没打的时候，就能预测下一轮对话，甚至建议用户接下来该做什么。 一个补全的是文字，一个预测的是意图。 想体验一把被 AI「读心」的感觉，可以在 Codex 桌面端依次打开「设置 → 常规 → 编辑器」，检查「显示预测消息」是否开启。 根据 OpenAI 官方文档，该功能目前面向支持地区的 18 岁及以上用户。 Plus、Pro、自助订阅 Business 和 Enterprise 用户，可以在 Codex 桌面端的本地及 SSH 会话中使用。 Pro 用户正在陆续获得 ChatGPT Work 和 Codex 云端会话的使用权限。 符合条件的自助订阅 Business 用户，也可以在企业工作空间的 ChatGPT Work 中使用。 目前，该功能尚未覆盖网页端和桌面端的普通 Chat 模式。 电脑端按 Tab 键，移动端按空格键，即可接受预测内容，确认或修改后再发送。生成预测内容本身不消耗使用额度。 早在 10 月，OpenAI 成员 @sharifshameem 就表示，自己的消息大约有四分之一能够被准确预测。 Reddit 用户 Raheeper 也发现，AI 经常能"
+    },
+    {
+      "id": "qbitai-cn-44d61201e9",
+      "rawTitle": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "publishedAt": "2026-12-28T07:32:44.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "巨头集体拉闸"
+    },
+    {
+      "id": "qbitai-cn-ed6f122995",
+      "rawTitle": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "publishedAt": "2026-12-28T07:02:16.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "成本节省率最高达66.5%"
+    },
+    {
+      "id": "qbitai-cn-256f11e8a4",
+      "rawTitle": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "publishedAt": "2026-12-28T05:51:57.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。"
+    },
+    {
+      "id": "ifanr-cn-a7c38f97b1",
+      "rawTitle": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-28T04:02:15.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "Flash 模型越来越强，我们或许也该重新考虑一下，平时到底用哪个模型了。 12 月的大模型圈，Flash 之间的较量和旗舰模型的竞争一样热闹。从 DeepSeek V4.1 Flash 到刚刚发布的 Gemini Helium、Kimi K3.2 Flash，越来越多的「中杯」模型，在部分能力上已经超过了自家的上一代旗舰。 而就在前几天，12 月 26 日，蚂蚁百灵也开源了一款新的 Flash 模型 Ling-3.3-flash，刷新了开源 Flash 模型的智能水平纪录。 从 Ling-3.1-flash 到今天的 3.3，百灵一直保持着 560B 总参数、25B 激活参数的规模。 这次，它在 Artificial Analysis 智能指数上的得分从上一代的 30 分提升到了 41 分，拿下开源 Flash 模型第一 。 与此同时，完成评测任务平均消耗的输出 Token 还减少了 27%。APPSO 也高强度用了两天，把平时习惯交给旗舰模型的那些活都交给它，究竟能做到什么程度。 3D 编程，最见功夫的是交互细节 最近测试了这么多大模型，做一个简单的 3D 场景或者小游戏，对于大多数 Flash 模型来说，已经没有太大的难度了。所以这次测试 Ling-3.3-flash，我们在画面效果之外，也给它提了不少交互上的要求。 这次 APPSO 把 Ling-3.3-flash 接进了平时常用的 Claude Code，让它自己编写代码、调用工具和运行程序。 我们先让 Ling-3.3-flash 做了一个机械怀表的 3D 网页，表盘上嵌着一只掐丝珐琅蝴蝶，走到第 8 秒，蝴蝶会从表盘上飞出来。 百灵对复杂材质的表现相当不错，金丝勾出来的翅脉、蓝绿色的珐琅和底下的机械齿轮，都有比较清晰的层次。整个怀表还支持自由旋转和进度控制，可以从不同角度观察蝴蝶脱离表盘的过程。 这类网页甚至可以直接用来做产品评测里的交互配图，尤其是那些拍了好几张特写，读者还是很难看明白内部构造的产品。当然，真要拿来解释机械原理，还得看看模型对三维空间结构的理解怎么样。 为此，我们也给百灵出了一道可以验算的题，用 Three.js 做一把能拆开再装回去的六柱鲁班锁。 这次百灵先用 Python 搜索木条的凹槽结构，再动手编写网页。我们也把六根木条的形状单独拿出来验算了一遍，按照它设计的拆解顺序，先抽出作为「钥匙」的 5 号木条，其余五根确实能够依次拆出来。 相较之下，这把鲁班锁的造型就差了点意思。重新拼合后，六根木条挤成了一个方块，少了传统鲁班锁舒展的十字造型。 在一些需要同时控制多个物体运动的场景里，百灵也有不错的表现。 比如这块 3D 足球战术板，百灵完成了 4-3-3 对阵 4-4-2 的一次完整进攻推演。除了协调 22 名球员的跑位和传球路线，它还把整次进攻拆成了四个可以单独回看的阶段。 这种对交互逻辑的处理能力，也让百灵能够完成一些玩法更复杂的游戏原型。 在我们制作的 3D 解谜游戏《这座城市有 Bug》里，场景里的多个机关之间存在着相互影响的关系。广场上的喷泉倒流，会导致配电箱进水、红绿灯失灵，最终让堵在升降桥下的货车无法开走。 对于独立游戏开发者来说，已经可以拿这样的原型去验证关卡设计和玩法了。 除了交互设计，Ling-3.3-flash 的视觉表现也有不少值得一看的地方"
+    },
+    {
+      "id": "qbitai-cn-1eb4b7be23",
+      "rawTitle": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "publishedAt": "2026-12-28T03:59:39.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。"
+    },
+    {
+      "id": "hn-b98c09e3e8",
+      "hnId": "51080837",
+      "externalUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "rawTitle": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51080837",
+      "publishedAt": "2026-12-28T02:32:15Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（2003 赞，568 条评论）。"
+    },
     {
       "id": "ifanr-cn-e60bec89d0",
       "rawTitle": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
@@ -155,7 +323,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（143 赞，70 条评论）。"
+      "rawBody": "Hacker News 热议帖（145 赞，77 条评论）。"
     },
     {
       "id": "qbitai-cn-026135c386",
@@ -233,7 +401,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（136 赞，73 条评论）。"
+      "rawBody": "Hacker News 热议帖（136 赞，76 条评论）。"
     },
     {
       "id": "yt-e54849afda",
@@ -324,6 +492,24 @@
         "Matthew Berman"
       ],
       "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "hn-8a192c9589",
+      "hnId": "51062008",
+      "externalUrl": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "rawTitle": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51062008",
+      "publishedAt": "2026-12-26T15:20:23Z",
+      "heatScore": 88,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（276 赞，147 条评论）。"
     },
     {
       "id": "yt-078b3666d1",
@@ -531,7 +717,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（253 赞，172 条评论）。"
+      "rawBody": "Hacker News 热议帖（254 赞，172 条评论）。"
     },
     {
       "id": "yt-608626c420",
@@ -1018,7 +1204,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1285 赞，758 条评论）。"
+      "rawBody": "Hacker News 热议帖（1286 赞，758 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -1266,7 +1452,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（576 赞，232 条评论）。"
+      "rawBody": "Hacker News 热议帖（576 赞，233 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -1357,21 +1543,6 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Teach your coding agent your design taste </p> <p> <a href=\"https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379328?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-359be97eb6",
-      "rawTitle": "Loglane",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/polylane",
-      "publishedAt": "2026-12-23T16:50:35.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Free Open Source observability for you and your agents </p> <p> <a href=\"https://www.producthunt.com/products/polylane?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379261?app_id=339\">Link</a> </p>"
     },
     {
       "id": "techcrunch-ai-c5dd11cfe3",
@@ -1627,7 +1798,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（541 赞，442 条评论）。"
+      "rawBody": "Hacker News 热议帖（541 赞，443 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
@@ -1645,7 +1816,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1649 赞，747 条评论）。"
+      "rawBody": "Hacker News 热议帖（1650 赞，748 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -1879,6 +2050,21 @@
       "rawBody": "Hacker News 热议帖（722 赞，121 条评论）。"
     },
     {
+      "id": "producthunt-ai-359be97eb6",
+      "rawTitle": "Lanes by Polylane",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/polylane",
+      "publishedAt": "2026-12-21T21:16:29.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Autonomous agents that continually improve your software </p> <p> <a href=\"https://www.producthunt.com/products/polylane?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375497?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "producthunt-ai-ad310af9d3",
       "rawTitle": "LFM3-DFlash2",
       "category": "new-tool",
@@ -1954,6 +2140,36 @@
       "rawBody": "<p> Run Claude Code, Codex and more in the cloud, on your plan </p> <p> <a href=\"https://www.producthunt.com/products/statefold-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372456?app_id=339\">Link</a> </p>"
     },
     {
+      "id": "producthunt-ai-27923cecef",
+      "rawTitle": "NotClass",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/notclass",
+      "publishedAt": "2026-12-18T14:19:03.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> A whiteboard with an AI teacher that won’t think for you </p> <p> <a href=\"https://www.producthunt.com/products/notclass?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1369796?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-fee4945e38",
+      "rawTitle": "AI Engineering from Scratch",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "publishedAt": "2026-12-18T12:41:32.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> From neural nets to production AI in 542 free lessons </p> <p> <a href=\"https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1369654?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "producthunt-ai-6c5aae63d5",
       "rawTitle": "edie",
       "category": "new-tool",
@@ -1982,6 +2198,21 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Live AI tutors who talk, sketch & teach from your textbooks </p> <p> <a href=\"https://www.producthunt.com/products/yolearn-voice-tutor?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1368467?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-1ebc4c0d45",
+      "rawTitle": "World Model for Agentic Commerce",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "publishedAt": "2026-12-17T14:44:32.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Stress-test your store checkout with AI agents before launch </p> <p> <a href=\"https://www.producthunt.com/products/gordon-world-model?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367567?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-84d15f85aa",
