@@ -1,14 +1,169 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T15:02:35.675Z",
+    "lastUpdated": "2026-12-29T01:21:27.336Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 168,
+    "pendingCount": 180,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "techcrunch-ai-a5afb46d36",
+      "rawTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "id": "yt-1879a1f621",
+      "rawTitle": "A Little AI News, a Lot of Vibe Coding",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i3.ytimg.com/vi/bEwEaXOyqTw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bEwEaXOyqTw",
+      "publishedAt": "2026-12-28T21:29:54.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "A Little AI News, a Lot of Vibe Coding"
+    },
+    {
+      "id": "techcrunch-ai-89a3a6fec9",
+      "rawTitle": "Can a word-guessing game keep AI under control?",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
+      "id": "techcrunch-ai-c7432ebaf2",
+      "rawTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    },
+    {
+      "id": "yt-dc47edd1ca",
+      "rawTitle": "The Smartest Thing xQc Does With AI",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/LwH4I7GzpX0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/LwH4I7GzpX0",
+      "publishedAt": "2026-12-28T20:09:36.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "yt-07f17a8d06",
+      "rawTitle": "GENIUS Prompting Trick I Learned From xQc",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i3.ytimg.com/vi/b_qmIKZmGBE/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/b_qmIKZmGBE",
+      "publishedAt": "2026-12-28T16:09:28.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "google-ai-blog-4489be778a",
+      "rawTitle": "6 ways to stick to your 2027 resolutions with Search",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "Google AI 官方",
+      "sourceType": "official",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Google AI 官方"
+      ],
+      "rawBody": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+    },
+    {
+      "id": "yt-cbe95c2e41",
+      "rawTitle": "The Most Powerful ChatGPT 6.3 Astra Prompts",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/KlnjMNbRzaQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/KlnjMNbRzaQ",
+      "publishedAt": "2026-12-28T15:16:20.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.eflow https://www.twitch.tv/mreflow https://www.linkedin.com/in/matt-wolfe-30841712/ https://www.facebook.com/mattrwolfe https://www.tiktok.com/@mattrwolfe https://www.threads.net/@mr.eflow Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence"
+    },
+    {
+      "id": "theverge-ai-15b7a4e9af",
+      "rawTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "publishedAt": "2026-12-28T15:13:10.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a … Read the full story at The Verge."
+    },
     {
       "id": "theverge-ai-a996544897",
       "rawTitle": "I’m ready to hand my inbox over to AI",
@@ -115,6 +270,21 @@
       "rawBody": "成本节省率最高达66.5%"
     },
     {
+      "id": "producthunt-ai-c223cb58d9",
+      "rawTitle": "Willow Notetaker for iOS",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "publishedAt": "2026-12-28T06:49:33.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Meeting notes you can take with you </p> <p> <a href=\"https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1386818?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "qbitai-cn-256f11e8a4",
       "rawTitle": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
       "category": "industry",
@@ -175,7 +345,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（2003 赞，568 条评论）。"
+      "rawBody": "Hacker News 热议帖（2899 赞，759 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -206,6 +376,24 @@
         "TechCrunch AI"
       ],
       "rawBody": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+    },
+    {
+      "id": "gh-c6cf066bb8",
+      "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 174,832)",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "GitHub Trending",
+      "sourceType": "community",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "publishedAt": "2026-12-27T22:07:15Z",
+      "heatScore": 95,
+      "tags": [
+        "GitHub开源",
+        "ai-skills",
+        "antigravity"
+      ],
+      "rawBody": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     },
     {
       "id": "techcrunch-ai-8e170930ce",
@@ -323,7 +511,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（145 赞，77 条评论）。"
+      "rawBody": "Hacker News 热议帖（148 赞，81 条评论）。"
     },
     {
       "id": "qbitai-cn-026135c386",
@@ -504,12 +692,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51062008",
       "publishedAt": "2026-12-26T15:20:23Z",
-      "heatScore": 88,
+      "heatScore": 89,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（276 赞，147 条评论）。"
+      "rawBody": "Hacker News 热议帖（278 赞，143 条评论）。"
     },
     {
       "id": "yt-078b3666d1",
@@ -610,6 +798,24 @@
         "量子位"
       ],
       "rawBody": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。"
+    },
+    {
+      "id": "hn-84c4875cff",
+      "hnId": "51058031",
+      "externalUrl": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "rawTitle": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51058031",
+      "publishedAt": "2026-12-26T06:21:09Z",
+      "heatScore": 85,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（218 赞，234 条评论）。"
     },
     {
       "id": "qbitai-cn-229848f666",
@@ -1171,7 +1377,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（360 赞，224 条评论）。"
+      "rawBody": "Hacker News 热议帖（360 赞，225 条评论）。"
     },
     {
       "id": "theverge-ai-ec3aab4dd0",
@@ -1204,7 +1410,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1286 赞，758 条评论）。"
+      "rawBody": "Hacker News 热议帖（1287 赞，760 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -1452,7 +1658,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（576 赞，233 条评论）。"
+      "rawBody": "Hacker News 热议帖（577 赞，233 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
