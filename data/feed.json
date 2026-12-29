@@ -1,14 +1,164 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29T14:10:57.880Z",
+    "lastUpdated": "2026-12-29T22:56:09.637Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 198,
+    "pendingCount": 210,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "theverge-ai-f8c877cc7f",
+      "rawTitle": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports the New York Times . In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that \"Everyone will have powerful t … Read the full story at The Verge."
+    },
+    {
+      "id": "techcrunch-ai-9228559bb9",
+      "rawTitle": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
+    {
+      "id": "yt-1bb87d802b",
+      "rawTitle": "Why I have mixed feelings about Anthropic...",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i3.ytimg.com/vi/JvNhxEwfWo4/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/JvNhxEwfWo4",
+      "publishedAt": "2026-12-29T19:04:50.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.eflow https://www.twitch.tv/mreflow https://www.linkedin.com/in/matt-wolfe-30841712/ https://www.facebook.com/mattrwolfe https://www.tiktok.com/@mattrwolfe https://www.threads.net/@mr.eflow Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence"
+    },
+    {
+      "id": "yt-e376667df5",
+      "rawTitle": "Why Was Claude Counting Keystrokes?",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/Oz-04OhYsw0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Oz-04OhYsw0",
+      "publishedAt": "2026-12-29T18:45:00.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "yt-ab6dbadc51",
+      "rawTitle": "What Anthropic Hid Inside Claude Desktop",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/X0w_iz7OM_o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+      "publishedAt": "2026-12-29T16:13:51.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Try Hark Pro with my link https://hark.link/mattberman Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "techcrunch-ai-7bb4006753",
+      "rawTitle": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    },
+    {
+      "id": "techcrunch-ai-bb7cf6f444",
+      "rawTitle": "AI will get cheaper to use, and pricier to build, in 2027",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+    },
+    {
+      "id": "google-ai-blog-17a126bdef",
+      "rawTitle": "60 of our biggest announcements in 2026",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "Google AI 官方",
+      "sourceType": "official",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Google AI 官方"
+      ],
+      "rawBody": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals"
+    },
+    {
+      "id": "google-ai-blog-8f5e311dbe",
+      "rawTitle": "The latest AI news we announced in December 2026",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "Google AI 官方",
+      "sourceType": "official",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Google AI 官方"
+      ],
+      "rawBody": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
+    },
     {
       "id": "theverge-ai-91e4d69ff7",
       "rawTitle": "PlayStation has been training AI on your personal data for months",
@@ -22,7 +172,7 @@
       "tags": [
         "The Verge AI"
       ],
-      "rawBody": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026. Here's the full notification that was emailed out to PlayStation users: We want to let you know that we are updating our user Privacy Policy, … Read the full story at The Verge."
+      "rawBody": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026. Here's the full notification that was emailed out to PlayStation users: We want to let you know that we are updating our user Privacy Policy, e … Read the full story at The Verge."
     },
     {
       "id": "theverge-ai-6577ca1e06",
@@ -115,6 +265,21 @@
       "rawBody": "国产算力快速适配"
     },
     {
+      "id": "producthunt-ai-f3bf27f67a",
+      "rawTitle": "Nuko",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/nuko",
+      "publishedAt": "2026-12-29T06:38:25.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> AI-friendly browser-based motion design tool </p> <p> <a href=\"https://www.producthunt.com/products/nuko?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1388941?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "qbitai-cn-739ad02d49",
       "rawTitle": "用iPhone直接开发App，OpenAI新功能把Mac省了",
       "category": "industry",
@@ -130,9 +295,24 @@
       "rawBody": "OpenAI又把编程门槛打下来了！"
     },
     {
+      "id": "producthunt-ai-c3121311bd",
+      "rawTitle": "NVIDIA Open Computer Agent (NOCA)",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "publishedAt": "2026-12-29T04:33:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Open-source AI agent for secure computer automation </p> <p> <a href=\"https://www.producthunt.com/products/nvidia?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1388722?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "gh-c6cf066bb8",
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 175,469)",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 175,750)",
       "category": "new-tool",
       "region": "global",
       "sourceName": "GitHub Trending",
@@ -243,7 +423,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（883 赞，628 条评论）。"
+      "rawBody": "Hacker News 热议帖（1083 赞，754 条评论）。"
     },
     {
       "id": "techcrunch-ai-a5afb46d36",
@@ -291,7 +471,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1039 赞，348 条评论）。"
+      "rawBody": "Hacker News 热议帖（1125 赞，382 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -397,6 +577,21 @@
         "The Verge AI"
       ],
       "rawBody": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a … Read the full story at The Verge."
+    },
+    {
+      "id": "producthunt-ai-3a55209176",
+      "rawTitle": "Latte",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/latte",
+      "publishedAt": "2026-12-28T14:51:36.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Queue up Claude Code, close your laptop, go to bed </p> <p> <a href=\"https://www.producthunt.com/products/latte?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1387672?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-c48ff81a2d",
@@ -609,7 +804,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（3031 赞，801 条评论）。"
+      "rawBody": "Hacker News 热议帖（3065 赞，807 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -757,7 +952,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（150 赞，82 条评论）。"
+      "rawBody": "Hacker News 热议帖（151 赞，82 条评论）。"
     },
     {
       "id": "qbitai-cn-026135c386",
@@ -1061,7 +1256,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（219 赞，235 条评论）。"
+      "rawBody": "Hacker News 热议帖（220 赞，235 条评论）。"
     },
     {
       "id": "qbitai-cn-229848f666",
@@ -1904,7 +2099,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（577 赞，233 条评论）。"
+      "rawBody": "Hacker News 热议帖（577 赞，234 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
@@ -2250,7 +2445,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（541 赞，443 条评论）。"
+      "rawBody": "Hacker News 热议帖（541 赞，444 条评论）。"
     },
     {
       "id": "hn-b574e1e61e",
