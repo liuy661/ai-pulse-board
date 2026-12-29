@@ -1,14 +1,250 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29T01:21:27.336Z",
+    "lastUpdated": "2026-12-29T14:10:57.880Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 180,
+    "pendingCount": 198,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "theverge-ai-91e4d69ff7",
+      "rawTitle": "PlayStation has been training AI on your personal data for months",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026. Here's the full notification that was emailed out to PlayStation users: We want to let you know that we are updating our user Privacy Policy, … Read the full story at The Verge."
+    },
+    {
+      "id": "theverge-ai-6577ca1e06",
+      "rawTitle": "Claude’s office suite is a logical step toward workplace slopification",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter … Read the full story at The Verge."
+    },
+    {
+      "id": "theverge-ai-0c742d8bac",
+      "rawTitle": "A guide to Congress’ big plans for Big Tech",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it. \"I think voters gave Democrat … Read the full story at The Verge."
+    },
+    {
+      "id": "theverge-ai-711573dcb6",
+      "rawTitle": "Anthropic removes Claude feature that silently scanned your devices",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article , Anthropic said the module was a \"fraud prevention test\" that ran b … Read the full story at The Verge."
+    },
+    {
+      "id": "ifanr-cn-a8fa66bff7",
+      "rawTitle": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-29T09:15:40.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "「苹果花了 18 年时间把 iOS 开发锁死在 Mac 和 Xcode 上，而 OpenAI 刚刚把实时的 iPhone 应用预览直接放进了移动端的 Codex Cloud 里。」 「说实话，不用任何 Xcode 配置就能在 iPhone 上开发 iPhone 应用，这有点离谱。不过一半的移动端 Vibe Coding 套壳工具要凉了。」 刚刚，OpenAI 宣布 Codex Cloud 支持 iPhone 和 iPad 应用的实时交互预览。不少网友已经开始欢呼，终于可以摆脱 Mac 和 Xcode 了。 Epic Games CEO、虚幻引擎创始人 Tim Sweeney，那个曾经把苹果告上法庭的人，这次也罕见地给出了高度评价。 他说苹果终于放行了，这项功能让开发变得更加普及。现在，每个拥有 iPhone 的孩子都能开始学习开发应用，不必先买一台昂贵的电脑。 在 iPhone 上打开 ChatGPT，描述自己想要的 App，等待 Codex 编写代码，我们就能直接上手体验，再用自然语言修改。整个过程不需要提前安装 Xcode，也不需要自己的 Mac 保持开机。 OpenAI 官方演示了一款名为《Powderline》的滑雪游戏。用户只说了一句「给我的 iOS 游戏加个后空翻」，Codex 就自动修改了游戏代码，在界面上增加了一个「Flip」按钮。 如果觉得按钮位置不顺手，可以直接让 Codex 调整布局再试。 用 iPhone 开发 iOS App 目前这项功能已经向拥有 Codex Cloud 权限的 ChatGPT Plus、Pro 和 Business 用户开放，暂不支持 Android 和 Apple Watch。 拿出 iPhone，将 ChatGPT App 更新到最新版，在侧边栏找到 Codex，新版界面也可以到 More（四个圆圈）里找。 新建任务，选择 Cloud 下的 Default environment，注意先不要选择自己的 Mac。输入需求，明确要求生成可交互的 iPhone 应用预览。 除了从零开始，我们也可以直接关联 GitHub 仓库，继续开发已有的项目。 等待 Codex 完成任务，打开返回的私密链接，就可以上手体验了。不过在我们的实测中，打开链接时还会遇到需要重新登录的情况。 图｜如果手机 App 里找不到入口，也可以尝试 Codex Cloud 网页版，或是直接在电脑上的 Codex 应用内，选择云端默认环境进行构建。 到这里，大家可能也发现了，折腾了半天，最后拿到的还是一个网页链接，这和直接 Vibe Coding 一个网页有什么区别？ 区别在于， Codex 生成的是一套可以继续放到 Xcode 里开发的 SwiftUI 源代码。 但根据 OpenAI 的官方文档，目前的浏览器预览仅支持 SwiftUI 的部分功能。想要把做好的原生 App 真正装进自己的 iPhone，依然需要借助 Mac 和 Xcode，完成构建、签名和安装。 如果你曾经尝试过开发 iOS 应用，应该对下面这个界面不陌生。光是 Xcode 和各个版本的 iOS 模拟器，就要占据电脑不少的存储空间。 借助苹果官方的模拟器，我们可以查看 App 在不同设备上的运行效果。拿 iPhone Duo 来说，Xcode 就提供了展开、折叠、半折叠以"
+    },
+    {
+      "id": "sspai-cn-7e6b4c7188",
+      "rawTitle": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+      "category": "new-tool",
+      "region": "cn",
+      "sourceName": "少数派 AI工具",
+      "sourceType": "news",
+      "url": "https://sspai.com/post/121846",
+      "publishedAt": "2026-12-29T09:03:00.000Z",
+      "heatScore": 82,
+      "tags": [
+        "少数派 AI工具"
+      ],
+      "rawBody": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>"
+    },
+    {
+      "id": "qbitai-cn-f221a9abf2",
+      "rawTitle": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "publishedAt": "2026-12-29T06:47:36.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "国产算力快速适配"
+    },
+    {
+      "id": "qbitai-cn-739ad02d49",
+      "rawTitle": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "publishedAt": "2026-12-29T04:56:02.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "OpenAI又把编程门槛打下来了！"
+    },
+    {
+      "id": "gh-c6cf066bb8",
+      "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 175,469)",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "GitHub Trending",
+      "sourceType": "community",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "publishedAt": "2026-12-29T04:06:52Z",
+      "heatScore": 95,
+      "tags": [
+        "GitHub开源",
+        "ai-skills",
+        "antigravity"
+      ],
+      "rawBody": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "id": "ifanr-cn-ce8e40abb6",
+      "rawTitle": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-29T04:00:51.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "密码学正在迎来一场自公钥密码体系诞生以来规模空前的技术迁移。 Cloudflare 表示，自 12 月 1 日以来，其 REACT 网络安全事件响应团队接到的事件响应求助量增长了 3000%。与此同时，多个攻击组织开始利用 AI 智能体框架加速网络攻击活动。 图｜Cloudflare 技术报告 随后发布的年度影响力报告中，Cloudflare 公布了另一组数据：其处理的来自人类用户的加密网页请求中，已有近 73% 采用后量子密码技术。 此前，Cloudflare 已将全面迁移至后量子密码的目标从 2029 年提前至 2027 年。OpenAI 和 Anthropic 也宣布，将各自系统的迁移目标提前至 2027 年上半年。 「大提速」的背后，是 AI 给信息安全产业带来的两重变化：一方面，漏洞发现与利用的自动化程度不断提高；另一方面，AI 正在介入密码算法所依赖的基础数学研究，随之也改变了业界对密码技术有效寿命的预期。 这场技术变化并不局限于互联网。手机中的支付、身份认证、系统更新，以及设备之间的数据传输，同样建立在密码技术之上。今天的主流手机已经拥有相当成熟的安全体系，新的挑战在于，其中一部分技术能否跟上未来变化。 互联网服务可以持续更新，手机软件也可以通过 OTA 升级。但芯片里已经固化的部分安全机制，一旦出厂便很难通过普通软件更新替换。 这就把问题提前到了芯片设计阶段：今天已经足够安全的手机，厂商为什么还要提前考虑十年后的安全？ AI 正在改变密码学的时间表 2015 年，量子密码学家 Michele Mosca 提出了一条后来被广泛引用的风险判断准则。 假设一份数据的保密期限为 X，完成密码体系迁移所需的时间为 Y，距离具备实际密码破解能力的量子计算机出现的时间为 Z。 当 X + Y > Z，系统便已经进入了需要采取行动的风险窗口。 这个被称为「莫斯卡不等式」的模型，将密码学的数学问题转化为了一个工程管理问题—— 譬如一份医疗档案需要保密 10 年，升级整套加密系统需要 3 年，而能够破解旧算法的量子计算机假设会在 12 年后出现。即使今天开始升级，最后一批仍用旧算法保护的档案，也可能在保密期结束前被解密。因此，准备工作不能等到量子计算机真正出现才开始。 过去，这一不等式的结果主要取决于量子计算（变量 Z）的发展。 1994 年，彼得·肖尔提出的量子算法证明，在足够强大的容错量子计算机上，大整数分解和离散对数问题可以在多项式时间内求解。这意味着，现代公钥密码体系中广泛使用的 RSA 和椭圆曲线密码（ECC），都面临着一种潜在的威胁。 图｜彼得·肖尔 | MIT News 但如今，AI 为密码分析引入了一个新的变量。 11 月底，关于 AI 攻破 RSA-2048 的传闻不胫而走。随后，Anthropic 公布的研究表明，其成果涉及格密码学中的理论问题，并没有破解 RSA-2048。 密码学事件评审组织 CIRG 随后指出，尽管这项研究提出了一种理论上效率更高的量子攻击路径，要真正威胁现行后量子密码标准，仍然需要堪称「银河级」的量子计算资源。 12 月 5 日，Anthropic 和 OpenAI 在联合声明中还披露了测试未公开模型时发现的部分现有密码技术的弱点。这些发现与格密码研究无关，也不影响 NIST 的后量子密码标准。两家公司明确表示"
+    },
+    {
+      "id": "qbitai-cn-a30b0b6778",
+      "rawTitle": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "publishedAt": "2026-12-29T03:17:30.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "教机器人新本领，只需三步"
+    },
+    {
+      "id": "qbitai-cn-1cccb1e64b",
+      "rawTitle": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "publishedAt": "2026-12-29T02:51:21.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "“Agent一天，地上一年”"
+    },
+    {
+      "id": "yt-1879a1f621",
+      "rawTitle": "A Little AI News, a Lot of Vibe Coding",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i3.ytimg.com/vi/bEwEaXOyqTw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bEwEaXOyqTw",
+      "publishedAt": "2026-12-29T02:22:35.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "A Little AI News, a Lot of Vibe Coding Wolf Simulator: https://github.com/mreflow/wolf-simulator/ YouTuber Fighting Game: https://github.com/mreflow/neural-clash"
+    },
+    {
+      "id": "ifanr-cn-54875abb38",
+      "rawTitle": "建议连夜卸载 Claude，这才叫 AI 安全",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-29T02:07:36.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "Anthropic，你是不是对 AI 安全有什么误解？ 天天教育别人如何负责任地使用 AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。 如此操作，别说用户看不下去了，就连竞争对手都忍不住出来嘲讽。 今天早上，OpenAI 核心产品负责人 Tibo Sottiaux 在宣布重置 Codex 使用额度时，还特意痛打落水狗。「我们本来考虑发布一些间谍软件，不过最后还是决定按原计划来，给大家重置一次额度。用得开心。」 而让 OpenAI 逮着机会嘲讽的，是一个名为 Umber Finch 的加密模块。就在几天前，国内开发者 @WJZ1427521 发现，它一直藏在 Claude Desktop 的安装包里，能够检查大量用户设备信息。 从电脑的 CPU、显卡、主板，到网络代理、系统安全软件，甚至用户五秒钟内在 Claude 主窗口敲了几次键盘、操作了几次鼠标，都在检测范围之内。 好家伙，花钱买个 AI 会员，怎么连自己的电脑都要接受 Anthropic 的检查了？ Claude 到底在我的电脑里查了什么？ 事情最早源于几个被封禁的 Claude 账号。 LiteLoaderCC 项目的开发者 @WJZ1427521 在多个 Claude 账号遭到封禁后，开始研究 Windows 版 Claude Desktop 的代码及网络流量。 圣诞节当天，开发者发现，客户端里面藏着一个经过 AES-256-GCM 加密的文件，名叫 Umber Finch。 一旦符合条件的账号触发检测，Anthropic 服务器便会下发密钥和检测指令，客户端随即解密、执行程序，并提交报告。 此外，开发者甚至 没有找到面向个人用户的关闭选项。 上下滑动查看更多内容 开发者 @WildVariable01 随后在 X 上公布了详细的检测项目。 上下滑动查看更多内容 除了常见的硬件配置，Windows 产品 ID、用户名、管理员权限、网络端口、磁盘加密状态，以及虚拟机和云服务器的运行特征，都可能被纳入检查。 其中一个颇具戏剧性的细节是，这套用于识别违规用户的检测机制，本身也存在误判的可能。 此外，研究人员还捕获了一次实际的在线检测，服务器要求进行 26 项检查，但部分报告经过加密，实际上传的数据范围仍然未知。 在 macOS 版 Claude Desktop 中，开发者同样找到了这个隐藏模块。 面对争议，Claude Code 团队工程师 Addy Osmani 回应称，公司希望通过测试识别账号农场以及违规转售 Claude 的用户，模块没有读取聊天记录，目前测试已经关闭。 然而，网友质疑的本来就是 Anthropic 为什么要检查自己的电脑，没读取聊天记录有什么值得庆幸的？ 今早，Addy Osmani 再次回应，表示自己并未参与此次功能的发布，得知此事后立即要求移除相关模块，并坦言其收集的信息过于广泛，Anthropic 应当在这方面树立更高的标准。 Anthropic 的隐私政策确实提到，其会收集设备信息以防范欺诈和滥用。但从了解用户的设备型号，到检查电脑上的安全软件、磁盘加密状态，甚至统计键鼠操作次数， 用户究竟知晓多少，又有多少拒绝的权利？ 对于这样的做法，海外科技圈同样不买账。 Replit 创始人 Amjad Masad 的评论更为"
+    },
+    {
+      "id": "hn-fa266a0174",
+      "hnId": "51097445",
+      "externalUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "rawTitle": "Removing a fraud prevention test from Claude",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51097445",
+      "publishedAt": "2026-12-29T01:18:53Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（883 赞，628 条评论）。"
+    },
     {
       "id": "techcrunch-ai-a5afb46d36",
       "rawTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -25,26 +261,6 @@
       "rawBody": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
     },
     {
-      "id": "yt-1879a1f621",
-      "rawTitle": "A Little AI News, a Lot of Vibe Coding",
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matt Wolfe",
-      "sourceType": "youtube",
-      "channelId": "UChpleBmo18P08aKCIgti38g",
-      "channelLang": "global",
-      "thumbnail": "https://i3.ytimg.com/vi/bEwEaXOyqTw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=bEwEaXOyqTw",
-      "publishedAt": "2026-12-28T21:29:54.000Z",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matt Wolfe"
-      ],
-      "rawBody": "A Little AI News, a Lot of Vibe Coding"
-    },
-    {
       "id": "techcrunch-ai-89a3a6fec9",
       "rawTitle": "Can a word-guessing game keep AI under control?",
       "category": "industry",
@@ -58,6 +274,24 @@
         "TechCrunch AI"
       ],
       "rawBody": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
+      "id": "hn-f5ef877b18",
+      "hnId": "51093851",
+      "externalUrl": "https://github.com/LayoutXML/Umber-Finch-check",
+      "rawTitle": "Check if Claude Desktop's hidden device check ran on your computer",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51093851",
+      "publishedAt": "2026-12-28T20:36:56Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（1039 赞，348 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -165,6 +399,21 @@
       "rawBody": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a … Read the full story at The Verge."
     },
     {
+      "id": "producthunt-ai-c48ff81a2d",
+      "rawTitle": "Ask by AllthingsPM",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+      "publishedAt": "2026-12-28T14:32:47.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Ask a product question, see who said it and where </p> <p> <a href=\"https://www.producthunt.com/products/all-things-pm-ai-pm-course?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1387638?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "theverge-ai-a996544897",
       "rawTitle": "I’m ready to hand my inbox over to AI",
       "category": "industry",
@@ -223,6 +472,21 @@
         "爱范儿 AI"
       ],
       "rawBody": "从昨晚到现在，AI 圈已经「瘫坐」一整天了。 OpenAI 突袭发布 GPT-Ada， Claude Opus 5.6 和 Sonnet 5.6 双王炸登场，中间还夹着李飞飞的新世界模型。熬夜的人还没缓过来，Kimi 又端上来一个 K3.2 Flash，AI 圈没到 2027 就开启了 10 倍速。 其中引发 Amazing 最多的，莫过于 Opus 5.6 ，此前的史上最牛 PPT 已经让人垂涎了。 Anthropic 员工晒出了Opus 4.5 和 5.6 鹈鹕骑自行车的片段，这居然都是在 2026 年发布的模型。相当于从石器时代跨越到工业文明，却只用了一年。 不知道在 2026 年底发布的 Opus 5.6，明年这个时候是不是又会被碾成渣。 APPSO 也彻底没法「睡大觉」了，狠狠蹬了一天 Opus 5.6，带大家全面实测这个年度最强模型（也许还有高手）。 让 Opus 5.6 拍一条 AI 味最浓的视频 今天全网都在比谁的画面更惊艳，但看多了也有点麻木了。平时最招人烦的不就是那股 AI 味吗，APPSO 干脆让 Opus 5.6 拍一支《全网最有 AI 味的视频》。 https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-video-01.mp4 先叠个甲，霓虹招牌上的乱码、六根手指、越数越多的凳子腿，第一眼都像 bug，其实全是 Opus 5.6 故意的，这就是它理解的 AI 味。 我们只要求开头像真的企业宣传片，后面 AI 味越来越浓，浓到做视频的 AI 自己都受不了。画面、配乐和音效，全是 Opus 5.6 写代码写出来的。 结果它挑了一把十二块钱的红色塑料凳，一本正经地拍起了集团宣传片。 再往后，旁白刚说完「未来，触手可及」，人的手指就真的长成了触手。 最后客户回，「谢谢你，稳稳接住了我」。这味儿太冲了，AI 沉默了一下，反问「你是真人吗？」对方说，「这是一个非常好的问题」。 合着闹了半天，折腾它改稿的这位客户，多半自己就是个 AI。别说，这现在真成为现实了，牛马懂的。 塑料凳和这个客户这些细节，提示词里都没提，是 Opus 5.6 自己编的。我们也把同一个提示词，丢给了上一代的 Opus 5.5。 https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-video-02.mp4 5.5 也想到了甲方改稿。片子里的 AI 好不容易把发光的地球和粒子都删干净了，甲方又全给要了回来。 5.5 这支的最后，还打出了一行大字，「本片 AI 味 100% 由人类提供」。 两支短片都有点无厘头的喜感，不过5.6 的画面和节奏确实更好一些。 再来个正常点的，让 Opus 5.6 瞎编一家科技公司，拍支宣传片，看看还有没有 AI 味。 https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-video-03.mp4 它虚构了一家用沙子储热的公司，叫「渡昼」，把白天用不完的电存到晚上用。里面有不少巧思的镜头，比如窗户上的太阳简笔画过渡到日出，还设计了跟公司理念和名字十分契合的日月 logo 3D 能力到底有多离谱 Opus 5.6 这次提升最大的还是 3D 能力，官方那段段从红杉林一路钻到原子"
+    },
+    {
+      "id": "producthunt-ai-cf29b7e470",
+      "rawTitle": "ClipStyles",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/clipstyles",
+      "publishedAt": "2026-12-28T11:22:24.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> The video editor for Claude that makes finished reels </p> <p> <a href=\"https://www.producthunt.com/products/clipstyles?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1387313?app_id=339\">Link</a> </p>"
     },
     {
       "id": "ifanr-cn-6c3e24fa11",
@@ -345,7 +609,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（2899 赞，759 条评论）。"
+      "rawBody": "Hacker News 热议帖（3031 赞，801 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -376,24 +640,6 @@
         "TechCrunch AI"
       ],
       "rawBody": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
-    },
-    {
-      "id": "gh-c6cf066bb8",
-      "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 174,832)",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "GitHub Trending",
-      "sourceType": "community",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "publishedAt": "2026-12-27T22:07:15Z",
-      "heatScore": 95,
-      "tags": [
-        "GitHub开源",
-        "ai-skills",
-        "antigravity"
-      ],
-      "rawBody": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     },
     {
       "id": "techcrunch-ai-8e170930ce",
@@ -511,7 +757,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（148 赞，81 条评论）。"
+      "rawBody": "Hacker News 热议帖（150 赞，82 条评论）。"
     },
     {
       "id": "qbitai-cn-026135c386",
@@ -589,7 +835,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（136 赞，76 条评论）。"
+      "rawBody": "Hacker News 热议帖（137 赞，76 条评论）。"
     },
     {
       "id": "yt-e54849afda",
@@ -815,7 +1061,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（218 赞，234 条评论）。"
+      "rawBody": "Hacker News 热议帖（219 赞，235 条评论）。"
     },
     {
       "id": "qbitai-cn-229848f666",
@@ -2022,7 +2268,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1650 赞，748 条评论）。"
+      "rawBody": "Hacker News 热议帖（1651 赞，750 条评论）。"
     },
     {
       "id": "ifanr-cn-78564177d7",
@@ -2143,6 +2389,21 @@
         "OpenAI 官方"
       ],
       "rawBody": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+    },
+    {
+      "id": "producthunt-ai-a7334e18c2",
+      "rawTitle": "MiniArtisan",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/miniartisan",
+      "publishedAt": "2026-12-22T22:26:36.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Design laser cut book nooks & wooden models </p> <p> <a href=\"https://www.producthunt.com/products/miniartisan?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1377600?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-6d52217339",
@@ -2404,6 +2665,21 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Live AI tutors who talk, sketch & teach from your textbooks </p> <p> <a href=\"https://www.producthunt.com/products/yolearn-voice-tutor?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1368467?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-001b6246b9",
+      "rawTitle": "Mito Upload Your Existing Labs",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/mito-health",
+      "publishedAt": "2026-12-18T00:33:55.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Upload your last labs, get a cheaper retest plan </p> <p> <a href=\"https://www.producthunt.com/products/mito-health?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1368437?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-1ebc4c0d45",
