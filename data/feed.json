@@ -1,14 +1,74 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29T22:56:09.637Z",
+    "lastUpdated": "2026-12-30T04:01:29.833Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 210,
+    "pendingCount": 217,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "simon-willison-1651f3127d",
+      "rawTitle": "Jarvis",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "rawBody": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/3d-printing\">3d-printing</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>"
+    },
+    {
+      "id": "ifanr-cn-091be51936",
+      "rawTitle": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T01:04:43.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "圣诞节期间，有黑客给自己准备了一份来自谷歌的「圣诞礼物」——两款 Gemini 模型的代码。 谷歌昨晚发布公告，证实其托管 Gemini 模型的一个独立云端测试环境遭到入侵，涉及 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已经公开发布的 AI 模型。 攻击发生在当地时间 12 月 24 日和 25 日，黑客利用与谷歌员工身份凭证有关的安全漏洞，取得了上述两款模型相关版本的代码副本。 图｜官方博客 https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ 谷歌表示，安全团队已阻止黑客继续访问该测试环境，暂未发现模型遭到篡改、内部人员参与或客户数据、用户数据及训练数据遭到未经授权访问的迹象。 包括尚未发布的下一代 AI 模型在内，谷歌的其他模型均未发现遭到入侵的迹象。目前，谷歌旗下产品和业务正常运行，美国相关机构已介入调查。 同一天，谷歌母公司 Alphabet 向美国证券交易委员会（SEC）提交了 Form 8-K 文件，将此次入侵列为重大网络安全事件。 不过，谷歌的公告留下了一个关键问题，黑客究竟偷走了什么代码？ 网络安全公司 iCOUNTER 负责人、前 Mandiant 总裁 John Watters 在接受采访时表示，如果失窃的只是与基础设施和模型运行方式有关的代码，潜在损失相对有限。但如果黑客拿到了模型权重，事情的严重程度就完全不同了。 模型权重是一系列决定 AI 如何处理信息和生成回答的数值参数，也是 AI 公司投入大量算力、数据和资金换来的核心资产之一。 普通开发者通过 API 调用 Gemini，需要遵守谷歌制定的使用规则，并支付相应的费用。而获得完整模型权重的第三方，在具备必要运行条件的情况下，可以脱离谷歌的服务独立部署模型，甚至尝试移除原有的安全限制。 尤其值得关注的是，此次失窃代码涉及的 Gemini 4 Carbon，是谷歌今年 10 月 28 日发布的旗舰模型，主打复杂编程、科学推理和网络安全能力。 考虑到 Carbon 强大的网络安全能力，谷歌最初仅向部分网络安全防御人员开放该模型，直到 11 月 10 日，才进一步向开发者、企业和消费者开放。 在 Reddit 的网络安全社区，有网友留意到，谷歌详细交代了用户数据、训练数据以及其他模型的安全情况，却没有说明失窃代码是否包含模型权重。 其实，早在两年多前，就有人警告过 AI 实验室面临的技术失窃风险。 2024 年 6 月，前 OpenAI 研究员、被冠以 AI 股神称号的 Leopold Aschenbrenner 在长篇报告《Situational Awareness》中，专门用一个章节讨论了 AI 实验室的安全问题。 他指出，AI 行业有一个相当特殊的地方，一家公司耗费巨资、集结大量顶尖人才训练出来的模型，最终可以保存为服务器上的一份数字文件。 随着模型能力不断提升，窃取模型权重的价值也会越来越高。与此同时，算法机密同样值得保护，因为窃取关键算法成果，也有可能帮助竞争对手降低研发成本，缩小技术差距。 两年多过去，曾经令这位前 OpenAI 研究员担忧的技术失窃风险，已经成为"
+    },
+    {
+      "id": "techcrunch-ai-fe00794231",
+      "rawTitle": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "id": "techcrunch-ai-64ebc72ed8",
+      "rawTitle": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
     {
       "id": "theverge-ai-f8c877cc7f",
       "rawTitle": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -22,7 +82,7 @@
       "tags": [
         "The Verge AI"
       ],
-      "rawBody": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports the New York Times . In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that \"Everyone will have powerful t … Read the full story at The Verge."
+      "rawBody": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that \"everyone will have powerful … Read the full story at The Verge."
     },
     {
       "id": "techcrunch-ai-9228559bb9",
@@ -247,7 +307,22 @@
       "tags": [
         "少数派 AI工具"
       ],
-      "rawBody": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>"
+      "rawBody": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>"
+    },
+    {
+      "id": "ifanr-cn-d9ad957c6f",
+      "rawTitle": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-29T07:00:11.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "现在没有玩不了的游戏，只有还没出来的游戏。 放完一段《黑神话：悟空》《赛博朋克 2077》等游戏的集锦，摩尔线程创始人张建中给自家新显卡下了这么个结论。 紧接着，他又补了一句。 当然，大模型更重要。 这句轻描淡写的话，贯穿了今天两个多小时的发布会。 12 月 29 日上午，摩尔线程在 MUSA 开发者大会上发布了新一代旗舰 AI 芯片 MTT S6000。基于这颗芯片搭建的服务器，大模型训练性能达到了上一代的 5 倍，京东也计划在明年与摩尔线程共同建设十万卡级智算集群。 而对于等了四年的游戏玩家，摩尔线程这次也终于更新了自家的旗舰游戏显卡，显存容量是英伟达 RTX 5090 的三倍。 从一张显卡，到十万张显卡 旗舰 AI 算力卡：MTT S6000 相比去年发布的 MTT S5000，新一代旗舰芯片 S6000 的 AI 算力达到了上一代的 3 倍，显存容量和显存带宽分别提升至原来的 1.8 倍和 2.7 倍。 S6000 还有一项重要的升级，原生支持 FP4 低精度计算。 这也是英伟达在 Blackwell 架构上引入的一项技术。相比 FP8，FP4 可以将同等数量的模型权重所占用的存储空间压缩一半，并通过专门的硬件计算单元提高运算效率。 单颗芯片的性能提升，到了服务器上又进一步放大了。摩尔线程将 16 颗 S6000 装进了一台服务器里，做出了拥有 2.3TB 显存的 MTT SGX6000H。 按照官方公布的测试数据，这台服务器的大模型训练性能达到了上一代 SGX5000 的 5 倍。 在运行 DeepSeek-V4.1-Flash 时，生成 Token 的速度也比参与对比的海外旗舰服务器快了 10% 以上。 256 卡液冷超节点 C256、十万卡智算集群夸娥 3.0 摩尔线程这次还通过高速互联技术，将 256 颗 S6000 连接起来，组成了一个采用液冷散热的超节点 C256。 同样运行 DeepSeek-V4.1-Flash，按照摩尔线程公布的测试数据，C256 整柜生成 Token 的吞吐量，比搭载 72 颗 GPU 的海外旗舰超节点高出了 42%。 在 C256 的基础上，摩尔线程还推出了新一代夸娥 3.0 智算集群方案，最多可以扩展到十万张 GPU，支持十万亿参数规模的大模型训练。 就在 22 天前，摩尔线程才刚刚宣布，完成了一个基于上一代 S5000 的两万卡智算集群项目的全部 GPU 交付。 而十万卡级的智算集群，现在也已经有了意向客户。京东集团技术委员会主席曹鹏在今天的发布会上透露，京东目前正在测试新一代 S6000，并计划在明年与摩尔线程共同建设十万卡级智算集群。 AI 推理专用算力卡：MTT T1000 除了兼顾训练和推理的 S6000，摩尔线程这次还专门为推理设计了一款 GPU，MTT T1000。 一家 AI 公司可以花上几个月的时间训练出一个大模型，但在接下来的几年里，每当用户问一个问题、生成一段视频，或者让 AI 帮忙写几行代码，它都得继续掏钱。 尤其是今年越来越流行的 AI 智能体，完成一次任务可能就要消耗数十万甚至上百万个 Token。如何降低推理成本，也成了今年 AI 芯片厂商竞争的重点。 而对于靠卖 Token 赚钱的 AI 公司来说，光是每百万个 Token 的成本降个几毛钱，一年下来就能省下一大笔开支。 "
     },
     {
       "id": "qbitai-cn-f221a9abf2",
@@ -312,7 +387,7 @@
     {
       "id": "gh-c6cf066bb8",
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 175,750)",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 175,920)",
       "category": "new-tool",
       "region": "global",
       "sourceName": "GitHub Trending",
@@ -423,7 +498,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1083 赞，754 条评论）。"
+      "rawBody": "Hacker News 热议帖（1090 赞，763 条评论）。"
     },
     {
       "id": "techcrunch-ai-a5afb46d36",
@@ -471,7 +546,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1125 赞，382 条评论）。"
+      "rawBody": "Hacker News 热议帖（1132 赞，384 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -804,7 +879,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（3065 赞，807 条评论）。"
+      "rawBody": "Hacker News 热议帖（3073 赞，810 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -985,6 +1060,21 @@
       "rawBody": "神经网络只是通向AGI的「脚手架」吗？"
     },
     {
+      "id": "producthunt-ai-959a0b5904",
+      "rawTitle": "Invofox Field Provenance",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/invofox",
+      "publishedAt": "2026-12-27T02:49:05.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> See where every extracted value came from </p> <p> <a href=\"https://www.producthunt.com/products/invofox?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1384725?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "qbitai-cn-0c47152d6c",
       "rawTitle": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
       "category": "industry",
@@ -1101,6 +1191,24 @@
         "TechCrunch AI"
       ],
       "rawBody": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
+    {
+      "id": "hn-0de3337f48",
+      "hnId": "51063238",
+      "externalUrl": "",
+      "rawTitle": "Ask HN: What is with the whole stop reading code posts?",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "publishedAt": "2026-12-26T16:42:17Z",
+      "heatScore": 94,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（361 赞，335 条评论）。"
     },
     {
       "id": "yt-00a7e87f09",
@@ -2099,7 +2207,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（577 赞，234 条评论）。"
+      "rawBody": "Hacker News 热议帖（578 赞，234 条评论）。"
     },
     {
       "id": "techcrunch-ai-cd2da7871e",
