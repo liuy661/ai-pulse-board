@@ -1,14 +1,102 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T13:21:20.724Z",
+    "lastUpdated": "2026-12-30T23:46:48.052Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 228,
+    "pendingCount": 237,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "yt-8a6d15508b",
+      "rawTitle": "AI News + Vibe Coding Games With Chat",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/gUOe-SmydV8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gUOe-SmydV8",
+      "publishedAt": "2026-12-30T23:00:54.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "AI News + Vibe Coding Games With Chat"
+    },
+    {
+      "id": "yt-8863cb11f4",
+      "rawTitle": "I Built A Virtual World to Learn A Language",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i2.ytimg.com/vi/5Tkm88jI2ZY/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/5Tkm88jI2ZY",
+      "publishedAt": "2026-12-30T22:03:54.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "I built a virtual restaurant in Mexico to practice speaking Spanish, and the entire experience is powered by @OpenAI new voice model, GPT-Live 1.2. It can now see you or your screen, better understand you in noisy environments, and even give you extra time to think before responding. With 10 new voices to choose from, developers can now build more natural, real-time voice AI experiences through OpenAI's API. 🔗 Head to the link in the pinned comment to check out GPT-Live 1.2! Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.eflow https://www.twitch.tv/mreflow https://www.linkedin.com/in/matt-wolfe-30841712/ https://www.facebook.com/mattrwolfe https://www.tiktok.com/@mattrwolfe https://www.threads.net/@mr.eflow Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence"
+    },
+    {
+      "id": "hn-8dfc92b2d5",
+      "hnId": "51120884",
+      "externalUrl": "https://www.jonathanlhuang.com/llms/",
+      "rawTitle": "How LLMs work, an intuitive and visual guide",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51120884",
+      "publishedAt": "2026-12-30T16:38:29Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（643 赞，134 条评论）。"
+    },
+    {
+      "id": "techcrunch-ai-d790ec403d",
+      "rawTitle": "How to get the AI pop-ups in your Google Docs to go away",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+    },
+    {
+      "id": "theverge-ai-cbb9f8e25f",
+      "rawTitle": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would … Read the full story at The Verge."
+    },
     {
       "id": "theverge-ai-14b2d58091",
       "rawTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -113,6 +201,24 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Let your AI agent reboot one USB device at a time </p> <p> <a href=\"https://www.producthunt.com/products/ai-usb-hub?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1391005?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "hn-8782dc79c6",
+      "hnId": "51114459",
+      "externalUrl": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "rawTitle": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51114459",
+      "publishedAt": "2026-12-30T04:39:27Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（1352 赞，575 条评论）。"
     },
     {
       "id": "producthunt-ai-daff264019",
@@ -273,6 +379,21 @@
         "Matthew Berman"
       ],
       "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "producthunt-ai-aeadbd465e",
+      "rawTitle": "Left on README",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/left-on-readme",
+      "publishedAt": "2026-12-29T16:17:36.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> See how you treat your coding agents, and what they cost </p> <p> <a href=\"https://www.producthunt.com/products/left-on-readme?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1389964?app_id=339\">Link</a> </p>"
     },
     {
       "id": "yt-ab6dbadc51",
@@ -463,6 +584,21 @@
       "rawBody": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>"
     },
     {
+      "id": "producthunt-ai-01d212683d",
+      "rawTitle": "GitHub Copilot Automations for JetBrains",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "publishedAt": "2026-12-29T07:13:40.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Schedule recurring AI coding tasks in JetBrains IDEs </p> <p> <a href=\"https://www.producthunt.com/products/github-copilot?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1388999?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "ifanr-cn-d9ad957c6f",
       "rawTitle": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
       "category": "industry",
@@ -540,7 +676,7 @@
     {
       "id": "gh-c6cf066bb8",
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 176,291)",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 176,615)",
       "category": "new-tool",
       "region": "global",
       "sourceName": "GitHub Trending",
@@ -651,7 +787,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1099 赞，770 条评论）。"
+      "rawBody": "Hacker News 热议帖（1123 赞，781 条评论）。"
     },
     {
       "id": "techcrunch-ai-a5afb46d36",
@@ -699,7 +835,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1142 赞，388 条评论）。"
+      "rawBody": "Hacker News 热议帖（1150 赞，394 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -835,6 +971,21 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Ask a product question, see who said it and where </p> <p> <a href=\"https://www.producthunt.com/products/all-things-pm-ai-pm-course?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1387638?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-f9404fa179",
+      "rawTitle": "Tencent Hy Hypa",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "publishedAt": "2026-12-28T13:25:05.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Coding-agent harnesses, adapted to control robots </p> <p> <a href=\"https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1387527?app_id=339\">Link</a> </p>"
     },
     {
       "id": "theverge-ai-a996544897",
@@ -1032,7 +1183,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（3079 赞，810 条评论）。"
+      "rawBody": "Hacker News 热议帖（3087 赞，813 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -2127,7 +2278,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1287 赞，760 条评论）。"
+      "rawBody": "Hacker News 热议帖（1288 赞，760 条评论）。"
     },
     {
       "id": "ifanr-cn-d625371004",
@@ -2250,19 +2401,22 @@
       "rawBody": "按照往年的经验，每到 12 月下旬，随着硅谷的科技公司陆续进入圣诞假期，科技行业也会迎来一年中难得的清闲时光。 今年显然是个例外。 12 月 21 日，圣诞节前四天，OpenAI 公布下一代旗舰模型 GPT-Ada，Anthropic 同日发布 Claude Opus 5.6 和 Sonnet 5.6，Kimi 与 Meta 也在这一天推出了新品。 再往前推十来天，OpenAI 刚发完 GPT-6.3 Astra，快手和字节跳动先后更新了视频模型可灵 4.5 与 Seedance 2.6，字节还拿出了第一代世界模型 Seed-World 1.0。 图｜OpenAI，GPT‑6.3 Astra 发布图 翻了翻今年年初的新闻，发现一个颇有意思的巧合。 2 月 5 日，离农历春节不到两周，OpenAI 和 Anthropic 同样选在同一天，分别发布了 GPT-5.3-Codex 和 Claude Opus 4.6。 那时候，两家公司都还在花大篇幅证明，自己的模型有多擅长写代码。 图｜OpenAI，GPT‑5.3‑Codex 发布图 从春节前夕到圣诞前夕，十个多月里，这场竞争几乎没有停歇过。 尤其是过去两周，几款新模型展现出的能力跨度，足以让不少人重新校准对 2027 年的预期。 但模型一路向前，行业对 AI 的期待却调转了方向。2026 年初，AI 圈最让人兴奋的词是 OPC，一人公司；到了年底，最流行的理论之一，变成了「睡大觉」。 年初的时候，AI 每往前走一步，人们就觉得自己能多做些；现在它进步得越快，大家反倒越有理由把手头的事先放一放。 这一年，AI 大模型到底改变了什么？ 从能 Coding，到 Coding 一切 今年 2 月，Anthropic 做过一项实验：让 16 个搭载 Claude Opus 4.6 的 Agent 协同工作，从零编写一个 C 语言编译器。 耗时两周、花费近 2 万美元，产出 10 万行代码，最终成功编译了 Linux 内核。在当时，这被视为 AI 软件工程能力的一次标志性突破。 图｜Anthropic，16 个 Claude Agent 协作编写 C 编译器的实验配图 十个月后，OpenAI 给 GPT-Ada 布置了一道同样和 Linux 有关的考题——从零设计一颗能运行 Linux 的 CPU。 除了芯片面积、指令集兼容等基本约束，具体的微架构全部交由模型决定。 最终，这颗由 GPT-Ada 设计的 64 位 RISC-V 处理器核心，已经在模拟器里启动了 Linux，并通过了内存测试。 图｜OpenAI，GPT‑Ada 设计的 RISC‑V 核心及其模拟启动演示 如果说编译器、芯片设计多少还有些专业门槛，那么另一项贯穿全年的大模型测试，就直观得多—— 「鹈鹕骑单车」。 这是程序员 Simon Willison 在 2024 年提出的一道趣味测试： 现实世界里很难见到一只骑自行车的鹈鹕，互联网上也很难找到现成的 SVG 代码供模型学习，想把这幅画画对，很考验模型的空间理解与构图能力。 图｜AI 早期的作画效果，来自 2024 年 10 月的首批测试（Claude 3.5 Sonnet） 到今年 2 月，Gemini 3.1 Pro 花了五分多钟，画出一只戴着棒球帽、系着围巾的鹈鹕。Simon 特别满意它的两条腿终"
     },
     {
-      "id": "producthunt-ai-f9404fa179",
-      "rawTitle": "Hy4.1-flash",
-      "category": "new-tool",
+      "id": "hn-fed22f07e5",
+      "hnId": "51033607",
+      "externalUrl": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "rawTitle": "Did OpenAI just ban Codex from composing music through code?",
+      "category": "community",
       "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b",
-      "publishedAt": "2026-12-24T05:17:01.000Z",
-      "heatScore": 78,
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51033607",
+      "publishedAt": "2026-12-24T05:23:39Z",
+      "heatScore": 83,
       "tags": [
-        "Product Hunt AI"
+        "Hacker News",
+        "社区口碑"
       ],
-      "rawBody": "<p> Tencent's cost-efficient 220B model, 1M context, with vision </p> <p> <a href=\"https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1380003?app_id=339\">Link</a> </p>"
+      "rawBody": "Hacker News 热议帖（201 赞，78 条评论）。"
     },
     {
       "id": "ifanr-cn-7104ca02e1",
