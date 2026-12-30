@@ -1,14 +1,134 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T04:01:29.833Z",
+    "lastUpdated": "2026-12-30T13:21:20.724Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 217,
+    "pendingCount": 228,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "theverge-ai-14b2d58091",
+      "rawTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing . … Read the full story at The Verge."
+    },
+    {
+      "id": "theverge-ai-8914a7e818",
+      "rawTitle": "The year AI hacked it all",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web browser,\" only to see it fall into the hands of unauthorized users, then - a couple of months later - get briefly pulled offline due to national security concerns. Immediately after, … Read the full story at The Verge."
+    },
+    {
+      "id": "theverge-ai-b038338197",
+      "rawTitle": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year , which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to \"enhance its performance,\" it makes no mention in its email as to why Cam … Read the full story at The Verge."
+    },
+    {
+      "id": "qbitai-cn-f894c1a364",
+      "rawTitle": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "publishedAt": "2026-12-30T10:13:28.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式"
+    },
+    {
+      "id": "ifanr-cn-c7f56e7ef9",
+      "rawTitle": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-30T09:41:53.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "如果把 OpenAI 最新发布的 Skydive 和 GPT-Live-1.2 合在一起，再装进一部手机里，会是什么体验？ 我们可以像给朋友打视频电话一样，随时和 AI 分享眼前看到的东西。聊到感兴趣的话题，顺口让它查查资料，做个网页，甚至安排几个不同的 Agent 分头干活。 面壁智能刚刚开源发布的 MiniCPM-o 5.5 ，就朝着这个方向迈出了一大步。 图｜视频来自 SGLang-Omni 在面壁智能的技术博客里提到， 这是全球首个原生全双工全模态智能体模型，在上一代「边看、边听、边说」的基础上，又学会了「边想、边干」。 更有意思的是，这样一个总参数规模为 35B、激活参数仅为 3B 的模型，已经可以在一台 iPad 上实现本地全双工全模态实时交互了。 最近这段时间，AI 厂商几乎都在卷「实时交互」，为了做到像真人一样打实时视频电话，光是最近这一个季度全球就发布了二十多个实时语音模型，包括最新的 GPT-Live-1.2。 从戴在头上的眼镜、放在桌面上的陪伴设备，到汽车里的智能助手，以及能够与人进行自然交流的机器人，现在都有机会本地部署这款模型。 而一个能边看、边听、边说，还能边想、边干的端侧模型，究竟能给我们带来哪些新的玩法？ 交给 AI 一个任务，让它自己盯着 全双工交互的一项重要能力，就是 AI 在生成语音的过程中，依然能够感知最新的声音和画面，随时调整自己的回答。 到了 MiniCPM-o 5.5，面壁进一步将思考和工具调用融入了这个持续不断的交互过程。我们甚至可以提前给 AI 交代一项任务，让它自己观察环境中的变化，判断什么时候需要介入。 比如，让 AI 当我们的健身教练。我们打开摄像头，让 MiniCPM-o 5.5 看着我们做俯卧撑，帮忙纠正动作，并记录完成的次数。 从识别身体姿态，到判断一个动作是否完整，再到纠错和计数，AI 需要理解连续画面之间的关系，并在运动过程中持续维护任务状态。 而对于很多智能硬件来说，我们有时候甚至不希望 AI 开口，只需要它持续关注某些特定的变化。 为此，我们搭建了一个 3D 行李转盘，传送带上不断经过各种颜色、贴着不同图案的行李箱。我们告诉 MiniCPM-o 5.5：「帮我盯着这个行李转盘，当你看到贴着橘猫的黑色行李箱时，就喊一声。」 而如果要把这套功能装进我们的随身设备，眼镜就可以负责取景，端侧的 MiniCPM-o 5.5 边看边执行，并同步把这些信息到我们的其他智能设备，像是手表只管在腕上轻轻震一下，我们就知道行李来了。 我们还可以进一步将这种对静态物体特征的判断，扩展到更加复杂的动态行为识别。 找来卓别林 1914 年出演的默片《威尼斯儿童赛车》，这次我们让 AI 帮忙盯着卓别林，等他站起来、手里还拿着拐杖的时候，再叫我们一声。 这需要模型在连续的视频流中，理解人物的身份、姿态、动作，以及人物和物品之间的关系，还要将这些信息与我们之前交代的语音指令对应起来。 面壁智能这次推出的 DuFlex 交互定制机制，也为开发者提供了高度灵活的感知、表达和行动逻辑。 比如 智能门铃需要关注的可能是快递员放下包裹的瞬间，AI 眼镜需要关注的可能是路上某个我们感兴趣的事物，桌面陪伴设备则可以在察觉到我们需要帮助的时候再开口 。 MiniCPM-o 5.5 原生的工具调用能力，也让开发者可以将这些被 AI"
+    },
+    {
+      "id": "qbitai-cn-d0ce51669e",
+      "rawTitle": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "publishedAt": "2026-12-30T07:52:09.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型"
+    },
+    {
+      "id": "producthunt-ai-495070aac2",
+      "rawTitle": "AI USB Hub",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "publishedAt": "2026-12-30T05:44:16.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Let your AI agent reboot one USB device at a time </p> <p> <a href=\"https://www.producthunt.com/products/ai-usb-hub?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1391005?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-daff264019",
+      "rawTitle": "CPM-o Desktop",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "publishedAt": "2026-12-30T02:56:05.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Talk to your AI agent while it works </p> <p> <a href=\"https://www.producthunt.com/products/minicpm-4-0?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1390787?app_id=339\">Link</a> </p>"
+    },
     {
       "id": "simon-willison-1651f3127d",
       "rawTitle": "Jarvis",
@@ -83,6 +203,21 @@
         "The Verge AI"
       ],
       "rawBody": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that \"everyone will have powerful … Read the full story at The Verge."
+    },
+    {
+      "id": "producthunt-ai-67ffa94bb6",
+      "rawTitle": "Tesser",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "publishedAt": "2026-12-29T21:38:16.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> A cloud machine for every coding agent and worktree </p> <p> <a href=\"https://www.producthunt.com/products/tesser-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1390446?app_id=339\">Link</a> </p>"
     },
     {
       "id": "techcrunch-ai-9228559bb9",
@@ -218,6 +353,24 @@
         "Google AI 官方"
       ],
       "rawBody": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
+    },
+    {
+      "id": "hn-6628c06d33",
+      "hnId": "51104148",
+      "externalUrl": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "rawTitle": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51104148",
+      "publishedAt": "2026-12-29T14:26:54Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（970 赞，427 条评论）。"
     },
     {
       "id": "theverge-ai-91e4d69ff7",
@@ -387,7 +540,7 @@
     {
       "id": "gh-c6cf066bb8",
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 175,920)",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 176,291)",
       "category": "new-tool",
       "region": "global",
       "sourceName": "GitHub Trending",
@@ -498,7 +651,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1090 赞，763 条评论）。"
+      "rawBody": "Hacker News 热议帖（1099 赞，770 条评论）。"
     },
     {
       "id": "techcrunch-ai-a5afb46d36",
@@ -546,7 +699,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1132 赞，384 条评论）。"
+      "rawBody": "Hacker News 热议帖（1142 赞，388 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -879,7 +1032,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（3073 赞，810 条评论）。"
+      "rawBody": "Hacker News 热议帖（3079 赞，810 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -1027,7 +1180,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（151 赞，82 条评论）。"
+      "rawBody": "Hacker News 热议帖（151 赞，83 条评论）。"
     },
     {
       "id": "qbitai-cn-026135c386",
@@ -1565,7 +1718,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（347 赞，233 条评论）。"
+      "rawBody": "Hacker News 热议帖（352 赞，249 条评论）。"
     },
     {
       "id": "producthunt-ai-bafa0df746",
@@ -1641,6 +1794,21 @@
         "量子位"
       ],
       "rawBody": "Adam之父也差点丢饭碗"
+    },
+    {
+      "id": "producthunt-ai-31cc846412",
+      "rawTitle": "Anvil",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/anvil-9",
+      "publishedAt": "2026-12-25T06:34:55.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Train open models with Claude Code, Codex, or any agent </p> <p> <a href=\"https://www.producthunt.com/products/anvil-9?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1381815?app_id=339\">Link</a> </p>"
     },
     {
       "id": "ifanr-cn-97d4508676",
