@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-31T13:38:21.593Z",
+    "lastUpdated": "2026-12-31T22:56:15.226Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
@@ -9,6 +9,92 @@
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "techcrunch-ai-a1e8725328",
+      "rawTitle": "AI is coming up with math that even experts find strange",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
+    {
+      "id": "techcrunch-ai-787488f77b",
+      "rawTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    },
+    {
+      "id": "hn-d565cd6c1e",
+      "hnId": "51133791",
+      "externalUrl": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "rawTitle": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51133791",
+      "publishedAt": "2026-12-31T15:09:24Z",
+      "heatScore": 86,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（244 赞，244 条评论）。"
+    },
+    {
+      "id": "hn-85263c852a",
+      "hnId": "51133672",
+      "externalUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "rawTitle": "ChatGPT Desktop uploads local code with training and analytics off",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51133672",
+      "publishedAt": "2026-12-31T15:01:25Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（1232 赞，433 条评论）。"
+    },
+    {
+      "id": "yt-5dcc866963",
+      "rawTitle": "My Biggest 2027 AI Prediction",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i3.ytimg.com/vi/rv4Y7M4uGGs/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/rv4Y7M4uGGs",
+      "publishedAt": "2026-12-31T15:00:08.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.eflow https://www.twitch.tv/mreflow https://www.linkedin.com/in/matt-wolfe-30841712/ https://www.facebook.com/mattrwolfe https://www.tiktok.com/@mattrwolfe https://www.threads.net/@mr.eflow Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence"
+    },
     {
       "id": "theverge-ai-c6effd7a31",
       "rawTitle": "2026’s biggest power play",
@@ -71,7 +157,7 @@
     },
     {
       "id": "yt-fb4008f948",
-      "rawTitle": "What Is Claude AI Doing On Your Computer?",
+      "rawTitle": "What Anthropic Just Slipped Onto Your Computer",
       "category": "youtube",
       "region": "global",
       "sourceName": "Two Minute Papers",
@@ -88,6 +174,24 @@
         "Two Minute Papers"
       ],
       "rawBody": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/field-reference.md https://thereallo.dev/blog/claude-code-prompt-steganography https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366 https://www.anthropic.com/company 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+    },
+    {
+      "id": "hn-d476e517de",
+      "hnId": "51130170",
+      "externalUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "rawTitle": "Claude Sift Beacon Evidence",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51130170",
+      "publishedAt": "2026-12-31T08:50:46Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（1334 赞，2 条评论）。"
     },
     {
       "id": "ifanr-cn-987be7b797",
@@ -171,7 +275,7 @@
     },
     {
       "id": "yt-8863cb11f4",
-      "rawTitle": "I Built A Virtual World to Learn A Language",
+      "rawTitle": "How I Learned A New Language With AI",
       "category": "youtube",
       "region": "global",
       "sourceName": "Matt Wolfe",
@@ -205,7 +309,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（539 赞，428 条评论）。"
+      "rawBody": "Hacker News 热议帖（559 赞，441 条评论）。"
     },
     {
       "id": "producthunt-ai-37ab8436cd",
@@ -238,7 +342,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1077 赞，230 条评论）。"
+      "rawBody": "Hacker News 热议帖（1121 赞，236 条评论）。"
     },
     {
       "id": "techcrunch-ai-d790ec403d",
@@ -284,21 +388,6 @@
         "The Verge AI"
       ],
       "rawBody": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing . … Read the full story at The Verge."
-    },
-    {
-      "id": "producthunt-ai-118bc65dba",
-      "rawTitle": "Stem Fission by Meta",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/meta",
-      "publishedAt": "2026-12-30T12:14:35.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Split any song into vocals, drums, bass and the rest </p> <p> <a href=\"https://www.producthunt.com/products/meta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1391715?app_id=339\">Link</a> </p>"
     },
     {
       "id": "theverge-ai-8914a7e818",
@@ -406,7 +495,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1407 赞，603 条评论）。"
+      "rawBody": "Hacker News 热议帖（1423 赞，606 条评论）。"
     },
     {
       "id": "producthunt-ai-daff264019",
@@ -467,6 +556,21 @@
         "TechCrunch AI"
       ],
       "rawBody": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "id": "huggingface-blog-5ad9c8e16b",
+      "rawTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "Hugging Face",
+      "sourceType": "official",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Hugging Face"
+      ],
+      "rawBody": ""
     },
     {
       "id": "techcrunch-ai-64ebc72ed8",
@@ -727,6 +831,21 @@
       "rawBody": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it. \"I think voters gave Democrat … Read the full story at The Verge."
     },
     {
+      "id": "producthunt-ai-118bc65dba",
+      "rawTitle": "ActionMeshV2 by Meta",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/meta",
+      "publishedAt": "2026-12-29T12:12:23.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Turn a video into a moving 3D model </p> <p> <a href=\"https://www.producthunt.com/products/meta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1389507?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "hn-01e675b9dc",
       "hnId": "51102137",
       "externalUrl": "https://github.com/colombo-77/trapman",
@@ -742,7 +861,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（194 赞，54 条评论）。"
+      "rawBody": "Hacker News 热议帖（200 赞，60 条评论）。"
     },
     {
       "id": "theverge-ai-711573dcb6",
@@ -897,7 +1016,7 @@
     {
       "id": "gh-c6cf066bb8",
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 177,112)",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 177,327)",
       "category": "new-tool",
       "region": "global",
       "sourceName": "GitHub Trending",
@@ -1056,7 +1175,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1155 赞，395 条评论）。"
+      "rawBody": "Hacker News 热议帖（1156 赞，396 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -1404,7 +1523,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（3091 赞，813 条评论）。"
+      "rawBody": "Hacker News 热议帖（3093 赞，814 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -1751,7 +1870,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（361 赞，335 条评论）。"
+      "rawBody": "Hacker News 热议帖（362 赞，335 条评论）。"
     },
     {
       "id": "yt-00a7e87f09",
@@ -3930,170 +4049,6 @@
       ],
       "lastAttempt": 1798010276512,
       "rawBody": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks. Some of the use case examples Meta provided for Muse Network include partners and parents coordinating school pickups and adjusting travel plans around flight schedules, or planning birthday parties and vacations between close friends that take all the participan … Read the full story at The Verge."
-    },
-    {
-      "id": "hn-f17dfa6404",
-      "hnId": "51002896",
-      "externalUrl": "",
-      "rawTitle": "Ask HN: Where did you move to from Claude Code",
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "publishedAt": "2026-12-22T07:21:28Z",
-      "heatScore": 99,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1417 赞，564 条评论）。"
-    },
-    {
-      "id": "producthunt-ai-799d7395d3",
-      "rawTitle": "Claude Opus 5.6",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/claude",
-      "publishedAt": "2026-12-21T20:08:49.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "<p> Anthropic's new model for coding, design and 3D builds </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375417?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-00cbcabcc8",
-      "rawTitle": "T3 Air",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/t3-air",
-      "publishedAt": "2026-12-21T13:17:55.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "<p> Free cloud agents for T3 Code </p> <p> <a href=\"https://www.producthunt.com/products/t3-air?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374724?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-96e12507b7",
-      "rawTitle": "Flytrap",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/flytrap-2",
-      "publishedAt": "2026-12-21T11:48:01.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "<p> The open-source firewall for AI hacking agents </p> <p> <a href=\"https://www.producthunt.com/products/flytrap-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374553?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "openai-blog-1c9692f315",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "originalTitle": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsoug",
-      "articleZh": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nHow GPT‑6.3 Astra works across documents\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nTracking loan covenants and amendments with GPT‑6.3 Astra\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant h",
-      "keyPoints": [],
-      "category": "new-model",
-      "region": "global",
-      "sourceName": "OpenAI 官方",
-      "sourceType": "official",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "OpenAI 官方"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：OpenAI 官方"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      },
-      "rawTitle": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "lastAttempt": 1798010276512,
-      "rawBody": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nHow GPT‑6.3 Astra works across documents\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nTracking loan covenants and amendments with GPT‑6.3 Astra\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant h"
-    },
-    {
-      "id": "producthunt-ai-2e0eb3e623",
-      "title": "Year of Travel",
-      "originalTitle": "Year of Travel",
-      "summary": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-ato",
-      "articleZh": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372108?app_id=339\">Link</a> </p>",
-      "keyPoints": [],
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "channelId": "",
-      "channelLang": "",
-      "thumbnail": "",
-      "url": "https://www.producthunt.com/products/year-of-travel",
-      "publishedAt": "2026-12-20T02:30:17.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "feedback": {
-        "useCases": [
-          "详情见上方正文说明"
-        ],
-        "pros": [
-          "来源：Product Hunt AI"
-        ],
-        "cons": [
-          "等待 AI 深度口碑分析"
-        ]
-      },
-      "rawTitle": "Year of Travel",
-      "lastAttempt": 1798010276512,
-      "rawBody": "<p> Your year of travel, drawn on a globe </p> <p> <a href=\"https://www.producthunt.com/products/year-of-travel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372108?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "hn-3f686ec94b",
-      "hnId": "50957517",
-      "externalUrl": "https://dev.meta.ai/models/muse-glimmer",
-      "rawTitle": "Muse Glimmer 1.5",
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "url": "https://news.ycombinator.com/item?id=50957517",
-      "publishedAt": "2026-12-18T21:24:54Z",
-      "heatScore": 99,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（782 赞，246 条评论）。"
     }
   ],
   "items": [
