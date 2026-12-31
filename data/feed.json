@@ -1,14 +1,139 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-31T04:13:25.234Z",
+    "lastUpdated": "2026-12-31T13:38:21.593Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 239,
+    "pendingCount": 250,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "theverge-ai-c6effd7a31",
+      "rawTitle": "2026’s biggest power play",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. \"We're very nervous,\" one nearby resident told The Verge in February . \"We can't imagine the changes that are coming.\" They spoke too soon … Read the full story at The Verge."
+    },
+    {
+      "id": "ifanr-cn-e0545d62f5",
+      "rawTitle": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T11:20:30.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "广东省立中山图书馆里，保存着一批特殊的历史档案：解放前的旧报纸、民国期刊，以及古籍善本。 早在 1986 年，为了抢救这些日渐脆弱的文献，馆方采用「缩微摄影」技术——用专门的设备将纸质文献逐页缩小，用微缩胶片 (microform) 感光保存。 你可以理解为，用摄影胶片洗出照片是「放大」，而用微缩胶片保存文献则是「缩小」，而且方向是反过来的。 按馆方公布的数据，这批缩微文献累计超过 3500 种、225 万张胶片。后来即便馆方陆续将这些胶片数字化，让读者可以通过电脑检索、阅读这些历史资料，那些承载着数百万幅历史影像的胶片，依然没有「用后即弃」，而是妥善保存了下来。 图｜广东省立中山图书馆，缩微文献全文数据库首页 时间回到本月，柯达宣布重新启动微缩胶片的生产，首批八款产品预计从 2027 年起，通过英国档案技术公司 Genus 面向全球供应。 曾经，微缩胶片是被数字化浪潮步步逼退、几乎彻底边缘化的「老物件」；可在 AI 和云存储成了日常基础设施的今天，这项技术又被重新搬回了生产线。 图｜Genus，柯达 35 毫米缩微摄影负片的外包装 被数字化淘汰的老胶片 微缩胶片沿用的是和胶片摄影相同的光学原理，只是镜头对准的不再是人像和风景，而是书籍、报纸、合同和政府公文。 具体来说，专用摄影设备会将一整页纸质文件缩小几十倍，拍进一卷 16 毫米或 35 毫米的感光胶片里。 原本占满一整面书架的报纸和档案，最后只需要几个胶片盒就能装下。等到需要查阅时，只要把胶片放进专用阅读器，让光线穿过胶片、经镜头放大，就能重新看到原始文件。 图｜北京日报客户端 方非，国家图书馆工作人员正在拍摄文献。 这是一种在没有数字技术 (digital) ，或者数字技术尚未普及的时代，用「模拟」技术 (analog) 保存记录的方式。 澳大利亚国家电影与声音档案馆曾在保存规范中提到：「没有任何东西是被一劳永逸保存下来的，保存本身是一项持续进行的工作。」 一份数字档案能活多久，不只取决于它有没有被存下来，还取决于几十年后，是否还有对应的软件、硬件和技术人员能读懂它。 相比数字档案必须不断应对编码规范、文件格式、软件和硬件的迭代迁移，微缩胶片不需要依赖一整套持续演进的数字技术生态。只要片基保存完好，人们依然能靠简单的光学投影，辨认出上面记录的文字和图像。 按照柯达此次公布的产品资料，新一代微缩胶片采用明胶银盐感光乳剂和聚酯片基，在符合档案标准的冲洗和保存条件下，寿命可以达到 500 年。 柯达正是这项技术最早的商业推手。 早在 1928 年，它就推出 Recordak 系统，帮银行将海量支票拍进胶片，随后将其普及到政府与图书馆用于档案保存；二战期间，其推出的 V-Mail 更是靠微缩摄影，让一只邮袋装下了相当于 37 袋普通家书的分量，让千万封家书可以更方便的跨越重洋，从前线送到亲人的手里。 图｜左边为记录九封信的 1945 年 V-Mail 完整胶片，右边为其中一格的放大扫 大家都知道柯达是胶片成像巨头，但少有人知道它其实也是数字化成像技术的先驱。命运讽刺之处就在这里：柯达的各主要业务，是被自己掀起的数字化成像革命给「杀死」的…… 微缩胶片业务也不例外。随着互联网、OCR（光学字符识别）技术的进步，微缩胶片作为一种档案备份方式，在检索与流转效率上毫无还手之力。连美国国会图书馆这样的大户，也陆"
+    },
+    {
+      "id": "ifanr-cn-4a1a2af58f",
+      "rawTitle": "荷兰拒绝 AI 眼镜",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T11:10:08.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "2013 年 3 月，西雅图一家名叫 The 5 Point Cafe 的老牌酒吧，在 Facebook 上发表了一则措辞颇为粗暴的声明： 5 Point 是西雅图第一家提前禁止 Google Glass 的商家。对于任何违反规定的人，我们鼓励大家上去揍他一顿。 彼时，初代 Google Glass 甚至还没正式铺货。 图｜The 5 Point Cafe，2013 年在 Facebook 发布的禁戴 Google Glass 宣传图 酒吧老板后来在接受采访时解释，这则声明有一半是在开玩笑，另一半是认真的。毕竟，有些人来这里喝酒，就是不想让别人知道自己在这里。 紧接着，美国的电影院、赌场、脱衣舞俱乐部和餐厅陆续加入了抵制 Google Glass 的行列，戴着它走进公共空间的人，也很快喜提了一个外号，「Glassholes」，眼镜混蛋。 十三年后，同样的争议卷土重来。只不过这一次，试图将智能眼镜拒之门外的，换成了一个国家的法院。 2026 年 12 月 24 日，荷兰阿姆斯特丹地方法院针对隐私保护组织与消费者协会提起的两起诉讼，作出了临时裁决。 法院责令 Meta 立即停止在荷兰境内销售旗下多款智能眼镜，同时禁止其在缺乏合法依据的情况下，处理通过智能眼镜采集的、能够识别荷兰居民身份的音视频数据，包括将其用于训练 AI 模型。 图｜Meta，Ray-Ban Meta 智能眼镜的摄像头位于佩戴者右眼外侧 如果拒不执行，Meta 将从 2027 年 1 月 18 日起面临每日 10 万欧元、最高 1000 万欧元的罚款。 Meta 随即发表声明，认为法院错误评估了其产品及隐私保护机制，并表示将提起上诉。 尽管最终结果尚未尘埃落定，这已经是全球范围内针对消费级 AI 眼镜最严厉的司法干预之一。 AI 眼镜越来越像眼镜，麻烦也越来越多 事实上，早在法院作出裁决之前，Meta 的智能眼镜在荷兰就已经遭到了部分零售商的抵制。 今年 10 月，荷兰知名眼镜连锁零售商 Hans Anders 以持续发酵的社会争议为由，主动将 Ray-Ban Meta 从荷兰和比利时的线下门店及网上商城下架。 这时，距离阿姆斯特丹法院正式下达禁售令还有两个多月。 图｜Shutterstock，眼镜连锁品牌 Hans Anders 的一家门店 同月，挪威政府也宣布计划在部分公共场所临时禁用 AI 眼镜，并组建专家小组，研究针对这类产品的长期监管方案。 至于对电子设备管理向来严格的考场，智能眼镜早已成为重点防范对象。 今年高考前夕，教育部专门发出提醒，将智能眼镜与手机、智能手表等无线通信工具并列，严禁考生携带进入考场，多地考场随之在安检环节增加了对考生眼镜的查验。 到了 7 月，华南农业大学也发布通报，称学校已经发现并处理了多起学生违规携带智能眼镜等电子设备进入考场、企图作弊的事件。 图｜新快报 观显锋，2026 年广州广雅考点高考安检演练，考务人员检查眼镜 给智能眼镜招致如此多麻烦的，恰恰是这个行业花了十几年时间才取得的一项重要进步。 它终于做得像一副普通眼镜了。 如果要总结初代 Google Glass 在消费市场折戟的原因，除了高达 1500 美元的定价和相对有限的功能，恐怕也绕不开它那极具辨识度的外形。 右眼上方悬着一块突兀的棱镜，沿着镜腿向后延伸的是一整套电子元件。即便放到今天，"
+    },
+    {
+      "id": "ifanr-cn-9430ebe423",
+      "rawTitle": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T11:05:04.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "Vibe Coding 流行了快两年，我发现，AI 编程最容易劝退普通人的环节，可能恰恰跟编程没什么关系。 当你兴致勃勃地把一个想法告诉 AI，看着它在几分钟内洋洋洒洒写完几千行代码，满心期待着验收成果时，它告诉你，接下来，请打开终端，安装以下依赖。 对于程序员来说，这可能只是几分钟的准备工作。对于一个连终端在哪里打开都不知道的人来说，麻烦才刚刚开始。 如果你恰好想要开发的是一款 iPhone 应用，除了配置开发环境，你可能还得先花上万元，买一台 Mac。 不过，就在 12 月 28 日，OpenAI 为 Codex Cloud 上线了新功能。现在，用户可以直接用自然语言描述自己想要的 iPhone 或 iPad 应用，并在对话中获得一个可交互的应用预览。 整个过程中，我手边需要的，只剩下一台 iPhone。 图｜OpenAI，给滑雪游戏加一个后空翻 用 iPhone，给 iPhone 写 App 过去，即便借助 Vibe Coding 开发原生 iPhone 应用，我们也很难绕开 macOS 和 Xcode 这套开发环境。 让 AI 写代码之后，还需要完成编译，并在模拟器里查看应用的运行效果。 图｜Apple Developer，在 Xcode 中编写代码、预览 iPhone 应用 虽然现在的 AI 编程工具已经能够代劳其中不少操作，甚至可以自行排查编译过程中出现的问题，但整个过程依然依赖相应的开发环境。 即便使用云端 Mac 等替代方案，这套工具链仍然存在。 这次 Codex Cloud 做的事情，是把代码生成和应用预览整合进了同一个云端对话里。不用本地配环境，直接就能在浏览器里跑出一个可交互的 iPhone 或 iPad 应用原型。 想在 iPhone 用上这套工具，前提是拥有 ChatGPT Plus、Pro 或 Business 订阅。打开 Codex 页面，在云端新建任务后，就能直接用自然语言输出产品需求。 我们也借此机会，用 Codex 实现了一个惦记了许久的想法。 自从拿到 iPhone Duo 之后，我就一直想给它开发一款专属的音乐播放器。合上手机，外屏是一台经典的 iPod，保留标志性的 Click Wheel 转盘；展开手机，内屏则变成一个硕大的 Cover Flow 专辑浏览界面，可以像翻阅黑胶唱片一样，挑选自己想听的专辑。 这也算是对初代 iPhone 的一次致敬。 2007 年，乔布斯在发布初代 iPhone 时，曾经演示过一个颇为惊艳的交互。竖着拿手机，你可以像往常一样浏览音乐资料库，只要把手机横过来，整个界面就会自动切换到 Cover Flow 模式。 图｜2007 年初代 iPhone 发布会，乔布斯演示 Cover Flow，截图来自 512 Pixels 为了实现这个想法，我只给 Codex 上传了两张界面参考图，附上一小段功能描述，剩下的就交给它了。 几分钟后，Codex 交出了一套名为「Duo Player」的首版 SwiftUI 工程，附带完整的 Xcode 工程下载链接和开发说明。 按照过去的开发流程，接下来我需要把这套工程交给 Xcode，完成编译，再通过模拟器查看实际效果。 但这一次，我在对话里追问了一句「我如何预览？」，Codex 就给出了一个在线交互预览链接。直接在手机上点开，这个音乐播放器就已经"
+    },
+    {
+      "id": "yt-fb4008f948",
+      "rawTitle": "What Is Claude AI Doing On Your Computer?",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Two Minute Papers",
+      "sourceType": "youtube",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "publishedAt": "2026-12-31T10:15:08.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Two Minute Papers"
+      ],
+      "rawBody": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/field-reference.md https://thereallo.dev/blog/claude-code-prompt-steganography https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366 https://www.anthropic.com/company 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+    },
+    {
+      "id": "ifanr-cn-987be7b797",
+      "rawTitle": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T06:27:24.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "赶在 2026 年结束之前，Sand.ai 正式发布了 MAGI-2.5，这大概也是我们今年体验到的最后一个新视频生成模型。 距离上一代 MAGI-2 发布，其实才过去一个多月。凭借最长 30 秒的原生有声视频生成、较强的指令遵循能力，以及相当有竞争力的价格，MAGI-2 在不少 AI 视频创作者中收获了好评。 就在前天，Sand.ai 还正式开源了 MAGI-2 基础模型的权重和推理代码。 而这次发布的 MAGI-2.5，主打的就是「加量不加价」。 高速运动时的画面更加稳定，人物近景中的皮肤质感更加自然，声音的层次、人物表演的细腻程度也有了进一步提升。 模型还进一步强化了对复杂指令的遵循能力，以便更好地配合 Agent 完成视频创作。 单次生成能够使用的参考素材数量，也从上一代的 20 个增加到了 70 个 。 MAGI-2.5 支持单次生成 4–30 秒、1080p、25 FPS 的有声视频，国内 API 依然维持实时生成每秒 0.5 元、批量生成每秒 0.3 元的定价，参考图片限时免费。 目前，我们已经可以在 VidMuse、LibTV 等平台体验 MAGI-2.5。 图｜VIDMUSE 官网：https://vidmuse.cn/ APPSO 第一时间实测了 MAGI-2.5 ，试试让它当导演，究竟能拍出什么样的片子。 30 秒的镜头里，AI 能拍出多少细节 对于视频创作者来说，一段 AI 视频能不能用，除了画质够不够好，还要看画面中的人物、物体能不能按照预期运动，以及模型能否在较长时间内维持画面的稳定性。 尤其是一些涉及复杂运镜、高速运动的长镜头，摄影机的移动、物体的运动轨迹，以及它们之间的空间关系，都在考验视频模型对动态世界的理解。 MAGI-2.5 这次重点改善的，就是高速运动场景下的画面稳定性，以及人物近景中的皮肤质感。 我们让 MAGI-2.5 学习《阿甘正传》经典开场，拍摄一根羽毛从天空缓缓落下的全过程。 整段视频长达 30 秒，采用一镜到底的拍摄方式，MAGI-2.5 一次性生成，摄影机需要始终跟随着这根羽毛。 这个看似简单的镜头，其实同时考验了模型的物理模拟、主体一致性和运镜能力。羽毛的运动没有固定轨迹，摄影机却需要一直跟上它，还要在这个过程中自然地呈现从天空到街道的空间变化。 我们还尝试了一个运动更加密集的场景。在一座被浓雾笼罩的雪山上，一个男人独自向山顶走去，数十名滑雪者却不断从他的身旁高速掠过。 除了要处理大量人物同时运动，模型还需要呈现不同速度和距离下的运动模糊、雪板扬起的雪粉，以及那个缓慢行走的男人与周围人群之间的视觉反差。 这种动静结合的画面，对于拍摄运动广告、动作戏，甚至一些具有超现实主义风格的艺术短片，都有相当大的创作空间。 而除了大幅度的动作，MAGI-2.5 也进一步提升了对人物细微动作和表情的处理能力。我们就尝试参考经典电影《毕业生》结尾的巴士镜头，让 MAGI-2.5 拍摄一段长达 30 秒的无台词对手戏。 对于剧情类视频而言，这一点尤其重要。角色说完一句话后，对方的眼神、短暂的迟疑，甚至一个下意识的小动作，都可能成为推动剧情的关键。 我们在接下来的多人对手戏测试中，也特意给每个角色安排了不同的性格和反应，看看 MAGI-2.5 能不能让他们真正「演」起来。 闭上眼睛，现在也能感受到 AI 视频的质感 "
+    },
+    {
+      "id": "producthunt-ai-436d90ca89",
+      "rawTitle": "Unsloth Creative Studio",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "publishedAt": "2026-12-31T04:02:02.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Create images, video and audio with local AI </p> <p> <a href=\"https://www.producthunt.com/products/unsloth?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1393047?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "qbitai-cn-e065e7e5da",
+      "rawTitle": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "publishedAt": "2026-12-31T03:41:23.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": ""
+    },
     {
       "id": "qbitai-cn-0a42cc02ac",
       "rawTitle": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
@@ -35,14 +160,14 @@
       "channelLang": "global",
       "thumbnail": "https://i4.ytimg.com/vi/gUOe-SmydV8/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gUOe-SmydV8",
-      "publishedAt": "2026-12-30T23:00:54.000Z",
+      "publishedAt": "2026-12-31T02:40:45.000Z",
       "heatScore": 84,
       "tags": [
         "YouTube",
         "海外博主",
         "Matt Wolfe"
       ],
-      "rawBody": "AI News + Vibe Coding Games With Chat"
+      "rawBody": "AI News + Vibe Coding Games With Chat Zombie Game: https://github.com/mreflow/deadfall-game Wolf Simulator: https://github.com/mreflow/wolf-simulator"
     },
     {
       "id": "yt-8863cb11f4",
@@ -65,6 +190,39 @@
       "rawBody": "I built a virtual restaurant in Mexico to practice speaking Spanish, and the entire experience is powered by @OpenAI new voice model, GPT-Live 1.2. It can now see you or your screen, better understand you in noisy environments, and even give you extra time to think before responding. With 10 new voices to choose from, developers can now build more natural, real-time voice AI experiences through OpenAI's API. 🔗 Head to the link in the pinned comment to check out GPT-Live 1.2! Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.eflow https://www.twitch.tv/mreflow https://www.linkedin.com/in/matt-wolfe-30841712/ https://www.facebook.com/mattrwolfe https://www.tiktok.com/@mattrwolfe https://www.threads.net/@mr.eflow Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence"
     },
     {
+      "id": "hn-cd4b5341f4",
+      "hnId": "51121955",
+      "externalUrl": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "rawTitle": "SpaceX used Anthropic AI to train Grok",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51121955",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（539 赞，428 条评论）。"
+    },
+    {
+      "id": "producthunt-ai-37ab8436cd",
+      "rawTitle": "0security",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/0security",
+      "publishedAt": "2026-12-30T17:01:50.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Open source AI agents that find and fix security holes </p> <p> <a href=\"https://www.producthunt.com/products/0security?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1392298?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "hn-8dfc92b2d5",
       "hnId": "51120884",
       "externalUrl": "https://www.jonathanlhuang.com/llms/",
@@ -80,7 +238,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（836 赞，180 条评论）。"
+      "rawBody": "Hacker News 热议帖（1077 赞，230 条评论）。"
     },
     {
       "id": "techcrunch-ai-d790ec403d",
@@ -126,6 +284,21 @@
         "The Verge AI"
       ],
       "rawBody": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing . … Read the full story at The Verge."
+    },
+    {
+      "id": "producthunt-ai-118bc65dba",
+      "rawTitle": "Stem Fission by Meta",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/meta",
+      "publishedAt": "2026-12-30T12:14:35.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Split any song into vocals, drums, bass and the rest </p> <p> <a href=\"https://www.producthunt.com/products/meta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1391715?app_id=339\">Link</a> </p>"
     },
     {
       "id": "theverge-ai-8914a7e818",
@@ -233,7 +406,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1380 赞，587 条评论）。"
+      "rawBody": "Hacker News 热议帖（1407 赞，603 条评论）。"
     },
     {
       "id": "producthunt-ai-daff264019",
@@ -554,6 +727,24 @@
       "rawBody": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it. \"I think voters gave Democrat … Read the full story at The Verge."
     },
     {
+      "id": "hn-01e675b9dc",
+      "hnId": "51102137",
+      "externalUrl": "https://github.com/colombo-77/trapman",
+      "rawTitle": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51102137",
+      "publishedAt": "2026-12-29T11:30:35Z",
+      "heatScore": 83,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（194 赞，54 条评论）。"
+    },
+    {
       "id": "theverge-ai-711573dcb6",
       "rawTitle": "Anthropic removes Claude feature that silently scanned your devices",
       "category": "industry",
@@ -706,7 +897,7 @@
     {
       "id": "gh-c6cf066bb8",
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 176,773)",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 177,112)",
       "category": "new-tool",
       "region": "global",
       "sourceName": "GitHub Trending",
@@ -817,7 +1008,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1126 赞，785 条评论）。"
+      "rawBody": "Hacker News 热议帖（1127 赞，788 条评论）。"
     },
     {
       "id": "techcrunch-ai-a5afb46d36",
@@ -865,7 +1056,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1151 赞，395 条评论）。"
+      "rawBody": "Hacker News 热议帖（1155 赞，395 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -1213,7 +1404,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（3087 赞，813 条评论）。"
+      "rawBody": "Hacker News 热议帖（3091 赞，813 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -1294,6 +1485,24 @@
         "Matthew Berman"
       ],
       "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "hn-45e1c7b9da",
+      "hnId": "51072320",
+      "externalUrl": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "rawTitle": "Full Birch and Swinnerton-Dyer Conjecture",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51072320",
+      "publishedAt": "2026-12-27T10:10:21Z",
+      "heatScore": 77,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（107 赞，28 条评论）。"
     },
     {
       "id": "sspai-cn-f29ca3dad8",
@@ -1563,6 +1772,21 @@
         "Matthew Berman"
       ],
       "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "producthunt-ai-adfe612fc7",
+      "rawTitle": "Notion Custom Blocks",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/notion",
+      "publishedAt": "2026-12-26T15:50:13.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Build your own tools inside Notion by describing them </p> <p> <a href=\"https://www.producthunt.com/products/notion?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1384029?app_id=339\">Link</a> </p>"
     },
     {
       "id": "hn-8a192c9589",
@@ -3870,60 +4094,6 @@
       ],
       "lastAttempt": 1798010276512,
       "rawBody": "Hacker News 热议帖（782 赞，246 条评论）。"
-    },
-    {
-      "id": "hn-374eec3532",
-      "hnId": "50953555",
-      "externalUrl": "",
-      "rawTitle": "Ask HN: Intentional Typos on HN?",
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "url": "https://news.ycombinator.com/item?id=50953555",
-      "publishedAt": "2026-12-18T16:31:04Z",
-      "heatScore": 77,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（101 赞，182 条评论）。"
-    },
-    {
-      "id": "producthunt-ai-a75baf53ca",
-      "rawTitle": "MotionUIKit",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/motionuikit",
-      "publishedAt": "2026-12-17T10:20:25.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "<p> The design engineer’s eye your AI agent never had </p> <p> <a href=\"https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367133?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "hn-dc784647e5",
-      "hnId": "50927814",
-      "externalUrl": "",
-      "rawTitle": "I don't want your Claude output",
-      "category": "community",
-      "region": "global",
-      "sourceName": "Hacker News",
-      "sourceType": "community",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "publishedAt": "2026-12-16T23:28:40Z",
-      "heatScore": 99,
-      "tags": [
-        "Hacker News",
-        "社区口碑"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "Hacker News 热议帖（1931 赞，854 条评论）。"
     }
   ],
   "items": [
