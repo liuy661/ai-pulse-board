@@ -1,14 +1,29 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T23:46:48.052Z",
+    "lastUpdated": "2026-12-31T04:13:25.234Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
-    "pendingCount": 237,
+    "pendingCount": 239,
     "pipelineVersion": "3.2.0",
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "qbitai-cn-0a42cc02ac",
+      "rawTitle": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "量子位",
+      "sourceType": "news",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "publishedAt": "2026-12-31T03:16:53.000Z",
+      "heatScore": 82,
+      "tags": [
+        "量子位"
+      ],
+      "rawBody": "让前沿模型真正服务于生产"
+    },
     {
       "id": "yt-8a6d15508b",
       "rawTitle": "AI News + Vibe Coding Games With Chat",
@@ -65,7 +80,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（643 赞，134 条评论）。"
+      "rawBody": "Hacker News 热议帖（836 赞，180 条评论）。"
     },
     {
       "id": "techcrunch-ai-d790ec403d",
@@ -218,7 +233,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1352 赞，575 条评论）。"
+      "rawBody": "Hacker News 热议帖（1380 赞，587 条评论）。"
     },
     {
       "id": "producthunt-ai-daff264019",
@@ -584,6 +599,21 @@
       "rawBody": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>"
     },
     {
+      "id": "producthunt-ai-707d02247a",
+      "rawTitle": "Remote for Aware Sessions",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/aware-10",
+      "publishedAt": "2026-12-29T08:24:10.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Share a live coding agent session with a link </p> <p> <a href=\"https://www.producthunt.com/products/aware-10?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1389133?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "producthunt-ai-01d212683d",
       "rawTitle": "GitHub Copilot Automations for JetBrains",
       "category": "new-tool",
@@ -676,7 +706,7 @@
     {
       "id": "gh-c6cf066bb8",
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 176,615)",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 176,773)",
       "category": "new-tool",
       "region": "global",
       "sourceName": "GitHub Trending",
@@ -787,7 +817,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1123 赞，781 条评论）。"
+      "rawBody": "Hacker News 热议帖（1126 赞，785 条评论）。"
     },
     {
       "id": "techcrunch-ai-a5afb46d36",
@@ -835,7 +865,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1150 赞，394 条评论）。"
+      "rawBody": "Hacker News 热议帖（1151 赞，395 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -1668,7 +1698,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（220 赞，235 条评论）。"
+      "rawBody": "Hacker News 热议帖（221 赞，235 条评论）。"
     },
     {
       "id": "qbitai-cn-229848f666",
@@ -2416,7 +2446,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（201 赞，78 条评论）。"
+      "rawBody": "Hacker News 热议帖（202 赞，78 条评论）。"
     },
     {
       "id": "ifanr-cn-7104ca02e1",
