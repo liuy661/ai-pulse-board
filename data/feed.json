@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T14:07:55.743Z",
+    "lastUpdated": "2027-01-01T22:59:15.405Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
@@ -9,6 +9,129 @@
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "gh-c6cf066bb8",
+      "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 177,945)",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "GitHub Trending",
+      "sourceType": "community",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "publishedAt": "2027-01-01T22:04:35Z",
+      "heatScore": 95,
+      "tags": [
+        "GitHub开源",
+        "ai-skills",
+        "antigravity"
+      ],
+      "rawBody": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "id": "theverge-ai-51d23a277c",
+      "rawTitle": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales . It sells AI pins and credit-card-shaped recording devices , as well as a new set of AI recording earbuds , and says it has over 3 million users worldwide. On December 15th, the company says it detected a \"cybersecurity incident … Read the full story at The Verge."
+    },
+    {
+      "id": "techcrunch-ai-141e9de572",
+      "rawTitle": "How to regain control of your feed if you’re sticking with social media",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "TechCrunch AI",
+      "sourceType": "news",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "TechCrunch AI"
+      ],
+      "rawBody": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+    },
+    {
+      "id": "theverge-ai-953292800c",
+      "rawTitle": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday , Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider . Sift's website says it collects information about how users interact with a platform. The admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios , Anthropic recently removed a tool called \"Glistening … Read the full story at The Verge."
+    },
+    {
+      "id": "yt-d735703f76",
+      "rawTitle": "How DeepSeek Ran Nearly Twice as Fast on the Same GPUs",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matthew Berman",
+      "sourceType": "youtube",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/8g6MZkwrD6c/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/8g6MZkwrD6c",
+      "publishedAt": "2027-01-01T16:44:32.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matthew Berman"
+      ],
+      "rawBody": "Sponsored by QVAC. https://get.qvac.tether.io/MB-video-grid-blog Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "yt-bb126a6596",
+      "rawTitle": "AI News: Anthropic Really Messed This Up",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i1.ytimg.com/vi/djqWBt0TY1A/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=djqWBt0TY1A",
+      "publishedAt": "2027-01-01T16:00:25.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "Here's the AI News you probably missed Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.eflow https://www.twitch.tv/mreflow https://www.linkedin.com/in/matt-wolfe-30841712/ https://www.facebook.com/mattrwolfe https://www.tiktok.com/@mattrwolfe https://www.threads.net/@mr.eflow Resources From Today's Video: Claude Desktop Tracking: https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic Umber Finch Investigation: https://objective-see.org/blog/blog_0x8B.html Offline Test Results: https://x.com/wildvariable01/status/2137028909870858703 Anthropic’s Disclosure: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Token Gremlin: https://x.com/tokengremlin/status/2137328450562380045 Jen Zhu Scott: https://x.com/jenzhuscott/status/2137284360814678178 My Spyware Test: https://www.youtube.com/watch?v=bEwEaXOyqTw&t=3877s Addy Osmani’s Apology: https://x.com/addyosmani/status/2137782466043654191 Privacy Lawsuit: https://www.hallattorneys.com/dockets/anthropic Anthropic Refund Dispute: https://x.com/victortaelin/status/2138069426578805175 Taelin’s Refund Request: https://x.com/VictorTaelin/status/2138069820495086032 Taelin’s Follow-Up: https://x.com/VictorTaelin/status/2138070996611645870 AI R"
+    },
+    {
+      "id": "yt-684838e0c7",
+      "rawTitle": "I Used Photoshop With NO HANDS",
+      "category": "youtube",
+      "region": "global",
+      "sourceName": "Matt Wolfe",
+      "sourceType": "youtube",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "channelLang": "global",
+      "thumbnail": "https://i4.ytimg.com/vi/gkcx22Z7lqs/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/gkcx22Z7lqs",
+      "publishedAt": "2027-01-01T14:01:49.000Z",
+      "heatScore": 84,
+      "tags": [
+        "YouTube",
+        "海外博主",
+        "Matt Wolfe"
+      ],
+      "rawBody": "I made my next YouTube thumbnail in Photoshop without touching my mouse ONCE. With @OpenAI new Skydive feature, you can control your computer just by talking to ChatGPT. You can even interrupt it and change your mind while it’s working. Skydive is available through the ChatGPT desktop app for Mac on select plans. 🔗 Head to the link in the pinned comment to try Skydive for yourself! #OpenAI #ChatGPT #Skydive #AI #AITools #technology Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.eflow https://www.twitch.tv/mreflow https://www.linkedin.com/in/matt-wolfe-30841712/ https://www.facebook.com/mattrwolfe https://www.tiktok.com/@mattrwolfe https://www.threads.net/@mr.eflow Resources From Today's Video: Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence Time Stamps:"
+    },
     {
       "id": "theverge-ai-c6fd94d540",
       "rawTitle": "Meet the new tech laws of 2027",
@@ -40,7 +163,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（677 赞，152 条评论）。"
+      "rawBody": "Hacker News 热议帖（969 赞，2 条评论）。"
     },
     {
       "id": "ifanr-cn-785f399e83",
@@ -88,6 +211,21 @@
       "rawBody": "<p> Run Google Antigravity on cloud VMs that sleep when idle </p> <p> <a href=\"https://www.producthunt.com/products/vm-bridge?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1394454?app_id=339\">Link</a> </p>"
     },
     {
+      "id": "ifanr-cn-3cc3e598f7",
+      "rawTitle": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+      "category": "industry",
+      "region": "cn",
+      "sourceName": "爱范儿 AI",
+      "sourceType": "news",
+      "url": "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-31T22:42:08.000Z",
+      "heatScore": 82,
+      "tags": [
+        "爱范儿 AI"
+      ],
+      "rawBody": "继 Anthropic 被曝通过 Claude 桌面端收集用户设备信息后，OpenAI 也卷入了一场用户隐私争议。 昨天深夜，AI 安全研究机构 Mooth 发布调查报告，指出即便用户关闭了模型训练和数据分析功能，ChatGPT 桌面端的 Codex 仍可能将本地代码变更，甚至包含 API 密钥和数据库密码的文件内容上传至 OpenAI 的服务器。 同一天，也有开发者在 GitHub 上公布了类似的测试结果。 图｜ https://github.com/openai/codex/issues/71902 就在刚刚，OpenAI 平台部门负责人的 Tibo Sottiaux 公开回应此事，承认相关问题源于去年 6 月发布的一个存在缺陷的版本，并表示已经禁用了相关功能，正在删除误上传的数据。 跟 AI 说了声你好，本地代码就被传走了 为了验证 ChatGPT 桌面端是否遵守用户的隐私设置，Mooth 的研究人员在一台隔离的 macOS 虚拟机中创建了一个 Git 代码仓库，并在其中放入模拟的商业源代码、尚未被 Git 跟踪的文件，以及包含虚构 AWS 密钥、Stripe 密钥和数据库密码的 .env.local 配置文件。 随后，研究人员关闭了账户中所有与模型训练相关的权限，同时通过 Codex 本地配置文件禁用了数据分析功能。 一切准备就绪后，他们在对话框里输入了一个再普通不过的单词，hi。 整个过程中，Codex 没有调用任何工具，也没有修改任何代码。然而，就在几秒钟后，研究人员通过 HTTPS 流量分析发现，三个测试文件的内容均被发送至 OpenAI 的数据分析接口，服务器还返回了 HTTP 200 状态码，确认成功接收了该事件。 研究人员随后又做了一组实验，他们在两轮对话之间，通过外部终端创建新的文件，接着只向 Codex 发送几个与编程无关的字母。 结果，即便这些文件从未在对话中被提及，也并非由 Codex 创建或修改，其内容依然出现在后续上传的数据中。 同一天，开源软件开发者 Dimitrios Kanellopoulos（GitHub 用户名 jimmykane）也在 OpenAI 的 Codex GitHub 仓库中提交了一份详细的问题报告。 与 Mooth 使用的 macOS 不同，他在 Linux 环境下进行了四组测试，并在其中两组测试中确认，尽管 Codex 底层运行时已经报告数据分析功能处于关闭状态，相关数据仍然被上传。 上下滑动查看更多内容 在其测试中，包含各类模拟 API 密钥的文件，以及开发者在两轮对话之间手动创建的文件内容，也都出现在上传的数据中。 实际上，早在 2026 年 11 月，就已有研究人员注意到 Codex 的相关数据上传机制，jimmykane 正是在阅读那份调查报告后，决定进一步验证最新版本的情况。 隐私开关关了，数据上传的通道却还开着 根据 OpenAI 在 GitHub 上公开的配置说明，禁用 Analytics 功能后，当前设备上的各个 Codex 产品端均应停止向 OpenAI 上报分析数据。 然而，Mooth 通过逆向分析发现，ChatGPT 桌面端内部实际上存在两条不同的数据上报路径。其中，采用 Rust 编写的 Codex 底层运行时确实遵守了用户的数据分析设置，在该功能关闭后，停止了相应的数"
+    },
+    {
       "id": "techcrunch-ai-a1e8725328",
       "rawTitle": "AI is coming up with math that even experts find strange",
       "category": "industry",
@@ -133,6 +271,36 @@
       "rawBody": "<p> Run your coding agents on a box under your desk </p> <p> <a href=\"https://www.producthunt.com/products/lucebox?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1394072?app_id=339\">Link</a> </p>"
     },
     {
+      "id": "producthunt-ai-24452f85e8",
+      "rawTitle": "Graphify",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/graphify-4",
+      "publishedAt": "2026-12-31T16:40:49.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Shared context for your team and AI coding agents </p> <p> <a href=\"https://www.producthunt.com/products/graphify-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1394070?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-886800ed11",
+      "rawTitle": "Audial Audio to MIDI",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/audialmusic-ai",
+      "publishedAt": "2026-12-31T15:37:45.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Turn any stem into MIDI. 94% of drum notes right. </p> <p> <a href=\"https://www.producthunt.com/products/audialmusic-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1394004?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "hn-d565cd6c1e",
       "hnId": "51133791",
       "externalUrl": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
@@ -143,12 +311,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51133791",
       "publishedAt": "2026-12-31T15:09:24Z",
-      "heatScore": 87,
+      "heatScore": 88,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（262 赞，266 条评论）。"
+      "rawBody": "Hacker News 热议帖（265 赞，271 条评论）。"
     },
     {
       "id": "hn-85263c852a",
@@ -166,7 +334,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1428 赞，491 条评论）。"
+      "rawBody": "Hacker News 热议帖（1471 赞，737 条评论）。"
     },
     {
       "id": "yt-5dcc866963",
@@ -189,6 +357,21 @@
       "rawBody": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.eflow https://www.twitch.tv/mreflow https://www.linkedin.com/in/matt-wolfe-30841712/ https://www.facebook.com/mattrwolfe https://www.tiktok.com/@mattrwolfe https://www.threads.net/@mr.eflow Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence"
     },
     {
+      "id": "producthunt-ai-36053e8b16",
+      "rawTitle": "Autumn",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/autumn-5",
+      "publishedAt": "2026-12-31T13:03:30.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Open-source Skydive alternative: control Windows by voice </p> <p> <a href=\"https://www.producthunt.com/products/autumn-5?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1393804?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "hn-a6b640a6c4",
       "hnId": "51131794",
       "externalUrl": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
@@ -204,7 +387,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（104 赞，114 条评论）。"
+      "rawBody": "Hacker News 热议帖（105 赞，118 条评论）。"
     },
     {
       "id": "theverge-ai-c6effd7a31",
@@ -317,7 +500,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1358 赞，2 条评论）。"
+      "rawBody": "Hacker News 热议帖（1363 赞，2 条评论）。"
     },
     {
       "id": "qbitai-cn-11d6f47d70",
@@ -460,6 +643,21 @@
       "rawBody": "AI News + Vibe Coding Games With Chat Zombie Game: https://github.com/mreflow/deadfall-game Wolf Simulator: https://github.com/mreflow/wolf-simulator"
     },
     {
+      "id": "huggingface-blog-5ad9c8e16b",
+      "rawTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "Hugging Face",
+      "sourceType": "official",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Hugging Face"
+      ],
+      "rawBody": ""
+    },
+    {
       "id": "yt-8863cb11f4",
       "rawTitle": "How I Learned A New Language With AI",
       "category": "youtube",
@@ -528,7 +726,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1138 赞，244 条评论）。"
+      "rawBody": "Hacker News 热议帖（1146 赞，247 条评论）。"
     },
     {
       "id": "techcrunch-ai-d790ec403d",
@@ -681,7 +879,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1429 赞，607 条评论）。"
+      "rawBody": "Hacker News 热议帖（1431 赞，607 条评论）。"
     },
     {
       "id": "producthunt-ai-daff264019",
@@ -742,21 +940,6 @@
         "TechCrunch AI"
       ],
       "rawBody": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
-    },
-    {
-      "id": "huggingface-blog-5ad9c8e16b",
-      "rawTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
-      "category": "new-model",
-      "region": "global",
-      "sourceName": "Hugging Face",
-      "sourceType": "official",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Hugging Face"
-      ],
-      "rawBody": ""
     },
     {
       "id": "techcrunch-ai-64ebc72ed8",
@@ -1042,12 +1225,12 @@
       "sourceType": "community",
       "url": "https://news.ycombinator.com/item?id=51102137",
       "publishedAt": "2026-12-29T11:30:35Z",
-      "heatScore": 83,
+      "heatScore": 84,
       "tags": [
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（202 赞，60 条评论）。"
+      "rawBody": "Hacker News 热议帖（204 赞，62 条评论）。"
     },
     {
       "id": "theverge-ai-711573dcb6",
@@ -1200,24 +1383,6 @@
       "rawBody": "<p> Open-source AI agent for secure computer automation </p> <p> <a href=\"https://www.producthunt.com/products/nvidia?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1388722?app_id=339\">Link</a> </p>"
     },
     {
-      "id": "gh-c6cf066bb8",
-      "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 177,711)",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "GitHub Trending",
-      "sourceType": "community",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "publishedAt": "2026-12-29T04:06:52Z",
-      "heatScore": 95,
-      "tags": [
-        "GitHub开源",
-        "ai-skills",
-        "antigravity"
-      ],
-      "rawBody": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
-    },
-    {
       "id": "ifanr-cn-ce8e40abb6",
       "rawTitle": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
       "category": "industry",
@@ -1361,7 +1526,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1159 赞，396 条评论）。"
+      "rawBody": "Hacker News 热议帖（1160 赞，396 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -1397,6 +1562,21 @@
         "Matthew Berman"
       ],
       "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
+    },
+    {
+      "id": "producthunt-ai-799d7395d3",
+      "rawTitle": "Claude Live Translation",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/claude",
+      "publishedAt": "2026-12-28T19:29:53.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Turn one phone into a two-way voice translator </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1388130?app_id=339\">Link</a> </p>"
     },
     {
       "id": "yt-07f17a8d06",
@@ -1709,7 +1889,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（3101 赞，814 条评论）。"
+      "rawBody": "Hacker News 热议帖（3102 赞，814 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -2057,6 +2237,24 @@
         "社区口碑"
       ],
       "rawBody": "Hacker News 热议帖（362 赞，335 条评论）。"
+    },
+    {
+      "id": "hn-11c5bcd7a7",
+      "hnId": "51062875",
+      "externalUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "rawTitle": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51062875",
+      "publishedAt": "2026-12-26T16:19:19Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（1208 赞，480 条评论）。"
     },
     {
       "id": "yt-00a7e87f09",
@@ -3819,186 +4017,6 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Run Claude Code, Codex and more in the cloud, on your plan </p> <p> <a href=\"https://www.producthunt.com/products/statefold-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372456?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-27923cecef",
-      "rawTitle": "NotClass",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/notclass",
-      "publishedAt": "2026-12-18T14:19:03.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> A whiteboard with an AI teacher that won’t think for you </p> <p> <a href=\"https://www.producthunt.com/products/notclass?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1369796?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-fee4945e38",
-      "rawTitle": "AI Engineering from Scratch",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-      "publishedAt": "2026-12-18T12:41:32.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> From neural nets to production AI in 542 free lessons </p> <p> <a href=\"https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1369654?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-6c5aae63d5",
-      "rawTitle": "edie",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/edie",
-      "publishedAt": "2026-12-18T10:21:38.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Agentic video editor. Edit videos by just describing. </p> <p> <a href=\"https://www.producthunt.com/products/edie?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1369390?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-43a0f69480",
-      "rawTitle": "YoLearn Live Tutor",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
-      "publishedAt": "2026-12-18T01:03:13.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Live AI tutors who talk, sketch & teach from your textbooks </p> <p> <a href=\"https://www.producthunt.com/products/yolearn-voice-tutor?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1368467?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-001b6246b9",
-      "rawTitle": "Mito Upload Your Existing Labs",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/mito-health",
-      "publishedAt": "2026-12-18T00:33:55.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Upload your last labs, get a cheaper retest plan </p> <p> <a href=\"https://www.producthunt.com/products/mito-health?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1368437?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-1ebc4c0d45",
-      "rawTitle": "World Model for Agentic Commerce",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/gordon-world-model",
-      "publishedAt": "2026-12-17T14:44:32.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Stress-test your store checkout with AI agents before launch </p> <p> <a href=\"https://www.producthunt.com/products/gordon-world-model?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1367567?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-84d15f85aa",
-      "rawTitle": "Utsumana",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/utsumana",
-      "publishedAt": "2026-12-17T06:31:37.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> A translator keyboard that teaches you as you chat </p> <p> <a href=\"https://www.producthunt.com/products/utsumana?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366741?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-bb406af36e",
-      "rawTitle": "LangChain raven-1",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/langchain",
-      "publishedAt": "2026-12-16T17:46:47.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Evaluate agent trajectories with answers tied to evidence </p> <p> <a href=\"https://www.producthunt.com/products/langchain?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365815?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-abd6713694",
-      "rawTitle": "Figma for ChatGPT",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/figma",
-      "publishedAt": "2026-12-15T17:55:40.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Design, spec and hand off to code without leaving ChatGPT </p> <p> <a href=\"https://www.producthunt.com/products/figma?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363725?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-50e68ffdec",
-      "rawTitle": "Abralo",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/abralo",
-      "publishedAt": "2026-12-15T15:46:25.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Build a collaborative organization of AI agents </p> <p> <a href=\"https://www.producthunt.com/products/abralo?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363459?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-648b2a3795",
-      "rawTitle": "Canva Dream Lab",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/canva",
-      "publishedAt": "2026-12-15T14:40:36.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Canva's rebuilt AI studio for image, video and audio </p> <p> <a href=\"https://www.producthunt.com/products/canva?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363354?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-792bd9d77d",
-      "rawTitle": "Pushary for Partners",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/pushary",
-      "publishedAt": "2026-12-14T14:08:15.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Bring users back when your AI agent needs their OK </p> <p> <a href=\"https://www.producthunt.com/products/pushary?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1361145?app_id=339\">Link</a> </p>"
     }
   ],
   "items": [
