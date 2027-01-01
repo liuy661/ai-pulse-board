@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T04:31:14.956Z",
+    "lastUpdated": "2027-01-01T14:07:55.743Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
@@ -9,6 +9,39 @@
     "sourcesCount": 23
   },
   "pending": [
+    {
+      "id": "theverge-ai-c6fd94d540",
+      "rawTitle": "Meet the new tech laws of 2027",
+      "category": "industry",
+      "region": "global",
+      "sourceName": "The Verge AI",
+      "sourceType": "news",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "The Verge AI"
+      ],
+      "rawBody": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across the nation, they'll provide data points for evaluating their effects. Ca … Read the full story at The Verge."
+    },
+    {
+      "id": "hn-55030e1360",
+      "hnId": "51143884",
+      "externalUrl": "https://github.com/openai/codex/issues/71902",
+      "rawTitle": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "category": "community",
+      "region": "global",
+      "sourceName": "Hacker News",
+      "sourceType": "community",
+      "url": "https://news.ycombinator.com/item?id=51143884",
+      "publishedAt": "2027-01-01T07:21:10Z",
+      "heatScore": 99,
+      "tags": [
+        "Hacker News",
+        "社区口碑"
+      ],
+      "rawBody": "Hacker News 热议帖（677 赞，152 条评论）。"
+    },
     {
       "id": "ifanr-cn-785f399e83",
       "rawTitle": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
@@ -23,6 +56,36 @@
         "爱范儿 AI"
       ],
       "rawBody": "2027 年刚开年，马斯克就在大模型和人形机器人领域接连放出两个大招。 就在刚刚，Grok 5 Beta 正式发布。据官方介绍，新模型拥有 1.8 万亿参数，使用 100 万亿 Token 进行训练，动用 22 万张 NVIDIA GPU，仅耗时 11 天便完成基础模型的预训练。 就在昨天，还有媒体曝出 SpaceX 工程师秘密利用 Claude 训练 Grok，引发访问权限纠纷。马斯克随后回应称，是自己主动暂停了 SpaceX 和特斯拉对 Claude 的使用，双方很快便解决了争议。 如今，Grok 5 在部分工程评测中已经超过 Claude Opus 5.6，完成部分任务的成本甚至不到其他旗舰模型的一半。 马斯克还透露，另一款拥有 3.6 万亿参数的循环式模型，训练进度已经达到 35%。 在他看来，Grok 通往第一的道路已经清晰可见。 同一天，特斯拉也公布了第三代 Optimus 的最新演示。据特斯拉介绍，机器人已经能够自主踢足球、协作搬运沙发，全程依靠自身的摄像头和 AI 算力，无需人工遥控。 有趣的是，Grok 5 的考卷里还有一项与 Optimus 有关的工程测试，考察的是 AI 能否胜任特斯拉工程师的嵌入式软件开发工作。 当火箭工程师成了 Grok 的出题老师 单看跑分，Grok 5 相较于上一代模型的进步相当明显。 在 Artificial Analysis 综合能力评测中，Grok 5 的成绩从上一代的 34 分提升至 60 分，与 GPT-6.3 Astra 的 61 分、Gemini 4 Neon 的 59 分相近，但仍落后于拿下 65 分的 Claude Opus 5.6。 具体来看，Grok 5 在多项编程和知识工作评测中的表现颇为亮眼。 CodeBench 4.1 得分 67.5%，仅比 GPT-6.3 Astra 低 0.2 个百分点； SWE-Marathon v1.2 得分 85%，超过 GPT-6.3 Astra 的 81.7%； APEX-Agents 得分 84%，超过 Gemini 4 Neon 的 82.9%； OfficeQA Pro V2 得分 78.9%，与 Gemini 4 Neon 并列领先。 不过，在侧重复杂知识与推理能力的 HLE-Diamond 评测中，Grok 5 的成绩为 60.2%，与 Claude Opus 5.6 的 75.9% 仍有明显差距。 真正有意思的是两项来自 SpaceX 和特斯拉的工程测试。 SpaceX 拿出了制导、导航与控制（GNC）工程师在设计可重复使用火箭时遇到的真实问题。 在高推理强度设置下，Grok 5 的得分达到 94.8%，平均输出约 12.2 万个 Token；上一代 Grok 4.7 在高推理强度设置下仅取得 33.1% 的成绩，平均输出却达到 19.1 万个 Token。 换言之，Grok 5 花费了更少的 Token，解决了更多的工程问题。 另一项评测 TeslaBench，考察的是 AI 能否胜任特斯拉工程师在汽车及 Optimus 人形机器人嵌入式软件开发中的实际工作。 模型需要在庞大的生产代码库中修改代码，理解机械、电气和物理问题，让代码在多个微控制器上运行，并通过实时车辆仿真测试。 Grok 5 拿下了 85.3%，超过 Claude O"
+    },
+    {
+      "id": "producthunt-ai-32ae4f8d8c",
+      "rawTitle": "DoTell",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/dotell",
+      "publishedAt": "2026-12-31T23:26:03.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> An endless canvas where AI maps out your ideas </p> <p> <a href=\"https://www.producthunt.com/products/dotell?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1394471?app_id=339\">Link</a> </p>"
+    },
+    {
+      "id": "producthunt-ai-ad4c44bcbe",
+      "rawTitle": "VM Bridge",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/vm-bridge",
+      "publishedAt": "2026-12-31T22:59:05.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Run Google Antigravity on cloud VMs that sleep when idle </p> <p> <a href=\"https://www.producthunt.com/products/vm-bridge?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1394454?app_id=339\">Link</a> </p>"
     },
     {
       "id": "techcrunch-ai-a1e8725328",
@@ -55,6 +118,21 @@
       "rawBody": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
     },
     {
+      "id": "producthunt-ai-268f536ed9",
+      "rawTitle": "Lucebox",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/lucebox",
+      "publishedAt": "2026-12-31T16:40:55.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Run your coding agents on a box under your desk </p> <p> <a href=\"https://www.producthunt.com/products/lucebox?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1394072?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "hn-d565cd6c1e",
       "hnId": "51133791",
       "externalUrl": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
@@ -70,7 +148,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（256 赞，263 条评论）。"
+      "rawBody": "Hacker News 热议帖（262 赞，266 条评论）。"
     },
     {
       "id": "hn-85263c852a",
@@ -88,7 +166,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1355 赞，478 条评论）。"
+      "rawBody": "Hacker News 热议帖（1428 赞，491 条评论）。"
     },
     {
       "id": "yt-5dcc866963",
@@ -126,7 +204,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（102 赞，111 条评论）。"
+      "rawBody": "Hacker News 热议帖（104 赞，114 条评论）。"
     },
     {
       "id": "theverge-ai-c6effd7a31",
@@ -209,6 +287,21 @@
       "rawBody": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/field-reference.md https://thereallo.dev/blog/claude-code-prompt-steganography https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366 https://www.anthropic.com/company 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
     },
     {
+      "id": "producthunt-ai-566bf4d43f",
+      "rawTitle": "Skope",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/skope-4",
+      "publishedAt": "2026-12-31T08:56:40.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> Give your AI agent taste in design </p> <p> <a href=\"https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1393436?app_id=339\">Link</a> </p>"
+    },
+    {
       "id": "hn-d476e517de",
       "hnId": "51130170",
       "externalUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
@@ -224,7 +317,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1347 赞，2 条评论）。"
+      "rawBody": "Hacker News 热议帖（1358 赞，2 条评论）。"
     },
     {
       "id": "qbitai-cn-11d6f47d70",
@@ -435,7 +528,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1130 赞，244 条评论）。"
+      "rawBody": "Hacker News 热议帖（1138 赞，244 条评论）。"
     },
     {
       "id": "techcrunch-ai-d790ec403d",
@@ -588,7 +681,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1428 赞，606 条评论）。"
+      "rawBody": "Hacker News 热议帖（1429 赞，607 条评论）。"
     },
     {
       "id": "producthunt-ai-daff264019",
@@ -954,7 +1047,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（201 赞，60 条评论）。"
+      "rawBody": "Hacker News 热议帖（202 赞，60 条评论）。"
     },
     {
       "id": "theverge-ai-711573dcb6",
@@ -1109,7 +1202,7 @@
     {
       "id": "gh-c6cf066bb8",
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 177,436)",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 177,711)",
       "category": "new-tool",
       "region": "global",
       "sourceName": "GitHub Trending",
@@ -1268,7 +1361,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1156 赞，396 条评论）。"
+      "rawBody": "Hacker News 热议帖（1159 赞，396 条评论）。"
     },
     {
       "id": "techcrunch-ai-c7432ebaf2",
@@ -1616,7 +1709,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（3097 赞，814 条评论）。"
+      "rawBody": "Hacker News 热议帖（3101 赞，814 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -3530,6 +3623,36 @@
       "rawBody": "Hacker News 热议帖（197 赞，7 条评论）。"
     },
     {
+      "id": "openai-blog-aeb6ccc70b",
+      "rawTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "rawBody": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "id": "openai-blog-c0efd3bb69",
+      "rawTitle": "An update on OpenAI’s approach to safety cases",
+      "category": "new-model",
+      "region": "global",
+      "sourceName": "OpenAI 官方",
+      "sourceType": "official",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "heatScore": 78,
+      "tags": [
+        "OpenAI 官方"
+      ],
+      "rawBody": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    },
+    {
       "id": "producthunt-ai-ec413ad029",
       "rawTitle": "Playyy",
       "category": "new-tool",
@@ -3876,168 +3999,6 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Bring users back when your AI agent needs their OK </p> <p> <a href=\"https://www.producthunt.com/products/pushary?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1361145?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-2275244b5c",
-      "rawTitle": "Fixa 2.0",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/fixa-dev",
-      "publishedAt": "2026-12-14T05:37:11.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Assign it work like a teammate, get back a pull request </p> <p> <a href=\"https://www.producthunt.com/products/fixa-dev?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1360262?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-c99c93ba21",
-      "rawTitle": "Gainflow",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/gainflow-2",
-      "publishedAt": "2026-12-10T20:30:29.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Any web page, as data for your AI agent. </p> <p> <a href=\"https://www.producthunt.com/products/gainflow-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1354824?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "qbitai-cn-cab61e0c86",
-      "rawTitle": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "category": "industry",
-      "region": "cn",
-      "sourceName": "量子位",
-      "sourceType": "news",
-      "url": "https://www.qbitai.com/2026/12/518952.html",
-      "publishedAt": "2026-12-23T05:21:23.000Z",
-      "heatScore": 82,
-      "tags": [
-        "量子位"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
-    },
-    {
-      "id": "yt-365d1a11f0",
-      "rawTitle": "OpenAI Gave Its New AI a Piano Lesson",
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/SVLbVKZwFkc/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/SVLbVKZwFkc",
-      "publishedAt": "2026-12-22T23:08:38.000Z",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matthew Berman"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
-    },
-    {
-      "id": "yt-ae4a347d2d",
-      "rawTitle": "Anthropic Has Crossed the Line",
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i2.ytimg.com/vi/Q3uHqRs9xV0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/Q3uHqRs9xV0",
-      "publishedAt": "2026-12-22T21:20:15.000Z",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matthew Berman"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
-    },
-    {
-      "id": "yt-06cf9e6db1",
-      "rawTitle": "4 Ways I Use Codex Without Writing Code",
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/gLkEuE8vud8/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/gLkEuE8vud8",
-      "publishedAt": "2026-12-22T20:03:38.000Z",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matthew Berman"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V"
-    },
-    {
-      "id": "yt-2a2dcccdd1",
-      "rawTitle": "This 3D-Printed “Arm” Is Freakishly Strong",
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matt Wolfe",
-      "sourceType": "youtube",
-      "channelId": "UChpleBmo18P08aKCIgti38g",
-      "channelLang": "global",
-      "thumbnail": "https://i4.ytimg.com/vi/SIB2b2K161o/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/SIB2b2K161o",
-      "publishedAt": "2026-12-22T19:35:10.000Z",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matt Wolfe"
-      ],
-      "lastAttempt": 1798010276512,
-      "rawBody": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: https://instagram.com/mr.eflow 🧵 Threads: https://www.threads.net/@mr.eflow 🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/ 👍 Facebook: https://www.facebook.com/mattrwolfe Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence"
-    },
-    {
-      "id": "yt-cbb56bf40e",
-      "title": "What the Hell Is Anthropic Doing?",
-      "originalTitle": "What the Hell Is Anthropic Doing?",
-      "summary": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture",
-      "articleZh": "Try Grok Bot, the sponsor of this video 👉 https://tinyurl.com/2enztd3d Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
-      "keyPoints": [],
-      "category": "youtube",
-      "region": "global",
-      "sourceName": "Matthew Berman",
-      "sourceType": "youtube",
-      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
-      "channelLang": "global",
-      "thumbnail": "https://i2.ytimg.com/vi/eDYEtCdAZlA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
-      "publishedAt": "2026-12-22T19:24:21.000Z",
-      "importance": 8,
-      "isHighlight": false,
-      "sentiment": "值得关注",
-      "sentimentLevel": "neutral",
-      "heatScore": 84,
-      "tags": [
-        "YouTube",
-        "海外博主",
-        "Matthew Berman"
-      ],
-      "feedback": null,
-      "rawTitle": "What the Hell Is Anthropic Doing?",
-      "basis": "description",
-      "lastAttempt": 1798010276512,
-      "rawBody": ""
     }
   ],
   "items": [
