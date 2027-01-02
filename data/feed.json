@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T22:59:15.405Z",
+    "lastUpdated": "2027-01-02T03:58:12.553Z",
     "lastDigest": "2026-12-23T07:17:56.515Z",
     "aiSummarized": false,
     "translated": 0,
@@ -10,9 +10,24 @@
   },
   "pending": [
     {
+      "id": "simon-willison-e95e649500",
+      "rawTitle": "2026 in LLMs: The year of tools in a loop",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Simon Willison",
+      "sourceType": "news",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Simon Willison"
+      ],
+      "rawBody": "<p>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a <em>lot</em>.</p> <p>This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see <a href=\"https://simonwillison.net/2023/Dec/31/ai-in-2023/\">Stuff we figured out about AI in 2023</a>, <a href=\"https://simonwillison.net/2024/Dec/31/llms-in-2024/\">Things we learned about LLMs in 2024</a>, and <a href=\"https://simonwillison.net/2025/Dec/31/the-year-in-llms/\">2025: The year in LLMs</a> for previous editions.</p> <ul> <li><a href=\"https://simonwillison.net/2027/Jan/1/2026-in-llms/#agents-as-tools-in-a-loop\">Agents as tools in a loop</a></li> <li><a href=\"https://simonwillison.net/2027/Jan/1/2026-in-llms/#imagination-class-models\">Imagination-class models</a></li> <li><a href=\"https://simonwillison.net/2027/Jan/1/2026-in-llms/#the-transformation-of-the-discipline-of-software-engineering\">The transformation of the discipline of software engineering</a></li> <li><a href"
+    },
+    {
       "id": "gh-c6cf066bb8",
       "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 177,945)",
+      "rawTitle": "nextlevelbuilder/ui-ux-pro-max-skill (⭐ 178,056)",
       "category": "new-tool",
       "region": "global",
       "sourceName": "GitHub Trending",
@@ -163,7 +178,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（969 赞，2 条评论）。"
+      "rawBody": "Hacker News 热议帖（972 赞，2 条评论）。"
     },
     {
       "id": "ifanr-cn-785f399e83",
@@ -224,6 +239,21 @@
         "爱范儿 AI"
       ],
       "rawBody": "继 Anthropic 被曝通过 Claude 桌面端收集用户设备信息后，OpenAI 也卷入了一场用户隐私争议。 昨天深夜，AI 安全研究机构 Mooth 发布调查报告，指出即便用户关闭了模型训练和数据分析功能，ChatGPT 桌面端的 Codex 仍可能将本地代码变更，甚至包含 API 密钥和数据库密码的文件内容上传至 OpenAI 的服务器。 同一天，也有开发者在 GitHub 上公布了类似的测试结果。 图｜ https://github.com/openai/codex/issues/71902 就在刚刚，OpenAI 平台部门负责人的 Tibo Sottiaux 公开回应此事，承认相关问题源于去年 6 月发布的一个存在缺陷的版本，并表示已经禁用了相关功能，正在删除误上传的数据。 跟 AI 说了声你好，本地代码就被传走了 为了验证 ChatGPT 桌面端是否遵守用户的隐私设置，Mooth 的研究人员在一台隔离的 macOS 虚拟机中创建了一个 Git 代码仓库，并在其中放入模拟的商业源代码、尚未被 Git 跟踪的文件，以及包含虚构 AWS 密钥、Stripe 密钥和数据库密码的 .env.local 配置文件。 随后，研究人员关闭了账户中所有与模型训练相关的权限，同时通过 Codex 本地配置文件禁用了数据分析功能。 一切准备就绪后，他们在对话框里输入了一个再普通不过的单词，hi。 整个过程中，Codex 没有调用任何工具，也没有修改任何代码。然而，就在几秒钟后，研究人员通过 HTTPS 流量分析发现，三个测试文件的内容均被发送至 OpenAI 的数据分析接口，服务器还返回了 HTTP 200 状态码，确认成功接收了该事件。 研究人员随后又做了一组实验，他们在两轮对话之间，通过外部终端创建新的文件，接着只向 Codex 发送几个与编程无关的字母。 结果，即便这些文件从未在对话中被提及，也并非由 Codex 创建或修改，其内容依然出现在后续上传的数据中。 同一天，开源软件开发者 Dimitrios Kanellopoulos（GitHub 用户名 jimmykane）也在 OpenAI 的 Codex GitHub 仓库中提交了一份详细的问题报告。 与 Mooth 使用的 macOS 不同，他在 Linux 环境下进行了四组测试，并在其中两组测试中确认，尽管 Codex 底层运行时已经报告数据分析功能处于关闭状态，相关数据仍然被上传。 上下滑动查看更多内容 在其测试中，包含各类模拟 API 密钥的文件，以及开发者在两轮对话之间手动创建的文件内容，也都出现在上传的数据中。 实际上，早在 2026 年 11 月，就已有研究人员注意到 Codex 的相关数据上传机制，jimmykane 正是在阅读那份调查报告后，决定进一步验证最新版本的情况。 隐私开关关了，数据上传的通道却还开着 根据 OpenAI 在 GitHub 上公开的配置说明，禁用 Analytics 功能后，当前设备上的各个 Codex 产品端均应停止向 OpenAI 上报分析数据。 然而，Mooth 通过逆向分析发现，ChatGPT 桌面端内部实际上存在两条不同的数据上报路径。其中，采用 Rust 编写的 Codex 底层运行时确实遵守了用户的数据分析设置，在该功能关闭后，停止了相应的数"
+    },
+    {
+      "id": "producthunt-ai-8c270f6fe0",
+      "rawTitle": "Xiaomi-Robotics-2",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "publishedAt": "2026-12-31T20:38:58.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> One AI model for 200+ real-world robot tasks </p> <p> <a href=\"https://www.producthunt.com/products/xiaomi?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1394357?app_id=339\">Link</a> </p>"
     },
     {
       "id": "techcrunch-ai-a1e8725328",
@@ -316,7 +346,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（265 赞，271 条评论）。"
+      "rawBody": "Hacker News 热议帖（265 赞，273 条评论）。"
     },
     {
       "id": "hn-85263c852a",
@@ -334,7 +364,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1471 赞，737 条评论）。"
+      "rawBody": "Hacker News 热议帖（1484 赞，739 条评论）。"
     },
     {
       "id": "yt-5dcc866963",
@@ -355,6 +385,21 @@
         "Matt Wolfe"
       ],
       "rawBody": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.eflow https://www.twitch.tv/mreflow https://www.linkedin.com/in/matt-wolfe-30841712/ https://www.facebook.com/mattrwolfe https://www.tiktok.com/@mattrwolfe https://www.threads.net/@mr.eflow Let’s work together! - Brand, sponsorship & business inquiries: business@mattwolfe.com #AINews #AITools #ArtificialIntelligence"
+    },
+    {
+      "id": "producthunt-ai-1e64eb577e",
+      "rawTitle": "StarVessel",
+      "category": "new-tool",
+      "region": "global",
+      "sourceName": "Product Hunt AI",
+      "sourceType": "news",
+      "url": "https://www.producthunt.com/products/starvessel",
+      "publishedAt": "2026-12-31T14:08:46.000Z",
+      "heatScore": 78,
+      "tags": [
+        "Product Hunt AI"
+      ],
+      "rawBody": "<p> A coding agent that shows what went into each model request </p> <p> <a href=\"https://www.producthunt.com/products/starvessel?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1393887?app_id=339\">Link</a> </p>"
     },
     {
       "id": "producthunt-ai-36053e8b16",
@@ -387,7 +432,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（105 赞，118 条评论）。"
+      "rawBody": "Hacker News 热议帖（106 赞，118 条评论）。"
     },
     {
       "id": "theverge-ai-c6effd7a31",
@@ -726,7 +771,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1146 赞，247 条评论）。"
+      "rawBody": "Hacker News 热议帖（1149 赞，248 条评论）。"
     },
     {
       "id": "techcrunch-ai-d790ec403d",
@@ -879,7 +924,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（1431 赞，607 条评论）。"
+      "rawBody": "Hacker News 热议帖（1431 赞，609 条评论）。"
     },
     {
       "id": "producthunt-ai-daff264019",
@@ -1230,7 +1275,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（204 赞，62 条评论）。"
+      "rawBody": "Hacker News 热议帖（205 赞，63 条评论）。"
     },
     {
       "id": "theverge-ai-711573dcb6",
@@ -1889,7 +1934,7 @@
         "Hacker News",
         "社区口碑"
       ],
-      "rawBody": "Hacker News 热议帖（3102 赞，814 条评论）。"
+      "rawBody": "Hacker News 热议帖（3103 赞，814 条评论）。"
     },
     {
       "id": "ifanr-cn-e60bec89d0",
@@ -3972,51 +4017,6 @@
         "Product Hunt AI"
       ],
       "rawBody": "<p> Open-weight frontier models for agentic and coding workloads </p> <p> <a href=\"https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375024?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-ce2c30ec55",
-      "rawTitle": "Diffkind",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/diffkind",
-      "publishedAt": "2026-12-21T15:35:16.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Catch broken API calls and get draft PRs when APIs change </p> <p> <a href=\"https://www.producthunt.com/products/diffkind?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374987?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-d69995738a",
-      "rawTitle": "TraceX",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/tracex",
-      "publishedAt": "2026-12-20T09:21:54.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Record a bug, get the root cause and the fix </p> <p> <a href=\"https://www.producthunt.com/products/tracex?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372498?app_id=339\">Link</a> </p>"
-    },
-    {
-      "id": "producthunt-ai-b8ce7d101a",
-      "rawTitle": "Statefold",
-      "category": "new-tool",
-      "region": "global",
-      "sourceName": "Product Hunt AI",
-      "sourceType": "news",
-      "url": "https://www.producthunt.com/products/statefold-2",
-      "publishedAt": "2026-12-20T08:33:55.000Z",
-      "heatScore": 78,
-      "tags": [
-        "Product Hunt AI"
-      ],
-      "rawBody": "<p> Run Claude Code, Codex and more in the cloud, on your plan </p> <p> <a href=\"https://www.producthunt.com/products/statefold-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372456?app_id=339\">Link</a> </p>"
     }
   ],
   "items": [
